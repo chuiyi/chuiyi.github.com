@@ -1,8 +1,8 @@
 {
   "id": "tw59882595",
   "url": "https://asia.pokemon-card.com/tw/users/tw59882595/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-26T09:37:00.830Z",
-  "totalEvents": 74,
+  "fetchedAt": "2026-12-04T02:36:51.086Z",
+  "totalEvents": 76,
   "participatedTournaments": [
     {
       "pageNo": 4,
@@ -28,12 +28,34 @@
     },
     {
       "pageNo": 4,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-16-2027 11:00",
+      "eventDateTime": "2027-01-16 11:00",
+      "location": "鬥樂一中店",
+      "address": "台中市北區尊賢街9號4樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 4,
       "rowIndex": 5,
       "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-2 (大師組)",
       "eventTime": "01-09-2027 08:30",
       "eventDateTime": "2027-01-09 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 4,
+      "rowIndex": 15,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-26-2026 11:00",
+      "eventDateTime": "2026-12-26 11:00",
+      "location": "諾亞方舟益智遊戲",
+      "address": "台中市西屯區台灣大道二段910號5樓之1",
       "rank": "-",
       "lp": "-"
     },

@@ -1,8 +1,8 @@
 {
   "id": "tw64460639",
   "url": "https://asia.pokemon-card.com/tw/users/tw64460639/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-26T09:09:51.958Z",
-  "totalEvents": 238,
+  "fetchedAt": "2026-12-04T02:09:23.146Z",
+  "totalEvents": 241,
   "participatedTournaments": [
     {
       "pageNo": 12,
@@ -28,7 +28,51 @@
     },
     {
       "pageNo": 12,
+      "rowIndex": 20,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 14:00",
+      "eventDateTime": "2027-01-03 14:00",
+      "location": "貓腳印松江店",
+      "address": "台北市中山區南京東路二段95號B1",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 13,
+      "rowIndex": 1,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 14:00",
+      "eventDateTime": "2027-01-03 14:00",
+      "location": "PLAY ONE 壹樂研究所",
+      "address": "桃園市中壢區廣安街44號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 12,
+      "rowIndex": 19,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 11:00",
+      "eventDateTime": "2027-01-03 11:00",
+      "location": "元氣滿屋",
+      "address": "新北市板橋區漢生西路145號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 12,
       "rowIndex": 18,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 10:30",
+      "eventDateTime": "2026-12-25 10:30",
+      "location": "森桌遊",
+      "address": "新北市蘆洲區中山一路120巷3號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 12,
+      "rowIndex": 17,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-20-2026 11:00",
       "eventDateTime": "2026-12-20 11:00",
@@ -39,7 +83,7 @@
     },
     {
       "pageNo": 12,
-      "rowIndex": 16,
+      "rowIndex": 15,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-12-2026 13:00",
       "eventDateTime": "2026-12-12 13:00",
@@ -50,23 +94,12 @@
     },
     {
       "pageNo": 12,
-      "rowIndex": 17,
+      "rowIndex": 16,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-12-2026 13:00",
       "eventDateTime": "2026-12-12 13:00",
       "location": "The ONE集換式卡牌會所",
       "address": "臺北市大安區復興南路一段103號9樓之2",
-      "rank": "-",
-      "lp": "-"
-    },
-    {
-      "pageNo": 12,
-      "rowIndex": 15,
-      "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "12-12-2026 10:30",
-      "eventDateTime": "2026-12-12 10:30",
-      "location": "松鼠窩桌遊館",
-      "address": "新北市三重區重新路一段78號2樓",
       "rank": "-",
       "lp": "-"
     },

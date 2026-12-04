@@ -1,8 +1,8 @@
 {
   "id": "tw51496473",
   "url": "https://asia.pokemon-card.com/tw/users/tw51496473/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-26T09:14:06.002Z",
-  "totalEvents": 115,
+  "fetchedAt": "2026-12-04T02:13:43.928Z",
+  "totalEvents": 119,
   "participatedTournaments": [
     {
       "pageNo": 5,
@@ -27,6 +27,17 @@
       "lp": "-"
     },
     {
+      "pageNo": 6,
+      "rowIndex": 19,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-17-2027 10:00",
+      "eventDateTime": "2027-01-17 10:00",
+      "location": "楊梅-說書人桌遊舖",
+      "address": "桃園市楊梅區校前路343號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
       "pageNo": 5,
       "rowIndex": 18,
       "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-2 (大師組)",
@@ -34,6 +45,28 @@
       "eventDateTime": "2027-01-09 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 6,
+      "rowIndex": 18,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 14:00",
+      "eventDateTime": "2027-01-03 14:00",
+      "location": "PLAY ONE 壹樂研究所",
+      "address": "桃園市中壢區廣安街44號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 6,
+      "rowIndex": 17,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 10:30",
+      "eventDateTime": "2026-12-25 10:30",
+      "location": "森桌遊",
+      "address": "新北市蘆洲區中山一路120巷3號",
       "rank": "-",
       "lp": "-"
     },
@@ -156,6 +189,17 @@
       "location": "尋夢桌遊",
       "address": "桃園市中壢區長樂街84巷18號",
       "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 6,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "11-29-2026 12:00",
+      "eventDateTime": "2026-11-29 12:00",
+      "location": "新世紀遊戲館",
+      "address": "新竹市北區平和街7號2樓",
+      "rank": "133",
       "lp": "-"
     },
     {
@@ -376,7 +420,7 @@
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
       "rank": "196",
-      "lp": "-"
+      "lp": "6"
     },
     {
       "pageNo": 5,
