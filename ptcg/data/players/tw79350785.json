@@ -1,8 +1,8 @@
 {
   "id": "tw79350785",
   "url": "https://asia.pokemon-card.com/tw/users/tw79350785/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-27T07:09:48.120Z",
-  "totalEvents": 44,
+  "fetchedAt": "2026-12-05T06:46:23.513Z",
+  "totalEvents": 52,
   "participatedTournaments": [
     {
       "pageNo": 3,
@@ -17,12 +17,100 @@
     },
     {
       "pageNo": 3,
+      "rowIndex": 11,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-17-2027 09:30",
+      "eventDateTime": "2027-01-17 09:30",
+      "location": "喬桌遊林森店",
+      "address": "高雄市新興區林森一路178號2樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 9,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-16-2027 10:00",
+      "eventDateTime": "2027-01-16 10:00",
+      "location": "無敵卡牌店",
+      "address": "高雄市苓雅區漢昌街23巷30號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 10,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-16-2027 10:00",
+      "eventDateTime": "2027-01-16 10:00",
+      "location": "兔屋咖啡坊",
+      "address": "高雄市三民區大順二路859號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 7,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 13:30",
+      "eventDateTime": "2027-01-03 13:30",
+      "location": "雙子-高雄鹽埕店",
+      "address": "高雄市鹽埕區田單街17號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 8,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 13:30",
+      "eventDateTime": "2027-01-03 13:30",
+      "location": "藍色的貓",
+      "address": "高雄市岡山區大義二路20號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 6,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-02-2027 13:00",
+      "eventDateTime": "2027-01-02 13:00",
+      "location": "瘋桌遊-益智遊戲專賣店(高雄楠梓店)",
+      "address": "高雄市楠梓區宏昌街2號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 5,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-02-2027 11:00",
+      "eventDateTime": "2027-01-02 11:00",
+      "location": "宮治卡牌遊戲專門店",
+      "address": "高雄市阿蓮區中正路483號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
       "rowIndex": 4,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "12-06-2026 14:00",
-      "eventDateTime": "2026-12-06 14:00",
-      "location": "Play Lab Game 休閒館 高雄",
-      "address": "高雄市三民區建國二路166號",
+      "eventTime": "12-27-2026 14:00",
+      "eventDateTime": "2026-12-27 14:00",
+      "location": "檔案島",
+      "address": "高雄市三民區松江街35號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 12,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-26-2026 13:30",
+      "eventDateTime": "2026-12-26 13:30",
+      "location": "嗷嗚玩具社",
+      "address": "高雄市苓雅區新光路72號3樓",
       "rank": "-",
       "lp": "-"
     },

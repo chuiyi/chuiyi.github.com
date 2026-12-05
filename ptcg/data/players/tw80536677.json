@@ -1,8 +1,8 @@
 {
   "id": "tw80536677",
   "url": "https://asia.pokemon-card.com/tw/users/tw80536677/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-27T09:08:02.575Z",
-  "totalEvents": 12,
+  "fetchedAt": "2026-12-05T08:50:26.070Z",
+  "totalEvents": 17,
   "participatedTournaments": [
     {
       "pageNo": 1,
@@ -12,6 +12,61 @@
       "eventDateTime": "2027-03-13 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 17,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 13:30",
+      "eventDateTime": "2027-01-03 13:30",
+      "location": "藍色的貓",
+      "address": "高雄市岡山區大義二路20號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 14:00",
+      "eventDateTime": "2026-12-27 14:00",
+      "location": "檔案島",
+      "address": "高雄市三民區松江街35號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 15,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 13:00",
+      "eventDateTime": "2026-12-27 13:00",
+      "location": "B ONE桌遊",
+      "address": "高雄市鳳山區北明街117號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 14,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-26-2026 13:30",
+      "eventDateTime": "2026-12-26 13:30",
+      "location": "嗷嗚玩具社",
+      "address": "高雄市苓雅區新光路72號3樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 13,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 11:00",
+      "eventDateTime": "2026-12-25 11:00",
+      "location": "米朧家",
+      "address": "高雄市仁武區八德西路1421號",
       "rank": "-",
       "lp": "-"
     },

@@ -1,8 +1,8 @@
 {
   "id": "tw51610329",
   "url": "https://asia.pokemon-card.com/tw/users/tw51610329/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-27T08:57:29.185Z",
-  "totalEvents": 35,
+  "fetchedAt": "2026-12-05T08:39:34.800Z",
+  "totalEvents": 36,
   "participatedTournaments": [
     {
       "pageNo": 2,
@@ -12,6 +12,17 @@
       "eventDateTime": "2027-01-09 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 13:30",
+      "eventDateTime": "2026-12-25 13:30",
+      "location": "奇幻桌遊複合式餐廳",
+      "address": "新北市土城區裕生路21巷6弄37號B1之7(A15)",
       "rank": "-",
       "lp": "-"
     },
