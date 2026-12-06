@@ -1,8 +1,8 @@
 {
   "id": "tw86299187",
   "url": "https://asia.pokemon-card.com/tw/users/tw86299187/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-28T07:27:11.583Z",
-  "totalEvents": 89,
+  "fetchedAt": "2026-12-06T07:27:55.900Z",
+  "totalEvents": 94,
   "participatedTournaments": [
     {
       "pageNo": 5,
@@ -12,6 +12,61 @@
       "eventDateTime": "2027-02-20 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 14,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 11:00",
+      "eventDateTime": "2027-01-03 11:00",
+      "location": "元氣滿屋",
+      "address": "新北市板橋區漢生西路145號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 13,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-02-2027 13:30",
+      "eventDateTime": "2027-01-02 13:30",
+      "location": "卡卡邦尼樂遊館",
+      "address": "新北市板橋區民生路三段32之2號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 12,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 14:30",
+      "eventDateTime": "2026-12-27 14:30",
+      "location": "南瓜鎮",
+      "address": "新北市三峽區國光街91號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 11,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-26-2026 14:30",
+      "eventDateTime": "2026-12-26 14:30",
+      "location": "兔格樂 桌上休閒館",
+      "address": "新北市板橋區南雅南路一段一巷11號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 10,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 13:30",
+      "eventDateTime": "2026-12-25 13:30",
+      "location": "奇幻桌遊複合式餐廳",
+      "address": "新北市土城區裕生路21巷6弄37號B1之7(A15)",
       "rank": "-",
       "lp": "-"
     },

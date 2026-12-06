@@ -1,8 +1,8 @@
 {
   "id": "tw70158953",
   "url": "https://asia.pokemon-card.com/tw/users/tw70158953/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-28T08:51:14.460Z",
-  "totalEvents": 15,
+  "fetchedAt": "2026-12-06T08:57:57.386Z",
+  "totalEvents": 18,
   "participatedTournaments": [
     {
       "pageNo": 1,
@@ -23,6 +23,39 @@
       "eventDateTime": "2027-02-20 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 18,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-02-2027 13:00",
+      "eventDateTime": "2027-01-02 13:00",
+      "location": "瘋桌遊-益智遊戲專賣店(高雄楠梓店)",
+      "address": "高雄市楠梓區宏昌街2號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 17,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 14:00",
+      "eventDateTime": "2026-12-27 14:00",
+      "location": "檔案島",
+      "address": "高雄市三民區松江街35號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 11:00",
+      "eventDateTime": "2026-12-25 11:00",
+      "location": "米朧家",
+      "address": "高雄市仁武區八德西路1421號",
       "rank": "-",
       "lp": "-"
     },

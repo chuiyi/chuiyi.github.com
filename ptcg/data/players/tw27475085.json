@@ -1,8 +1,8 @@
 {
   "id": "tw27475085",
   "url": "https://asia.pokemon-card.com/tw/users/tw27475085/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-11-28T10:00:27.063Z",
-  "totalEvents": 7,
+  "fetchedAt": "2026-12-06T10:10:55.919Z",
+  "totalEvents": 8,
   "participatedTournaments": [
     {
       "pageNo": 1,
@@ -28,13 +28,24 @@
     },
     {
       "pageNo": 1,
+      "rowIndex": 8,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "11-29-2026 12:00",
+      "eventDateTime": "2026-11-29 12:00",
+      "location": "新世紀遊戲館",
+      "address": "新竹市北區平和街7號2樓",
+      "rank": "103",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
       "rowIndex": 6,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "11-22-2026 13:00",
       "eventDateTime": "2026-11-22 13:00",
       "location": "孩子玩伴-關埔店",
       "address": "新竹市東區關新路85號",
-      "rank": "-",
+      "rank": "28",
       "lp": "-"
     },
     {
