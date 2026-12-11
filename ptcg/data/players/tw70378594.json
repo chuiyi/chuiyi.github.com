@@ -1,8 +1,8 @@
 {
   "id": "tw70378594",
   "url": "https://asia.pokemon-card.com/tw/users/tw70378594/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-04T03:09:51.336Z",
-  "totalEvents": 93,
+  "fetchedAt": "2026-12-11T17:07:33.843Z",
+  "totalEvents": 96,
   "participatedTournaments": [
     {
       "pageNo": 5,
@@ -17,12 +17,45 @@
     },
     {
       "pageNo": 5,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-17-2027 10:00",
+      "eventDateTime": "2027-01-17 10:00",
+      "location": "楊梅-說書人桌遊舖",
+      "address": "桃園市楊梅區校前路343號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 15,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-16-2027 02:00",
+      "eventDateTime": "2027-01-16 02:00",
+      "location": "兔妞桌遊",
+      "address": "桃園市蘆竹區光明路一段60巷22號3樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
       "rowIndex": 6,
       "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-2 (大師組)",
       "eventTime": "01-09-2027 08:30",
       "eventDateTime": "2027-01-09 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 14,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 14:00",
+      "eventDateTime": "2027-01-03 14:00",
+      "location": "PLAY ONE 壹樂研究所",
+      "address": "桃園市中壢區廣安街44號",
       "rank": "-",
       "lp": "-"
     },
@@ -56,8 +89,8 @@
       "eventDateTime": "2026-12-06 14:00",
       "location": "貓腳印 桃園店",
       "address": "桃園市桃園區中華路1號11樓",
-      "rank": "-",
-      "lp": "-"
+      "rank": "7",
+      "lp": "8"
     },
     {
       "pageNo": 5,
@@ -208,7 +241,7 @@
       "activityName": "2026-27 Taiwan Great Ball League Season 1",
       "eventTime": "09-26-2026 10:00",
       "eventDateTime": "2026-09-26 10:00",
-      "location": "宜蘭模羊玩具",
+      "location": "模羊玩具店",
       "address": "宜蘭市 民族路159號",
       "rank": "-",
       "lp": "-"
@@ -330,7 +363,7 @@
       "eventTime": "03-28-2026 14:30",
       "eventDateTime": "2026-03-28 14:30",
       "location": "兔格樂 桌上休閒館",
-      "address": "新北市板橋區南雅南路一段一巷11號1樓",
+      "address": "新北市板橋區大勇街28號2樓",
       "rank": "-",
       "lp": "-"
     },
@@ -461,7 +494,7 @@
       "activityName": "2025-26 Taiwan Great Ball League Season 2",
       "eventTime": "12-06-2025 13:30",
       "eventDateTime": "2025-12-06 13:30",
-      "location": "宜蘭模羊玩具",
+      "location": "模羊玩具店",
       "address": "宜蘭市 民族路159號",
       "rank": "-",
       "lp": "-"
@@ -549,7 +582,7 @@
       "activityName": "2025-26 Taiwan Great Ball League Season 1",
       "eventTime": "09-27-2025 13:30",
       "eventDateTime": "2025-09-27 13:30",
-      "location": "宜蘭模羊玩具",
+      "location": "模羊玩具店",
       "address": "宜蘭市 民族路159號",
       "rank": "1",
       "lp": "20"
@@ -692,7 +725,7 @@
       "activityName": "Great Ball League 2024-25 Season 3 Taiwan",
       "eventTime": "03-22-2025 13:00",
       "eventDateTime": "2025-03-22 13:00",
-      "location": "宜蘭模羊玩具",
+      "location": "模羊玩具店",
       "address": "宜蘭市 民族路159號",
       "rank": "23",
       "lp": "6"

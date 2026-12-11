@@ -1,8 +1,8 @@
 {
   "id": "tw69372013",
   "url": "https://asia.pokemon-card.com/tw/users/tw69372013/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-04T02:37:36.660Z",
-  "totalEvents": 80,
+  "fetchedAt": "2026-12-11T16:34:43.761Z",
+  "totalEvents": 84,
   "participatedTournaments": [
     {
       "pageNo": 4,
@@ -27,6 +27,17 @@
       "lp": "-"
     },
     {
+      "pageNo": 5,
+      "rowIndex": 4,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-16-2027 11:00",
+      "eventDateTime": "2027-01-16 11:00",
+      "location": "鬥樂一中店",
+      "address": "台中市北區尊賢街9號4樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
       "pageNo": 4,
       "rowIndex": 14,
       "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-2 (大師組)",
@@ -34,6 +45,39 @@
       "eventDateTime": "2027-01-09 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 3,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 09:00",
+      "eventDateTime": "2027-01-03 09:00",
+      "location": "嶺東玩咖",
+      "address": "台中市南屯區保安五街98號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 2,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-02-2027 13:00",
+      "eventDateTime": "2027-01-02 13:00",
+      "location": "小蝦米玩具",
+      "address": "台中市西區朝陽街59號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 1,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-02-2027 11:00",
+      "eventDateTime": "2027-01-02 11:00",
+      "location": "兩個世界TwoWorld桌遊館",
+      "address": "台中市沙鹿區晉文路39巷36號",
       "rank": "-",
       "lp": "-"
     },
@@ -56,7 +100,7 @@
       "eventDateTime": "2026-12-06 11:00",
       "location": "Ririco - 集換式卡牌專賣",
       "address": "406台中市北屯區北屯路288號B1",
-      "rank": "-",
+      "rank": "39",
       "lp": "-"
     },
     {
@@ -451,7 +495,7 @@
       "eventTime": "02-21-2026 13:30",
       "eventDateTime": "2026-02-21 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "1",
       "lp": "20"
     },
@@ -506,7 +550,7 @@
       "eventTime": "01-03-2026 13:30",
       "eventDateTime": "2026-01-03 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "-",
       "lp": "-"
     },
@@ -814,7 +858,7 @@
       "eventTime": "09-13-2025 13:30",
       "eventDateTime": "2025-09-13 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "31",
       "lp": "4"
     },
@@ -880,7 +924,7 @@
       "eventTime": "04-19-2025 13:30",
       "eventDateTime": "2025-04-19 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "-",
       "lp": "-"
     }

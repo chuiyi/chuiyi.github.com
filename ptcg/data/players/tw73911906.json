@@ -1,8 +1,8 @@
 {
   "id": "tw73911906",
   "url": "https://asia.pokemon-card.com/tw/users/tw73911906/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-04T02:43:50.690Z",
-  "totalEvents": 80,
+  "fetchedAt": "2026-12-11T16:41:28.499Z",
+  "totalEvents": 81,
   "participatedTournaments": [
     {
       "pageNo": 4,
@@ -38,8 +38,8 @@
       "lp": "-"
     },
     {
-      "pageNo": 4,
-      "rowIndex": 20,
+      "pageNo": 5,
+      "rowIndex": 1,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-03-2027 09:00",
       "eventDateTime": "2027-01-03 09:00",
@@ -58,6 +58,17 @@
       "address": "台北市中山區長春路176號10樓",
       "rank": "-",
       "lp": "-"
+    },
+    {
+      "pageNo": 4,
+      "rowIndex": 20,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-05-2026 13:30",
+      "eventDateTime": "2026-12-05 13:30",
+      "location": "塔普卡桌遊卡牌",
+      "address": "新竹縣竹北市仁義路182號2樓",
+      "rank": "13",
+      "lp": "6"
     },
     {
       "pageNo": 4,

@@ -1,8 +1,8 @@
 {
   "id": "tw02105248",
   "url": "https://asia.pokemon-card.com/tw/users/tw02105248/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-04T01:13:38.730Z",
-  "totalEvents": 80,
+  "fetchedAt": "2026-12-11T15:08:58.459Z",
+  "totalEvents": 84,
   "participatedTournaments": [
     {
       "pageNo": 4,
@@ -28,7 +28,7 @@
     },
     {
       "pageNo": 4,
-      "rowIndex": 20,
+      "rowIndex": 18,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-17-2027 14:00",
       "eventDateTime": "2027-01-17 14:00",
@@ -39,7 +39,7 @@
     },
     {
       "pageNo": 4,
-      "rowIndex": 19,
+      "rowIndex": 17,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-16-2027 14:00",
       "eventDateTime": "2027-01-16 14:00",
@@ -49,8 +49,8 @@
       "lp": "-"
     },
     {
-      "pageNo": 4,
-      "rowIndex": 18,
+      "pageNo": 5,
+      "rowIndex": 2,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-16-2027 11:00",
       "eventDateTime": "2027-01-16 11:00",
@@ -72,7 +72,7 @@
     },
     {
       "pageNo": 4,
-      "rowIndex": 17,
+      "rowIndex": 16,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-03-2027 14:00",
       "eventDateTime": "2027-01-03 14:00",
@@ -83,7 +83,7 @@
     },
     {
       "pageNo": 4,
-      "rowIndex": 16,
+      "rowIndex": 15,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-03-2027 11:00",
       "eventDateTime": "2027-01-03 11:00",
@@ -93,13 +93,35 @@
       "lp": "-"
     },
     {
-      "pageNo": 4,
-      "rowIndex": 15,
+      "pageNo": 5,
+      "rowIndex": 4,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-02-2027 13:30",
+      "eventDateTime": "2027-01-02 13:30",
+      "location": "卡卡邦尼樂遊館",
+      "address": "新北市板橋區民生路三段32之2號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 1,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-02-2027 09:00",
       "eventDateTime": "2027-01-02 09:00",
       "location": "Card Master",
       "address": "100台北市中正區南昌路二段47號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
+      "rowIndex": 3,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 14:30",
+      "eventDateTime": "2026-12-27 14:30",
+      "location": "南瓜鎮",
+      "address": "新北市三峽區國光街91號",
       "rank": "-",
       "lp": "-"
     },
@@ -122,6 +144,28 @@
       "eventDateTime": "2026-12-26 10:00",
       "location": "茶咖",
       "address": "1F., No. 133, Shezhong St.,",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 4,
+      "rowIndex": 20,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 13:30",
+      "eventDateTime": "2026-12-25 13:30",
+      "location": "奇幻桌遊複合式餐廳",
+      "address": "新北市土城區裕生路21巷6弄37號B1之7(A15)",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 4,
+      "rowIndex": 19,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 10:30",
+      "eventDateTime": "2026-12-25 10:30",
+      "location": "森桌遊",
+      "address": "新北市蘆洲區中山一路120巷3號",
       "rank": "-",
       "lp": "-"
     },
@@ -166,8 +210,8 @@
       "eventDateTime": "2026-12-06 14:00",
       "location": "貓腳印松江店",
       "address": "台北市中山區南京東路二段95號B1",
-      "rank": "-",
-      "lp": "-"
+      "rank": "1",
+      "lp": "20"
     },
     {
       "pageNo": 4,
@@ -177,8 +221,8 @@
       "eventDateTime": "2026-12-05 14:00",
       "location": "貓腳印士林店",
       "address": "台北市士林區大西路66號B1",
-      "rank": "-",
-      "lp": "-"
+      "rank": "8",
+      "lp": "8"
     },
     {
       "pageNo": 4,

@@ -1,8 +1,8 @@
 {
   "id": "tw59882595",
   "url": "https://asia.pokemon-card.com/tw/users/tw59882595/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-04T02:36:51.086Z",
-  "totalEvents": 76,
+  "fetchedAt": "2026-12-11T16:34:05.723Z",
+  "totalEvents": 75,
   "participatedTournaments": [
     {
       "pageNo": 4,
@@ -28,7 +28,7 @@
     },
     {
       "pageNo": 4,
-      "rowIndex": 16,
+      "rowIndex": 15,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-16-2027 11:00",
       "eventDateTime": "2027-01-16 11:00",
@@ -45,17 +45,6 @@
       "eventDateTime": "2027-01-09 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
-      "rank": "-",
-      "lp": "-"
-    },
-    {
-      "pageNo": 4,
-      "rowIndex": 15,
-      "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "12-26-2026 11:00",
-      "eventDateTime": "2026-12-26 11:00",
-      "location": "諾亞方舟益智遊戲",
-      "address": "台中市西屯區台灣大道二段910號5樓之1",
       "rank": "-",
       "lp": "-"
     },
@@ -111,8 +100,8 @@
       "eventDateTime": "2026-12-05 13:00",
       "location": "貓腳印-彰化店",
       "address": "彰化縣員林市莒光路398號2樓",
-      "rank": "-",
-      "lp": "-"
+      "rank": "14",
+      "lp": "6"
     },
     {
       "pageNo": 4,
@@ -748,7 +737,7 @@
       "eventTime": "12-08-2024 13:30",
       "eventDateTime": "2024-12-08 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "-",
       "lp": "-"
     },

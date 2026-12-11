@@ -1,8 +1,8 @@
 {
   "id": "tw97138451",
   "url": "https://asia.pokemon-card.com/tw/users/tw97138451/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-04T03:47:52.408Z",
-  "totalEvents": 75,
+  "fetchedAt": "2026-12-11T17:45:27.691Z",
+  "totalEvents": 76,
   "participatedTournaments": [
     {
       "pageNo": 4,
@@ -24,6 +24,17 @@
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
       "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 4,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-06-2026 11:00",
+      "eventDateTime": "2026-12-06 11:00",
+      "location": "Ririco - 集換式卡牌專賣",
+      "address": "406台中市北屯區北屯路288號B1",
+      "rank": "21",
       "lp": "-"
     },
     {
@@ -231,7 +242,7 @@
       "eventTime": "02-21-2026 13:30",
       "eventDateTime": "2026-02-21 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "4",
       "lp": "10"
     },
@@ -319,7 +330,7 @@
       "eventTime": "01-03-2026 13:30",
       "eventDateTime": "2026-01-03 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "2",
       "lp": "12"
     },

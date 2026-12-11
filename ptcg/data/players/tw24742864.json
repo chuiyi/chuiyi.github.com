@@ -1,8 +1,8 @@
 {
   "id": "tw24742864",
   "url": "https://asia.pokemon-card.com/tw/users/tw24742864/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-04T05:09:37.918Z",
-  "totalEvents": 174,
+  "fetchedAt": "2026-12-11T19:09:24.044Z",
+  "totalEvents": 176,
   "participatedTournaments": [
     {
       "pageNo": 8,
@@ -116,6 +116,28 @@
     },
     {
       "pageNo": 9,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 14:30",
+      "eventDateTime": "2026-12-27 14:30",
+      "location": "南瓜鎮",
+      "address": "新北市三峽區國光街91號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 9,
+      "rowIndex": 15,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 10:30",
+      "eventDateTime": "2026-12-27 10:30",
+      "location": "Magic Star卡牌店",
+      "address": "台北市大安區和平東路二段231號2樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 9,
       "rowIndex": 6,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-20-2026 11:00",
@@ -177,7 +199,7 @@
       "eventDateTime": "2026-12-06 14:00",
       "location": "貓腳印松江店",
       "address": "台北市中山區南京東路二段95號B1",
-      "rank": "-",
+      "rank": "56",
       "lp": "-"
     },
     {
@@ -561,7 +583,7 @@
       "eventTime": "03-28-2026 14:30",
       "eventDateTime": "2026-03-28 14:30",
       "location": "兔格樂 桌上休閒館",
-      "address": "新北市板橋區南雅南路一段一巷11號1樓",
+      "address": "新北市板橋區大勇街28號2樓",
       "rank": "-",
       "lp": "-"
     },
@@ -957,7 +979,7 @@
       "eventTime": "01-10-2026 15:00",
       "eventDateTime": "2026-01-10 15:00",
       "location": "兔格樂 桌上休閒館",
-      "address": "新北市板橋區南雅南路一段一巷11號1樓",
+      "address": "新北市板橋區大勇街28號2樓",
       "rank": "11",
       "lp": "6"
     },
@@ -1100,7 +1122,7 @@
       "eventTime": "12-07-2025 15:00",
       "eventDateTime": "2025-12-07 15:00",
       "location": "兔格樂 桌上休閒館",
-      "address": "新北市板橋區南雅南路一段一巷11號1樓",
+      "address": "新北市板橋區大勇街28號2樓",
       "rank": "12",
       "lp": "6"
     },

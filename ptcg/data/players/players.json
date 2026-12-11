@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:45:02.703Z",
+  "generated_at": "2026-12-11T19:26:59.032Z",
   "generated_by": "scrape_players.js",
   "total_players": 7529,
   "players": [
@@ -179,7 +179,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:14:58.492Z",
+      "last_scraped_at": "2026-12-11T19:15:03.226Z",
       "source_file": "tw00251299.json",
       "note": ""
     },
@@ -260,7 +260,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:20:57.984Z",
+      "last_scraped_at": "2026-12-11T16:18:18.846Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -278,7 +278,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:11:37.189Z",
+      "last_scraped_at": "2026-12-11T14:06:40.480Z",
       "source_file": "tw00387540.json",
       "note": ""
     },
@@ -539,7 +539,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:22:29.726Z",
+      "last_scraped_at": "2026-12-11T18:19:43.850Z",
       "source_file": "tw00787146.json",
       "note": ""
     },
@@ -629,7 +629,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:01:41.325Z",
+      "last_scraped_at": "2026-12-11T19:00:55.628Z",
       "source_file": "tw00968448.json",
       "note": ""
     },
@@ -692,7 +692,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:00:28.272Z",
+      "last_scraped_at": "2026-12-11T15:57:27.432Z",
       "source_file": "tw01012666.json",
       "note": ""
     },
@@ -962,7 +962,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:40:18.415Z",
+      "last_scraped_at": "2026-12-11T18:38:24.647Z",
       "source_file": "tw01478107.json",
       "note": ""
     },
@@ -1196,7 +1196,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:26:36.332Z",
+      "last_scraped_at": "2026-12-11T17:24:24.676Z",
       "source_file": "tw01856787.json",
       "note": ""
     },
@@ -1232,7 +1232,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:35:53.801Z",
+      "last_scraped_at": "2026-12-11T14:31:32.280Z",
       "source_file": "tw01909140.json",
       "note": ""
     },
@@ -1295,7 +1295,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:35:05.206Z",
+      "last_scraped_at": "2026-12-11T18:32:30.138Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -1331,7 +1331,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:48:38.374Z",
+      "last_scraped_at": "2026-12-11T17:45:49.549Z",
       "source_file": "tw02018335.json",
       "note": ""
     },
@@ -1358,7 +1358,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:13:38.743Z",
+      "last_scraped_at": "2026-12-11T15:08:58.466Z",
       "source_file": "tw02105248.json",
       "note": ""
     },
@@ -1367,7 +1367,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:45:53.686Z",
+      "last_scraped_at": "2026-12-11T15:42:21.160Z",
       "source_file": "tw02106832.json",
       "note": ""
     },
@@ -1511,7 +1511,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:19:04.626Z",
+      "last_scraped_at": "2026-12-11T16:16:25.755Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -1637,7 +1637,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:47:28.735Z",
+      "last_scraped_at": "2026-12-11T14:42:52.563Z",
       "source_file": "tw02559687.json",
       "note": ""
     },
@@ -1853,7 +1853,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:11:50.928Z",
+      "last_scraped_at": "2026-12-11T16:09:01.438Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -1880,7 +1880,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:45:15.614Z",
+      "last_scraped_at": "2026-12-11T18:43:25.650Z",
       "source_file": "tw02856732.json",
       "note": ""
     },
@@ -1979,7 +1979,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:12:25.316Z",
+      "last_scraped_at": "2026-12-11T19:12:18.663Z",
       "source_file": "tw03063725.json",
       "note": ""
     },
@@ -2240,7 +2240,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:09:23.598Z",
+      "last_scraped_at": "2026-12-11T18:06:29.743Z",
       "source_file": "tw03389371.json",
       "note": ""
     },
@@ -2312,7 +2312,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:46:40.263Z",
+      "last_scraped_at": "2026-12-11T18:44:42.251Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -2735,7 +2735,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:17:44.550Z",
+      "last_scraped_at": "2026-12-11T16:15:00.392Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -2753,7 +2753,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:45:21.577Z",
+      "last_scraped_at": "2026-12-11T16:43:00.926Z",
       "source_file": "tw04061481.json",
       "note": ""
     },
@@ -2843,7 +2843,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:18:59.575Z",
+      "last_scraped_at": "2026-12-11T18:16:13.775Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -3005,7 +3005,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:19:03.430Z",
+      "last_scraped_at": "2026-12-11T16:16:24.400Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -3014,7 +3014,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:34:44.255Z",
+      "last_scraped_at": "2026-12-11T16:32:03.416Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -3131,7 +3131,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:26:29.966Z",
+      "last_scraped_at": "2026-12-11T18:23:42.072Z",
       "source_file": "tw04564553.json",
       "note": ""
     },
@@ -3221,7 +3221,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:04:40.298Z",
+      "last_scraped_at": "2026-12-11T19:04:04.067Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -3230,7 +3230,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:09:06.992Z",
+      "last_scraped_at": "2026-12-11T15:04:09.916Z",
       "source_file": "tw04722294.json",
       "note": ""
     },
@@ -3572,7 +3572,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:21:07.483Z",
+      "last_scraped_at": "2026-12-11T18:18:22.152Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -3581,7 +3581,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:14:42.269Z",
+      "last_scraped_at": "2026-12-11T19:14:46.152Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -3689,7 +3689,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:22:32.311Z",
+      "last_scraped_at": "2026-12-11T18:19:46.066Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -3977,7 +3977,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:07:47.901Z",
+      "last_scraped_at": "2026-12-11T14:02:49.067Z",
       "source_file": "tw05925639.json",
       "note": ""
     },
@@ -4022,7 +4022,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:05:29.248Z",
+      "last_scraped_at": "2026-12-11T16:02:35.849Z",
       "source_file": "tw05980017.json",
       "note": ""
     },
@@ -4346,7 +4346,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:46:38.984Z",
+      "last_scraped_at": "2026-12-11T18:44:41.016Z",
       "source_file": "tw06393443.json",
       "note": ""
     },
@@ -4355,7 +4355,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:10:15.737Z",
+      "last_scraped_at": "2026-12-11T16:07:24.506Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -4382,7 +4382,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:25:52.473Z",
+      "last_scraped_at": "2026-12-11T14:21:20.270Z",
       "source_file": "tw06441088.json",
       "note": ""
     },
@@ -4832,7 +4832,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:36:03.069Z",
+      "last_scraped_at": "2026-12-11T16:33:18.642Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -5102,7 +5102,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:02:23.560Z",
+      "last_scraped_at": "2026-12-11T19:01:38.675Z",
       "source_file": "tw07333117.json",
       "note": ""
     },
@@ -5147,7 +5147,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:01:46.447Z",
+      "last_scraped_at": "2026-12-11T14:56:47.292Z",
       "source_file": "tw07410887.json",
       "note": ""
     },
@@ -5183,7 +5183,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:20:43.273Z",
+      "last_scraped_at": "2026-12-11T15:16:19.362Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -5813,7 +5813,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:57:40.152Z",
+      "last_scraped_at": "2026-12-11T17:54:45.597Z",
       "source_file": "tw08560123.json",
       "note": ""
     },
@@ -5822,7 +5822,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:17:12.451Z",
+      "last_scraped_at": "2026-12-11T18:14:28.651Z",
       "source_file": "tw08615728.json",
       "note": ""
     },
@@ -5966,7 +5966,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:31:46.502Z",
+      "last_scraped_at": "2026-12-11T16:29:12.610Z",
       "source_file": "tw08814300.json",
       "note": ""
     },
@@ -6119,7 +6119,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:16:41.863Z",
+      "last_scraped_at": "2026-12-11T19:16:49.591Z",
       "source_file": "tw08969542.json",
       "note": ""
     },
@@ -6164,7 +6164,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:21:06.288Z",
+      "last_scraped_at": "2026-12-11T18:18:20.787Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -6335,7 +6335,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:03:24.051Z",
+      "last_scraped_at": "2026-12-11T19:02:45.696Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -6353,7 +6353,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:44:13.705Z",
+      "last_scraped_at": "2026-12-11T16:41:52.807Z",
       "source_file": "tw09261132.json",
       "note": ""
     },
@@ -6506,7 +6506,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:51:20.362Z",
+      "last_scraped_at": "2026-12-11T15:47:56.783Z",
       "source_file": "tw09468385.json",
       "note": ""
     },
@@ -6515,7 +6515,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:18:55.977Z",
+      "last_scraped_at": "2026-12-11T15:14:32.641Z",
       "source_file": "tw09472918.json",
       "note": ""
     },
@@ -6551,7 +6551,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:46:52.951Z",
+      "last_scraped_at": "2026-12-11T16:44:40.080Z",
       "source_file": "tw09490592.json",
       "note": ""
     },
@@ -6596,7 +6596,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:24:33.024Z",
+      "last_scraped_at": "2026-12-11T15:20:23.710Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -6623,7 +6623,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:18:29.336Z",
+      "last_scraped_at": "2026-12-11T19:18:44.893Z",
       "source_file": "tw09638604.json",
       "note": ""
     },
@@ -6686,7 +6686,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:28:54.984Z",
+      "last_scraped_at": "2026-12-11T18:26:07.897Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7010,7 +7010,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:53:37.923Z",
+      "last_scraped_at": "2026-12-11T15:50:21.895Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7136,7 +7136,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:16:43.092Z",
+      "last_scraped_at": "2026-12-11T19:16:50.711Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7208,7 +7208,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:07:52.555Z",
+      "last_scraped_at": "2026-12-11T15:02:51.960Z",
       "source_file": "tw10410998.json",
       "note": ""
     },
@@ -7271,7 +7271,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:49:35.840Z",
+      "last_scraped_at": "2026-12-11T14:44:48.400Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7802,7 +7802,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:29:24.696Z",
+      "last_scraped_at": "2026-12-11T14:24:51.905Z",
       "source_file": "tw11292760.json",
       "note": ""
     },
@@ -7883,7 +7883,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:35:03.680Z",
+      "last_scraped_at": "2026-12-11T18:32:28.754Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7901,7 +7901,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:28:41.754Z",
+      "last_scraped_at": "2026-12-11T17:26:36.930Z",
       "source_file": "tw11498239.json",
       "note": ""
     },
@@ -7973,7 +7973,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:00:57.332Z",
+      "last_scraped_at": "2026-12-11T15:57:57.296Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7991,7 +7991,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:40:40.897Z",
+      "last_scraped_at": "2026-12-11T15:36:43.951Z",
       "source_file": "tw11642031.json",
       "note": ""
     },
@@ -8036,7 +8036,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:56:47.362Z",
+      "last_scraped_at": "2026-12-11T14:51:49.450Z",
       "source_file": "tw11739209.json",
       "note": ""
     },
@@ -8099,7 +8099,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:35:02.663Z",
+      "last_scraped_at": "2026-12-11T18:32:27.446Z",
       "source_file": "tw11795582.json",
       "note": ""
     },
@@ -8198,7 +8198,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:49:08.171Z",
+      "last_scraped_at": "2026-12-11T17:46:18.316Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -8252,7 +8252,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:43:35.991Z",
+      "last_scraped_at": "2026-12-11T15:39:58.049Z",
       "source_file": "tw12035691.json",
       "note": ""
     },
@@ -8351,7 +8351,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:15:53.585Z",
+      "last_scraped_at": "2026-12-11T16:13:07.249Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -8450,7 +8450,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:46:29.980Z",
+      "last_scraped_at": "2026-12-11T17:44:06.863Z",
       "source_file": "tw12229939.json",
       "note": ""
     },
@@ -8792,7 +8792,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:03:52.797Z",
+      "last_scraped_at": "2026-12-11T16:00:56.514Z",
       "source_file": "tw12769027.json",
       "note": ""
     },
@@ -9080,7 +9080,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:00:53.824Z",
+      "last_scraped_at": "2026-12-11T15:57:53.632Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -9341,7 +9341,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:35:13.658Z",
+      "last_scraped_at": "2026-12-11T18:32:39.513Z",
       "source_file": "tw13420511.json",
       "note": ""
     },
@@ -9395,7 +9395,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:36:05.017Z",
+      "last_scraped_at": "2026-12-11T18:33:32.679Z",
       "source_file": "tw13454619.json",
       "note": ""
     },
@@ -9404,7 +9404,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:38:46.453Z",
+      "last_scraped_at": "2026-12-11T18:36:49.715Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -9485,7 +9485,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:03:18.991Z",
+      "last_scraped_at": "2026-12-11T13:58:19.932Z",
       "source_file": "tw13624938.json",
       "note": ""
     },
@@ -9494,7 +9494,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:58:34.140Z",
+      "last_scraped_at": "2026-12-11T18:57:31.320Z",
       "source_file": "tw13638158.json",
       "note": ""
     },
@@ -9539,7 +9539,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:13:38.167Z",
+      "last_scraped_at": "2026-12-11T19:13:41.427Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -9638,7 +9638,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:44:00.866Z",
+      "last_scraped_at": "2026-12-11T18:42:07.779Z",
       "source_file": "tw13830995.json",
       "note": ""
     },
@@ -9728,7 +9728,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:00:36.691Z",
+      "last_scraped_at": "2026-12-11T14:55:35.487Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -9773,7 +9773,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:07:09.024Z",
+      "last_scraped_at": "2026-12-11T19:06:41.234Z",
       "source_file": "tw13997688.json",
       "note": ""
     },
@@ -9836,7 +9836,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:24:38.319Z",
+      "last_scraped_at": "2026-12-11T18:21:50.205Z",
       "source_file": "tw14152067.json",
       "note": ""
     },
@@ -10403,7 +10403,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:43:03.804Z",
+      "last_scraped_at": "2026-12-11T16:40:49.369Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -10520,7 +10520,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:31:50.970Z",
+      "last_scraped_at": "2026-12-11T16:29:16.793Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -10556,7 +10556,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:07:43.883Z",
+      "last_scraped_at": "2026-12-11T16:04:54.153Z",
       "source_file": "tw15026318.json",
       "note": ""
     },
@@ -10772,7 +10772,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:15:44.858Z",
+      "last_scraped_at": "2026-12-11T19:15:52.904Z",
       "source_file": "tw15363665.json",
       "note": ""
     },
@@ -10907,7 +10907,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:42:28.301Z",
+      "last_scraped_at": "2026-12-11T15:38:42.361Z",
       "source_file": "tw15533641.json",
       "note": ""
     },
@@ -11042,7 +11042,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:43:13.708Z",
+      "last_scraped_at": "2026-12-11T17:40:45.127Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -11294,7 +11294,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:38:41.327Z",
+      "last_scraped_at": "2026-12-11T14:34:15.447Z",
       "source_file": "tw16132632.json",
       "note": ""
     },
@@ -11312,7 +11312,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:13:45.115Z",
+      "last_scraped_at": "2026-12-11T16:10:59.582Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -11645,7 +11645,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:26:49.687Z",
+      "last_scraped_at": "2026-12-11T16:24:17.813Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -11654,7 +11654,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:31:59.118Z",
+      "last_scraped_at": "2026-12-11T15:27:49.440Z",
       "source_file": "tw16645990.json",
       "note": ""
     },
@@ -11699,7 +11699,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:38:18.732Z",
+      "last_scraped_at": "2026-12-11T17:36:17.483Z",
       "source_file": "tw16728082.json",
       "note": ""
     },
@@ -11861,7 +11861,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:17:50.671Z",
+      "last_scraped_at": "2026-12-11T15:13:28.029Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -12077,7 +12077,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:20:47.295Z",
+      "last_scraped_at": "2026-12-11T15:16:22.876Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -12635,7 +12635,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:54:28.707Z",
+      "last_scraped_at": "2026-12-11T17:51:39.596Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -12752,7 +12752,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:21:42.383Z",
+      "last_scraped_at": "2026-12-11T18:18:56.776Z",
       "source_file": "tw18243923.json",
       "note": ""
     },
@@ -12761,7 +12761,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:43:37.364Z",
+      "last_scraped_at": "2026-12-11T15:39:59.114Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -13004,7 +13004,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:40:15.345Z",
+      "last_scraped_at": "2026-12-11T14:35:51.900Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -13013,7 +13013,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:18:47.813Z",
+      "last_scraped_at": "2026-12-11T18:16:00.126Z",
       "source_file": "tw18641143.json",
       "note": ""
     },
@@ -13229,7 +13229,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:41:34.888Z",
+      "last_scraped_at": "2026-12-11T15:37:44.178Z",
       "source_file": "tw18906406.json",
       "note": ""
     },
@@ -13526,7 +13526,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:28:24.281Z",
+      "last_scraped_at": "2026-12-11T17:26:19.904Z",
       "source_file": "tw19377792.json",
       "note": ""
     },
@@ -13670,7 +13670,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:03:42.366Z",
+      "last_scraped_at": "2026-12-11T18:00:56.968Z",
       "source_file": "tw19522331.json",
       "note": ""
     },
@@ -13823,7 +13823,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:23:59.588Z",
+      "last_scraped_at": "2026-12-11T18:21:10.939Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -13940,7 +13940,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:58:09.430Z",
+      "last_scraped_at": "2026-12-11T18:57:05.969Z",
       "source_file": "tw20116252.json",
       "note": ""
     },
@@ -14930,7 +14930,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:09:26.770Z",
+      "last_scraped_at": "2026-12-11T16:06:34.877Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -14966,7 +14966,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:48:51.553Z",
+      "last_scraped_at": "2026-12-11T18:47:07.798Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -15029,7 +15029,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:26:52.244Z",
+      "last_scraped_at": "2026-12-11T16:24:20.072Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -15524,7 +15524,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:21:13.438Z",
+      "last_scraped_at": "2026-12-11T19:21:35.673Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -15542,7 +15542,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:27:18.666Z",
+      "last_scraped_at": "2026-12-11T18:24:28.527Z",
       "source_file": "tw22513278.json",
       "note": ""
     },
@@ -15551,7 +15551,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:18:49.378Z",
+      "last_scraped_at": "2026-12-11T14:14:05.620Z",
       "source_file": "tw22529091.json",
       "note": ""
     },
@@ -15605,7 +15605,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:07:29.951Z",
+      "last_scraped_at": "2026-12-11T17:05:31.856Z",
       "source_file": "tw22611326.json",
       "note": ""
     },
@@ -15956,7 +15956,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:42:15.765Z",
+      "last_scraped_at": "2026-12-11T18:40:18.503Z",
       "source_file": "tw23205294.json",
       "note": ""
     },
@@ -15974,7 +15974,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:58:53.229Z",
+      "last_scraped_at": "2026-12-11T16:56:43.938Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -16253,7 +16253,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:07:29.405Z",
+      "last_scraped_at": "2026-12-11T18:04:33.134Z",
       "source_file": "tw23712439.json",
       "note": ""
     },
@@ -16271,7 +16271,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:23:45.358Z",
+      "last_scraped_at": "2026-12-11T14:19:03.668Z",
       "source_file": "tw23764220.json",
       "note": ""
     },
@@ -16379,7 +16379,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:57:26.194Z",
+      "last_scraped_at": "2026-12-11T16:55:15.907Z",
       "source_file": "tw23930741.json",
       "note": ""
     },
@@ -16595,7 +16595,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:11:58.583Z",
+      "last_scraped_at": "2026-12-11T19:11:52.213Z",
       "source_file": "tw24266071.json",
       "note": ""
     },
@@ -16685,7 +16685,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:48:03.402Z",
+      "last_scraped_at": "2026-12-11T18:46:11.873Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -16793,7 +16793,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:35:41.319Z",
+      "last_scraped_at": "2026-12-11T18:33:07.067Z",
       "source_file": "tw24609089.json",
       "note": ""
     },
@@ -16892,7 +16892,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:09:37.925Z",
+      "last_scraped_at": "2026-12-11T19:09:24.054Z",
       "source_file": "tw24742864.json",
       "note": ""
     },
@@ -16928,7 +16928,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:19:02.147Z",
+      "last_scraped_at": "2026-12-11T16:16:23.247Z",
       "source_file": "tw24854365.json",
       "note": ""
     },
@@ -16973,7 +16973,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:43:19.607Z",
+      "last_scraped_at": "2026-12-11T15:39:33.411Z",
       "source_file": "tw24889276.json",
       "note": ""
     },
@@ -16991,7 +16991,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:43:36.130Z",
+      "last_scraped_at": "2026-12-11T17:41:06.474Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -17081,7 +17081,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:00:42.986Z",
+      "last_scraped_at": "2026-12-11T18:59:51.385Z",
       "source_file": "tw25000553.json",
       "note": ""
     },
@@ -17603,7 +17603,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:43:05.239Z",
+      "last_scraped_at": "2026-12-11T16:40:50.674Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -17783,7 +17783,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:43:32.537Z",
+      "last_scraped_at": "2026-12-11T17:41:03.161Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -17801,7 +17801,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:10:39.376Z",
+      "last_scraped_at": "2026-12-11T19:10:30.142Z",
       "source_file": "tw26020639.json",
       "note": ""
     },
@@ -17864,7 +17864,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:58:42.607Z",
+      "last_scraped_at": "2026-12-11T18:57:42.996Z",
       "source_file": "tw26095879.json",
       "note": ""
     },
@@ -17909,7 +17909,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:02:56.389Z",
+      "last_scraped_at": "2026-12-11T14:57:56.616Z",
       "source_file": "tw26175828.json",
       "note": ""
     },
@@ -18107,7 +18107,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:41:30.931Z",
+      "last_scraped_at": "2026-12-11T18:39:39.817Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -18116,7 +18116,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:41:20.226Z",
+      "last_scraped_at": "2026-12-11T18:39:28.952Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -18152,7 +18152,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:56:27.956Z",
+      "last_scraped_at": "2026-12-11T15:53:29.214Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -18242,7 +18242,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:26:51.039Z",
+      "last_scraped_at": "2026-12-11T16:24:18.902Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -18737,7 +18737,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:59:03.077Z",
+      "last_scraped_at": "2026-12-11T14:54:03.158Z",
       "source_file": "tw27347873.json",
       "note": ""
     },
@@ -18773,7 +18773,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:41:33.263Z",
+      "last_scraped_at": "2026-12-11T16:39:00.924Z",
       "source_file": "tw27395288.json",
       "note": ""
     },
@@ -18908,7 +18908,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:18:49.119Z",
+      "last_scraped_at": "2026-12-11T18:16:01.541Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -18917,7 +18917,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:51:24.779Z",
+      "last_scraped_at": "2026-12-11T14:46:44.665Z",
       "source_file": "tw27568465.json",
       "note": ""
     },
@@ -18962,7 +18962,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:31:30.020Z",
+      "last_scraped_at": "2026-12-11T18:28:44.928Z",
       "source_file": "tw27632184.json",
       "note": ""
     },
@@ -19052,7 +19052,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:07:55.102Z",
+      "last_scraped_at": "2026-12-11T19:07:30.799Z",
       "source_file": "tw27736985.json",
       "note": ""
     },
@@ -19340,7 +19340,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:17:34.350Z",
+      "last_scraped_at": "2026-12-11T14:12:42.330Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -19511,7 +19511,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:03:06.819Z",
+      "last_scraped_at": "2026-12-11T19:02:25.689Z",
       "source_file": "tw28431329.json",
       "note": ""
     },
@@ -19601,7 +19601,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:14:40.260Z",
+      "last_scraped_at": "2026-12-11T19:14:44.593Z",
       "source_file": "tw28562107.json",
       "note": ""
     },
@@ -19610,7 +19610,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:02:50.353Z",
+      "last_scraped_at": "2026-12-11T19:02:09.388Z",
       "source_file": "tw28566073.json",
       "note": ""
     },
@@ -19745,7 +19745,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:44:49.619Z",
+      "last_scraped_at": "2026-12-11T15:41:13.672Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -19916,7 +19916,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:21:41.619Z",
+      "last_scraped_at": "2026-12-11T19:22:06.493Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -19943,7 +19943,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:26:12.751Z",
+      "last_scraped_at": "2026-12-11T17:24:02.576Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -20114,7 +20114,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:51:07.124Z",
+      "last_scraped_at": "2026-12-11T16:48:49.581Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -20123,7 +20123,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:28:33.835Z",
+      "last_scraped_at": "2026-12-11T16:26:02.126Z",
       "source_file": "tw29404493.json",
       "note": ""
     },
@@ -20141,7 +20141,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:21:11.776Z",
+      "last_scraped_at": "2026-12-11T19:21:34.550Z",
       "source_file": "tw29437004.json",
       "note": ""
     },
@@ -20186,7 +20186,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:54:24.546Z",
+      "last_scraped_at": "2026-12-11T17:51:36.094Z",
       "source_file": "tw29518941.json",
       "note": ""
     },
@@ -20195,7 +20195,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:34:32.080Z",
+      "last_scraped_at": "2026-12-11T14:30:09.651Z",
       "source_file": "tw29536370.json",
       "note": ""
     },
@@ -20294,7 +20294,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:54:28.769Z",
+      "last_scraped_at": "2026-12-11T18:53:10.740Z",
       "source_file": "tw29731640.json",
       "note": ""
     },
@@ -20465,7 +20465,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:57:31.457Z",
+      "last_scraped_at": "2026-12-11T17:54:37.058Z",
       "source_file": "tw30011078.json",
       "note": ""
     },
@@ -20627,7 +20627,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:58:16.270Z",
+      "last_scraped_at": "2026-12-11T14:53:16.174Z",
       "source_file": "tw30267620.json",
       "note": ""
     },
@@ -20780,7 +20780,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:06:51.913Z",
+      "last_scraped_at": "2026-12-11T19:06:24.405Z",
       "source_file": "tw30477292.json",
       "note": ""
     },
@@ -20987,7 +20987,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:53:36.300Z",
+      "last_scraped_at": "2026-12-11T15:50:20.815Z",
       "source_file": "tw30898169.json",
       "note": ""
     },
@@ -21347,7 +21347,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:11:49.304Z",
+      "last_scraped_at": "2026-12-11T16:09:00.341Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -21743,7 +21743,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:50:21.687Z",
+      "last_scraped_at": "2026-12-11T14:45:34.455Z",
       "source_file": "tw32020032.json",
       "note": ""
     },
@@ -21842,7 +21842,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:41:29.429Z",
+      "last_scraped_at": "2026-12-11T18:39:38.429Z",
       "source_file": "tw32141014.json",
       "note": ""
     },
@@ -21905,7 +21905,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:55:57.578Z",
+      "last_scraped_at": "2026-12-11T17:53:06.646Z",
       "source_file": "tw32214798.json",
       "note": ""
     },
@@ -21923,7 +21923,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:46:41.436Z",
+      "last_scraped_at": "2026-12-11T18:44:43.423Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -22121,7 +22121,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:49:07.048Z",
+      "last_scraped_at": "2026-12-11T17:46:17.234Z",
       "source_file": "tw32509631.json",
       "note": ""
     },
@@ -22319,7 +22319,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:58:59.880Z",
+      "last_scraped_at": "2026-12-11T18:58:03.380Z",
       "source_file": "tw32717439.json",
       "note": ""
     },
@@ -22328,7 +22328,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:03:22.904Z",
+      "last_scraped_at": "2026-12-11T19:02:44.570Z",
       "source_file": "tw32722359.json",
       "note": ""
     },
@@ -22382,7 +22382,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:04:40.227Z",
+      "last_scraped_at": "2026-12-11T16:01:46.995Z",
       "source_file": "tw32830944.json",
       "note": ""
     },
@@ -22553,7 +22553,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:38:20.354Z",
+      "last_scraped_at": "2026-12-11T17:36:18.659Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -22571,7 +22571,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:50:39.644Z",
+      "last_scraped_at": "2026-12-11T18:49:05.176Z",
       "source_file": "tw33002183.json",
       "note": ""
     },
@@ -22643,7 +22643,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:22:04.534Z",
+      "last_scraped_at": "2026-12-11T19:22:30.245Z",
       "source_file": "tw33097520.json",
       "note": ""
     },
@@ -22832,7 +22832,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:56:02.764Z",
+      "last_scraped_at": "2026-12-11T16:53:51.710Z",
       "source_file": "tw33433069.json",
       "note": ""
     },
@@ -22931,7 +22931,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:33:05.817Z",
+      "last_scraped_at": "2026-12-11T14:28:40.669Z",
       "source_file": "tw33544977.json",
       "note": ""
     },
@@ -23030,7 +23030,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:19:55.774Z",
+      "last_scraped_at": "2026-12-11T16:17:18.297Z",
       "source_file": "tw33742727.json",
       "note": ""
     },
@@ -23048,7 +23048,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:24:34.625Z",
+      "last_scraped_at": "2026-12-11T15:20:24.846Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -23867,7 +23867,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:48:04.565Z",
+      "last_scraped_at": "2026-12-11T18:46:13.054Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -24290,7 +24290,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:20:00.814Z",
+      "last_scraped_at": "2026-12-11T14:15:19.908Z",
       "source_file": "tw35707148.json",
       "note": ""
     },
@@ -24308,7 +24308,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:47:07.262Z",
+      "last_scraped_at": "2026-12-11T17:44:43.295Z",
       "source_file": "tw35717087.json",
       "note": ""
     },
@@ -24326,7 +24326,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:09:13.747Z",
+      "last_scraped_at": "2026-12-11T17:06:56.708Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -24551,7 +24551,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:51:21.423Z",
+      "last_scraped_at": "2026-12-11T15:47:57.786Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -24605,7 +24605,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:41:19.070Z",
+      "last_scraped_at": "2026-12-11T18:39:27.793Z",
       "source_file": "tw36138720.json",
       "note": ""
     },
@@ -25064,7 +25064,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:08:43.843Z",
+      "last_scraped_at": "2026-12-11T18:05:48.566Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -25082,7 +25082,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:06:13.621Z",
+      "last_scraped_at": "2026-12-11T14:01:12.434Z",
       "source_file": "tw36759052.json",
       "note": ""
     },
@@ -25091,7 +25091,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:55:59.172Z",
+      "last_scraped_at": "2026-12-11T17:53:07.705Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -25487,7 +25487,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:33:09.410Z",
+      "last_scraped_at": "2026-12-11T17:31:11.228Z",
       "source_file": "tw37257975.json",
       "note": ""
     },
@@ -25685,7 +25685,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:00:35.132Z",
+      "last_scraped_at": "2026-12-11T14:55:34.482Z",
       "source_file": "tw37556303.json",
       "note": ""
     },
@@ -25874,7 +25874,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:38:20.255Z",
+      "last_scraped_at": "2026-12-11T18:35:57.604Z",
       "source_file": "tw37870020.json",
       "note": ""
     },
@@ -25892,7 +25892,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:25:55.088Z",
+      "last_scraped_at": "2026-12-11T17:23:44.717Z",
       "source_file": "tw37918429.json",
       "note": ""
     },
@@ -25973,7 +25973,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:09:24.372Z",
+      "last_scraped_at": "2026-12-11T16:06:32.208Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -25982,7 +25982,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:24:52.097Z",
+      "last_scraped_at": "2026-12-11T17:22:35.277Z",
       "source_file": "tw38086655.json",
       "note": ""
     },
@@ -26099,7 +26099,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:23:09.533Z",
+      "last_scraped_at": "2026-12-11T19:23:42.877Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26261,7 +26261,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:20:58.338Z",
+      "last_scraped_at": "2026-12-11T17:18:30.892Z",
       "source_file": "tw38507572.json",
       "note": ""
     },
@@ -26279,7 +26279,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:59:54.687Z",
+      "last_scraped_at": "2026-12-11T16:57:44.649Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26333,7 +26333,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:56:29.406Z",
+      "last_scraped_at": "2026-12-11T15:53:30.264Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26396,7 +26396,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:13:59.918Z",
+      "last_scraped_at": "2026-12-11T17:11:43.681Z",
       "source_file": "tw38743212.json",
       "note": ""
     },
@@ -26405,7 +26405,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:53:59.823Z",
+      "last_scraped_at": "2026-12-11T17:51:12.450Z",
       "source_file": "tw38746147.json",
       "note": ""
     },
@@ -26540,7 +26540,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:50:40.663Z",
+      "last_scraped_at": "2026-12-11T16:48:22.998Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26666,7 +26666,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:50:24.052Z",
+      "last_scraped_at": "2026-12-11T16:48:06.494Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26684,7 +26684,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:52:45.924Z",
+      "last_scraped_at": "2026-12-11T14:48:03.015Z",
       "source_file": "tw39185310.json",
       "note": ""
     },
@@ -26747,7 +26747,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:00:22.262Z",
+      "last_scraped_at": "2026-12-11T18:59:31.406Z",
       "source_file": "tw39298189.json",
       "note": ""
     },
@@ -27089,7 +27089,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:06:15.207Z",
+      "last_scraped_at": "2026-12-11T14:01:13.864Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -27809,7 +27809,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:55:24.207Z",
+      "last_scraped_at": "2026-12-11T15:52:17.822Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -27872,7 +27872,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:26:00.689Z",
+      "last_scraped_at": "2026-12-11T19:26:40.827Z",
       "source_file": "tw40852343.json",
       "note": ""
     },
@@ -28043,7 +28043,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:59:41.648Z",
+      "last_scraped_at": "2026-12-11T14:54:42.313Z",
       "source_file": "tw41073870.json",
       "note": ""
     },
@@ -28223,7 +28223,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:18:38.402Z",
+      "last_scraped_at": "2026-12-11T15:14:14.921Z",
       "source_file": "tw41286139.json",
       "note": ""
     },
@@ -28385,7 +28385,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:28:39.017Z",
+      "last_scraped_at": "2026-12-11T15:24:27.220Z",
       "source_file": "tw41523616.json",
       "note": ""
     },
@@ -28439,7 +28439,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:49:35.933Z",
+      "last_scraped_at": "2026-12-11T16:47:19.758Z",
       "source_file": "tw41563340.json",
       "note": ""
     },
@@ -28484,7 +28484,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:17:46.003Z",
+      "last_scraped_at": "2026-12-11T19:17:57.197Z",
       "source_file": "tw41609662.json",
       "note": ""
     },
@@ -28655,7 +28655,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:34:38.663Z",
+      "last_scraped_at": "2026-12-11T15:30:30.959Z",
       "source_file": "tw41805810.json",
       "note": ""
     },
@@ -28952,7 +28952,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:07:30.912Z",
+      "last_scraped_at": "2026-12-11T18:04:34.271Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -28997,7 +28997,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:09:14.347Z",
+      "last_scraped_at": "2026-12-11T14:04:19.253Z",
       "source_file": "tw42309306.json",
       "note": ""
     },
@@ -29087,7 +29087,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:06:11.779Z",
+      "last_scraped_at": "2026-12-11T16:03:19.730Z",
       "source_file": "tw42455002.json",
       "note": ""
     },
@@ -29132,7 +29132,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:13:21.184Z",
+      "last_scraped_at": "2026-12-11T19:13:22.592Z",
       "source_file": "tw42527004.json",
       "note": ""
     },
@@ -29195,7 +29195,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:14:40.041Z",
+      "last_scraped_at": "2026-12-11T14:09:42.540Z",
       "source_file": "tw42619935.json",
       "note": ""
     },
@@ -29258,7 +29258,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:09:25.573Z",
+      "last_scraped_at": "2026-12-11T16:06:33.451Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29276,7 +29276,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:53:39.179Z",
+      "last_scraped_at": "2026-12-11T15:50:23.097Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29411,7 +29411,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:48:05.163Z",
+      "last_scraped_at": "2026-12-11T15:44:37.131Z",
       "source_file": "tw42912360.json",
       "note": ""
     },
@@ -29429,7 +29429,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:05:35.122Z",
+      "last_scraped_at": "2026-12-11T17:03:20.128Z",
       "source_file": "tw42920911.json",
       "note": ""
     },
@@ -29483,7 +29483,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:25:13.555Z",
+      "last_scraped_at": "2026-12-11T16:22:40.858Z",
       "source_file": "tw42979297.json",
       "note": ""
     },
@@ -29501,7 +29501,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:26:04.951Z",
+      "last_scraped_at": "2026-12-11T18:23:17.293Z",
       "source_file": "tw43007249.json",
       "note": ""
     },
@@ -29636,7 +29636,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:58:43.738Z",
+      "last_scraped_at": "2026-12-11T18:57:44.385Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29699,7 +29699,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:12:14.683Z",
+      "last_scraped_at": "2026-12-11T14:07:16.674Z",
       "source_file": "tw43380150.json",
       "note": ""
     },
@@ -29753,7 +29753,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:56:45.461Z",
+      "last_scraped_at": "2026-12-11T17:53:52.749Z",
       "source_file": "tw43492313.json",
       "note": ""
     },
@@ -29771,7 +29771,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:21:23.765Z",
+      "last_scraped_at": "2026-12-11T18:18:38.868Z",
       "source_file": "tw43511296.json",
       "note": ""
     },
@@ -29834,7 +29834,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:22:33.446Z",
+      "last_scraped_at": "2026-12-11T18:19:47.161Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -30140,7 +30140,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:31:07.433Z",
+      "last_scraped_at": "2026-12-11T14:26:37.408Z",
       "source_file": "tw44127879.json",
       "note": ""
     },
@@ -30284,7 +30284,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:05:30.400Z",
+      "last_scraped_at": "2026-12-11T16:02:37.278Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -30338,7 +30338,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:40:48.284Z",
+      "last_scraped_at": "2026-12-11T16:38:02.219Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -30617,7 +30617,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:02:30.759Z",
+      "last_scraped_at": "2026-12-11T14:57:32.596Z",
       "source_file": "tw44821842.json",
       "note": ""
     },
@@ -30662,7 +30662,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:51:04.519Z",
+      "last_scraped_at": "2026-12-11T16:48:47.021Z",
       "source_file": "tw44874553.json",
       "note": ""
     },
@@ -30671,7 +30671,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:17:21.674Z",
+      "last_scraped_at": "2026-12-11T19:17:31.733Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -30815,7 +30815,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:38:21.316Z",
+      "last_scraped_at": "2026-12-11T18:35:58.924Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -30833,7 +30833,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:15:57.750Z",
+      "last_scraped_at": "2026-12-11T17:13:34.811Z",
       "source_file": "tw45233917.json",
       "note": ""
     },
@@ -30878,7 +30878,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:04:16.754Z",
+      "last_scraped_at": "2026-12-11T19:03:39.350Z",
       "source_file": "tw45289252.json",
       "note": ""
     },
@@ -31040,7 +31040,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:21:38.908Z",
+      "last_scraped_at": "2026-12-11T19:22:03.373Z",
       "source_file": "tw45458321.json",
       "note": ""
     },
@@ -31049,7 +31049,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:00:44.543Z",
+      "last_scraped_at": "2026-12-11T18:59:52.571Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -31085,7 +31085,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:43:34.932Z",
+      "last_scraped_at": "2026-12-11T17:41:05.388Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -31148,7 +31148,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:21:46.578Z",
+      "last_scraped_at": "2026-12-11T17:19:18.754Z",
       "source_file": "tw45609612.json",
       "note": ""
     },
@@ -31220,7 +31220,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:55:22.850Z",
+      "last_scraped_at": "2026-12-11T15:52:16.715Z",
       "source_file": "tw45696531.json",
       "note": ""
     },
@@ -31229,7 +31229,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:37:13.525Z",
+      "last_scraped_at": "2026-12-11T17:35:16.297Z",
       "source_file": "tw45713741.json",
       "note": ""
     },
@@ -31274,7 +31274,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:42:54.618Z",
+      "last_scraped_at": "2026-12-11T14:38:19.171Z",
       "source_file": "tw45806310.json",
       "note": ""
     },
@@ -31436,7 +31436,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:26:48.516Z",
+      "last_scraped_at": "2026-12-11T16:24:16.405Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -31481,7 +31481,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:46:03.617Z",
+      "last_scraped_at": "2026-12-11T14:41:32.493Z",
       "source_file": "tw46076033.json",
       "note": ""
     },
@@ -31706,7 +31706,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:49:12.289Z",
+      "last_scraped_at": "2026-12-11T16:46:57.434Z",
       "source_file": "tw46423373.json",
       "note": ""
     },
@@ -31724,7 +31724,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:50:22.934Z",
+      "last_scraped_at": "2026-12-11T16:48:05.368Z",
       "source_file": "tw46437830.json",
       "note": ""
     },
@@ -31940,7 +31940,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:01:02.667Z",
+      "last_scraped_at": "2026-12-11T19:00:15.688Z",
       "source_file": "tw46646319.json",
       "note": ""
     },
@@ -32039,7 +32039,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:26:37.926Z",
+      "last_scraped_at": "2026-12-11T17:24:25.771Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -32291,7 +32291,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:21:43.948Z",
+      "last_scraped_at": "2026-12-11T18:18:57.869Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -32480,7 +32480,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:20:16.860Z",
+      "last_scraped_at": "2026-12-11T18:17:32.640Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -32561,7 +32561,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:48:39.445Z",
+      "last_scraped_at": "2026-12-11T17:45:50.637Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -32723,7 +32723,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:27:48.714Z",
+      "last_scraped_at": "2026-12-11T15:23:39.168Z",
       "source_file": "tw47904340.json",
       "note": ""
     },
@@ -32885,7 +32885,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:54:08.685Z",
+      "last_scraped_at": "2026-12-11T17:51:20.974Z",
       "source_file": "tw48178410.json",
       "note": ""
     },
@@ -33191,7 +33191,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:09:24.723Z",
+      "last_scraped_at": "2026-12-11T18:06:31.002Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -33200,7 +33200,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:06:34.660Z",
+      "last_scraped_at": "2026-12-11T15:01:28.984Z",
       "source_file": "tw48512422.json",
       "note": ""
     },
@@ -33470,7 +33470,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:39:33.629Z",
+      "last_scraped_at": "2026-12-11T16:36:40.695Z",
       "source_file": "tw48793078.json",
       "note": ""
     },
@@ -33488,7 +33488,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:31:47.834Z",
+      "last_scraped_at": "2026-12-11T16:29:14.017Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -33533,7 +33533,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:11:00.714Z",
+      "last_scraped_at": "2026-12-11T18:08:12.360Z",
       "source_file": "tw48890271.json",
       "note": ""
     },
@@ -33587,7 +33587,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:34:15.964Z",
+      "last_scraped_at": "2026-12-11T17:32:15.449Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -33668,7 +33668,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:51:05.747Z",
+      "last_scraped_at": "2026-12-11T16:48:48.399Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -33704,7 +33704,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:26:53.417Z",
+      "last_scraped_at": "2026-12-11T16:24:21.183Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -33740,7 +33740,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:36:04.286Z",
+      "last_scraped_at": "2026-12-11T16:33:20.053Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -33794,7 +33794,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:53:35.072Z",
+      "last_scraped_at": "2026-12-11T17:50:47.260Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -33857,7 +33857,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:17:19.172Z",
+      "last_scraped_at": "2026-12-11T16:14:33.330Z",
       "source_file": "tw49340794.json",
       "note": ""
     },
@@ -33875,7 +33875,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:19:48.613Z",
+      "last_scraped_at": "2026-12-11T19:20:10.532Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34037,7 +34037,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:12:47.976Z",
+      "last_scraped_at": "2026-12-11T18:10:00.124Z",
       "source_file": "tw49698910.json",
       "note": ""
     },
@@ -34073,7 +34073,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:16:54.915Z",
+      "last_scraped_at": "2026-12-11T14:11:58.775Z",
       "source_file": "tw49759795.json",
       "note": ""
     },
@@ -34154,7 +34154,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:54:46.617Z",
+      "last_scraped_at": "2026-12-11T16:52:32.005Z",
       "source_file": "tw49877892.json",
       "note": ""
     },
@@ -34172,7 +34172,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:38:45.295Z",
+      "last_scraped_at": "2026-12-11T18:36:48.639Z",
       "source_file": "tw49886566.json",
       "note": ""
     },
@@ -34397,7 +34397,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:10:38.924Z",
+      "last_scraped_at": "2026-12-11T17:08:23.317Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34451,7 +34451,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:28:41.941Z",
+      "last_scraped_at": "2026-12-11T15:24:29.731Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34487,7 +34487,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:51:59.515Z",
+      "last_scraped_at": "2026-12-11T18:50:33.815Z",
       "source_file": "tw50438996.json",
       "note": ""
     },
@@ -34559,7 +34559,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:45:17.971Z",
+      "last_scraped_at": "2026-12-11T14:40:48.561Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34604,7 +34604,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:17:20.379Z",
+      "last_scraped_at": "2026-12-11T16:14:34.428Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34613,7 +34613,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:19:36.474Z",
+      "last_scraped_at": "2026-12-11T17:16:59.628Z",
       "source_file": "tw50702110.json",
       "note": ""
     },
@@ -34631,7 +34631,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:21:04.666Z",
+      "last_scraped_at": "2026-12-11T18:18:19.590Z",
       "source_file": "tw50758839.json",
       "note": ""
     },
@@ -34757,7 +34757,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:42:29.390Z",
+      "last_scraped_at": "2026-12-11T15:38:43.406Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34928,7 +34928,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:48:02.204Z",
+      "last_scraped_at": "2026-12-11T18:46:10.756Z",
       "source_file": "tw51141179.json",
       "note": ""
     },
@@ -34937,7 +34937,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:57:35.158Z",
+      "last_scraped_at": "2026-12-11T16:55:24.577Z",
       "source_file": "tw51144227.json",
       "note": ""
     },
@@ -34964,7 +34964,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:22:29.645Z",
+      "last_scraped_at": "2026-12-11T14:17:49.642Z",
       "source_file": "tw51147332.json",
       "note": ""
     },
@@ -35207,7 +35207,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:01:04.672Z",
+      "last_scraped_at": "2026-12-11T16:58:55.715Z",
       "source_file": "tw51489284.json",
       "note": ""
     },
@@ -35225,7 +35225,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:13:43.935Z",
+      "last_scraped_at": "2026-12-11T16:10:58.243Z",
       "source_file": "tw51496473.json",
       "note": ""
     },
@@ -35621,7 +35621,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:40:47.241Z",
+      "last_scraped_at": "2026-12-11T16:38:01.198Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -35648,7 +35648,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:48:50.030Z",
+      "last_scraped_at": "2026-12-11T18:47:06.301Z",
       "source_file": "tw52162016.json",
       "note": ""
     },
@@ -35657,7 +35657,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:04:46.112Z",
+      "last_scraped_at": "2026-12-11T14:59:43.129Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -35999,7 +35999,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:18:49.741Z",
+      "last_scraped_at": "2026-12-11T17:16:12.355Z",
       "source_file": "tw52663760.json",
       "note": ""
     },
@@ -36359,7 +36359,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:36:06.178Z",
+      "last_scraped_at": "2026-12-11T18:33:34.126Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -36638,7 +36638,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:20:44.877Z",
+      "last_scraped_at": "2026-12-11T15:16:20.508Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -36746,7 +36746,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:21:06.055Z",
+      "last_scraped_at": "2026-12-11T14:16:28.404Z",
       "source_file": "tw53723254.json",
       "note": ""
     },
@@ -36800,7 +36800,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:30:26.040Z",
+      "last_scraped_at": "2026-12-11T18:27:40.062Z",
       "source_file": "tw53806573.json",
       "note": ""
     },
@@ -37052,7 +37052,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:46:12.086Z",
+      "last_scraped_at": "2026-12-11T18:44:15.197Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -37259,7 +37259,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:04:44.879Z",
+      "last_scraped_at": "2026-12-11T14:59:41.837Z",
       "source_file": "tw54430001.json",
       "note": ""
     },
@@ -37466,7 +37466,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:34:14.305Z",
+      "last_scraped_at": "2026-12-11T17:32:14.328Z",
       "source_file": "tw54739989.json",
       "note": ""
     },
@@ -37475,7 +37475,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:46:05.198Z",
+      "last_scraped_at": "2026-12-11T14:41:33.570Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -37511,7 +37511,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:23:08.396Z",
+      "last_scraped_at": "2026-12-11T19:23:41.678Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -37628,7 +37628,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:01:06.196Z",
+      "last_scraped_at": "2026-12-11T17:58:17.049Z",
       "source_file": "tw54988993.json",
       "note": ""
     },
@@ -37637,7 +37637,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:02:37.305Z",
+      "last_scraped_at": "2026-12-11T13:57:41.310Z",
       "source_file": "tw55000893.json",
       "note": ""
     },
@@ -37781,7 +37781,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:14:33.792Z",
+      "last_scraped_at": "2026-12-11T16:11:47.924Z",
       "source_file": "tw55210501.json",
       "note": ""
     },
@@ -37835,7 +37835,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:36:06.569Z",
+      "last_scraped_at": "2026-12-11T15:31:59.989Z",
       "source_file": "tw55332465.json",
       "note": ""
     },
@@ -38321,7 +38321,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:21:14.616Z",
+      "last_scraped_at": "2026-12-11T19:21:37.117Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -38474,7 +38474,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:06:40.095Z",
+      "last_scraped_at": "2026-12-11T17:04:20.034Z",
       "source_file": "tw56240698.json",
       "note": ""
     },
@@ -38537,7 +38537,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:04:03.598Z",
+      "last_scraped_at": "2026-12-11T14:59:01.578Z",
       "source_file": "tw56336073.json",
       "note": ""
     },
@@ -38600,7 +38600,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:42:18.031Z",
+      "last_scraped_at": "2026-12-11T18:40:21.078Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -38618,7 +38618,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:52:04.524Z",
+      "last_scraped_at": "2026-12-11T16:49:47.554Z",
       "source_file": "tw56468849.json",
       "note": ""
     },
@@ -38726,7 +38726,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:23:46.529Z",
+      "last_scraped_at": "2026-12-11T14:19:04.963Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -38978,7 +38978,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:57:38.289Z",
+      "last_scraped_at": "2026-12-11T15:54:38.374Z",
       "source_file": "tw56970260.json",
       "note": ""
     },
@@ -38987,7 +38987,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:44:31.823Z",
+      "last_scraped_at": "2026-12-11T16:42:10.743Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -39041,7 +39041,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:05:27.898Z",
+      "last_scraped_at": "2026-12-11T14:00:27.525Z",
       "source_file": "tw57017359.json",
       "note": ""
     },
@@ -39068,7 +39068,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:53:16.584Z",
+      "last_scraped_at": "2026-12-11T17:50:28.610Z",
       "source_file": "tw57062134.json",
       "note": ""
     },
@@ -39293,7 +39293,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:36:23.929Z",
+      "last_scraped_at": "2026-12-11T18:33:52.295Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -39302,7 +39302,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:27:32.321Z",
+      "last_scraped_at": "2026-12-11T15:23:22.872Z",
       "source_file": "tw57615176.json",
       "note": ""
     },
@@ -39374,7 +39374,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:45:46.448Z",
+      "last_scraped_at": "2026-12-11T16:43:25.386Z",
       "source_file": "tw57767899.json",
       "note": ""
     },
@@ -39878,7 +39878,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:59:56.172Z",
+      "last_scraped_at": "2026-12-11T16:57:45.769Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -40130,7 +40130,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:02:03.774Z",
+      "last_scraped_at": "2026-12-11T17:59:14.370Z",
       "source_file": "tw58776465.json",
       "note": ""
     },
@@ -40139,7 +40139,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:22:52.086Z",
+      "last_scraped_at": "2026-12-11T17:20:25.309Z",
       "source_file": "tw58781969.json",
       "note": ""
     },
@@ -40148,7 +40148,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:57:38.549Z",
+      "last_scraped_at": "2026-12-11T14:52:39.304Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -40346,7 +40346,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:24:35.787Z",
+      "last_scraped_at": "2026-12-11T15:20:25.817Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -40562,7 +40562,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:52:05.647Z",
+      "last_scraped_at": "2026-12-11T16:49:48.658Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -40589,7 +40589,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:41:44.865Z",
+      "last_scraped_at": "2026-12-11T17:39:17.519Z",
       "source_file": "tw59548820.json",
       "note": ""
     },
@@ -40823,7 +40823,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:53:38.904Z",
+      "last_scraped_at": "2026-12-11T14:48:53.813Z",
       "source_file": "tw59842400.json",
       "note": ""
     },
@@ -40868,7 +40868,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:36:51.098Z",
+      "last_scraped_at": "2026-12-11T16:34:05.734Z",
       "source_file": "tw59882595.json",
       "note": ""
     },
@@ -40886,7 +40886,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:46:39.436Z",
+      "last_scraped_at": "2026-12-11T15:43:10.523Z",
       "source_file": "tw59914357.json",
       "note": ""
     },
@@ -41021,7 +41021,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:54:25.948Z",
+      "last_scraped_at": "2026-12-11T17:51:37.298Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -41075,7 +41075,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:17:49.497Z",
+      "last_scraped_at": "2026-12-11T15:13:26.604Z",
       "source_file": "tw60273793.json",
       "note": ""
     },
@@ -41084,7 +41084,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:08:42.722Z",
+      "last_scraped_at": "2026-12-11T18:05:47.215Z",
       "source_file": "tw60311204.json",
       "note": ""
     },
@@ -41129,7 +41129,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:22:20.766Z",
+      "last_scraped_at": "2026-12-11T19:22:49.797Z",
       "source_file": "tw60413195.json",
       "note": ""
     },
@@ -41219,7 +41219,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:19:47.434Z",
+      "last_scraped_at": "2026-12-11T19:20:09.457Z",
       "source_file": "tw60511158.json",
       "note": ""
     },
@@ -41516,7 +41516,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:56:04.060Z",
+      "last_scraped_at": "2026-12-11T18:54:49.186Z",
       "source_file": "tw60920600.json",
       "note": ""
     },
@@ -41777,7 +41777,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:10:19.442Z",
+      "last_scraped_at": "2026-12-11T15:05:26.089Z",
       "source_file": "tw61279434.json",
       "note": ""
     },
@@ -41984,7 +41984,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:43:02.708Z",
+      "last_scraped_at": "2026-12-11T16:40:48.385Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -42317,7 +42317,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:42:53.414Z",
+      "last_scraped_at": "2026-12-11T17:40:24.353Z",
       "source_file": "tw62020476.json",
       "note": ""
     },
@@ -42434,7 +42434,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:22:53.256Z",
+      "last_scraped_at": "2026-12-11T17:20:26.440Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -42551,7 +42551,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:11:47.703Z",
+      "last_scraped_at": "2026-12-11T16:08:59.183Z",
       "source_file": "tw62315993.json",
       "note": ""
     },
@@ -42641,7 +42641,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:20:15.817Z",
+      "last_scraped_at": "2026-12-11T18:17:31.636Z",
       "source_file": "tw62525194.json",
       "note": ""
     },
@@ -42722,7 +42722,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:02:40.588Z",
+      "last_scraped_at": "2026-12-11T19:01:57.911Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -42938,7 +42938,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:28:53.803Z",
+      "last_scraped_at": "2026-12-11T18:26:06.865Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -43028,7 +43028,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:21:25.258Z",
+      "last_scraped_at": "2026-12-11T18:18:40.217Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -43145,7 +43145,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:31:13.633Z",
+      "last_scraped_at": "2026-12-11T18:28:28.743Z",
       "source_file": "tw63238788.json",
       "note": ""
     },
@@ -43262,7 +43262,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:02:05.279Z",
+      "last_scraped_at": "2026-12-11T17:59:15.702Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -43289,7 +43289,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:44:25.343Z",
+      "last_scraped_at": "2026-12-11T15:40:48.714Z",
       "source_file": "tw63343435.json",
       "note": ""
     },
@@ -43370,7 +43370,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:57:20.207Z",
+      "last_scraped_at": "2026-12-11T15:54:19.527Z",
       "source_file": "tw63508480.json",
       "note": ""
     },
@@ -43424,7 +43424,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:59:38.667Z",
+      "last_scraped_at": "2026-12-11T18:58:44.574Z",
       "source_file": "tw63569554.json",
       "note": ""
     },
@@ -43442,7 +43442,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:10:22.433Z",
+      "last_scraped_at": "2026-12-11T19:10:11.490Z",
       "source_file": "tw63573774.json",
       "note": ""
     },
@@ -43658,7 +43658,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:02:06.748Z",
+      "last_scraped_at": "2026-12-11T19:01:20.343Z",
       "source_file": "tw63898784.json",
       "note": ""
     },
@@ -43694,7 +43694,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:12:34.134Z",
+      "last_scraped_at": "2026-12-11T19:12:27.930Z",
       "source_file": "tw63967859.json",
       "note": ""
     },
@@ -43847,7 +43847,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:48:56.911Z",
+      "last_scraped_at": "2026-12-11T17:46:07.703Z",
       "source_file": "tw64139040.json",
       "note": ""
     },
@@ -43874,7 +43874,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:46:21.260Z",
+      "last_scraped_at": "2026-12-11T17:43:58.186Z",
       "source_file": "tw64203769.json",
       "note": ""
     },
@@ -43901,7 +43901,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:18:58.301Z",
+      "last_scraped_at": "2026-12-11T18:16:12.670Z",
       "source_file": "tw64220350.json",
       "note": ""
     },
@@ -43964,7 +43964,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:49:35.045Z",
+      "last_scraped_at": "2026-12-11T18:47:57.517Z",
       "source_file": "tw64375765.json",
       "note": ""
     },
@@ -44036,7 +44036,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:09:23.157Z",
+      "last_scraped_at": "2026-12-11T16:06:31.082Z",
       "source_file": "tw64460639.json",
       "note": ""
     },
@@ -44099,7 +44099,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:20:42.001Z",
+      "last_scraped_at": "2026-12-11T15:16:18.257Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -44171,7 +44171,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:48:58.098Z",
+      "last_scraped_at": "2026-12-11T17:46:08.687Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -44603,7 +44603,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:33:50.889Z",
+      "last_scraped_at": "2026-12-11T15:29:42.990Z",
       "source_file": "tw65483922.json",
       "note": ""
     },
@@ -44756,7 +44756,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:21:00.192Z",
+      "last_scraped_at": "2026-12-11T17:18:32.549Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -45125,7 +45125,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:02:41.060Z",
+      "last_scraped_at": "2026-12-11T15:59:40.054Z",
       "source_file": "tw66134077.json",
       "note": ""
     },
@@ -45323,7 +45323,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:17:09.448Z",
+      "last_scraped_at": "2026-12-11T15:12:47.891Z",
       "source_file": "tw66459371.json",
       "note": ""
     },
@@ -45377,7 +45377,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:21:43.820Z",
+      "last_scraped_at": "2026-12-11T16:19:05.194Z",
       "source_file": "tw66520026.json",
       "note": ""
     },
@@ -45476,7 +45476,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:44:47.980Z",
+      "last_scraped_at": "2026-12-11T15:41:12.467Z",
       "source_file": "tw66588143.json",
       "note": ""
     },
@@ -45485,7 +45485,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:23:01.535Z",
+      "last_scraped_at": "2026-12-11T15:18:48.964Z",
       "source_file": "tw66591069.json",
       "note": ""
     },
@@ -45710,7 +45710,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:06:53.038Z",
+      "last_scraped_at": "2026-12-11T19:06:26.098Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -45809,7 +45809,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:18:44.342Z",
+      "last_scraped_at": "2026-12-11T19:19:01.550Z",
       "source_file": "tw67036456.json",
       "note": ""
     },
@@ -45890,7 +45890,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:08:55.784Z",
+      "last_scraped_at": "2026-12-11T17:06:39.020Z",
       "source_file": "tw67199394.json",
       "note": ""
     },
@@ -45962,7 +45962,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:00:31.999Z",
+      "last_scraped_at": "2026-12-11T18:59:41.729Z",
       "source_file": "tw67295326.json",
       "note": ""
     },
@@ -46133,7 +46133,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:11:33.258Z",
+      "last_scraped_at": "2026-12-11T15:06:51.085Z",
       "source_file": "tw67604361.json",
       "note": ""
     },
@@ -46241,7 +46241,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:12:07.802Z",
+      "last_scraped_at": "2026-12-11T16:09:19.196Z",
       "source_file": "tw67716132.json",
       "note": ""
     },
@@ -46268,7 +46268,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:26:43.554Z",
+      "last_scraped_at": "2026-12-11T15:22:35.367Z",
       "source_file": "tw67759215.json",
       "note": ""
     },
@@ -46385,7 +46385,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:10:55.048Z",
+      "last_scraped_at": "2026-12-11T17:08:41.148Z",
       "source_file": "tw67984683.json",
       "note": ""
     },
@@ -46493,7 +46493,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:04:41.792Z",
+      "last_scraped_at": "2026-12-11T16:01:48.153Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -46565,7 +46565,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:15:31.939Z",
+      "last_scraped_at": "2026-12-11T18:12:44.404Z",
       "source_file": "tw68209178.json",
       "note": ""
     },
@@ -46583,7 +46583,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:42:05.034Z",
+      "last_scraped_at": "2026-12-11T17:39:36.251Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -46871,7 +46871,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:45:16.651Z",
+      "last_scraped_at": "2026-12-11T14:40:47.426Z",
       "source_file": "tw68763677.json",
       "note": ""
     },
@@ -46997,7 +46997,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:13:34.766Z",
+      "last_scraped_at": "2026-12-11T18:10:45.105Z",
       "source_file": "tw68954029.json",
       "note": ""
     },
@@ -47087,7 +47087,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:12:37.612Z",
+      "last_scraped_at": "2026-12-11T17:10:19.605Z",
       "source_file": "tw69069593.json",
       "note": ""
     },
@@ -47222,7 +47222,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:42:03.355Z",
+      "last_scraped_at": "2026-12-11T17:39:35.139Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -47294,7 +47294,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:37:36.673Z",
+      "last_scraped_at": "2026-12-11T16:34:43.767Z",
       "source_file": "tw69372013.json",
       "note": ""
     },
@@ -47357,7 +47357,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:17:20.315Z",
+      "last_scraped_at": "2026-12-11T19:17:30.580Z",
       "source_file": "tw69425578.json",
       "note": ""
     },
@@ -47402,7 +47402,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:39:34.874Z",
+      "last_scraped_at": "2026-12-11T16:36:41.782Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -47447,7 +47447,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:16:12.563Z",
+      "last_scraped_at": "2026-12-11T18:13:29.041Z",
       "source_file": "tw69576075.json",
       "note": ""
     },
@@ -47483,7 +47483,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:16:01.812Z",
+      "last_scraped_at": "2026-12-11T19:16:09.202Z",
       "source_file": "tw69628359.json",
       "note": ""
     },
@@ -47510,7 +47510,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:14:22.965Z",
+      "last_scraped_at": "2026-12-11T19:14:26.516Z",
       "source_file": "tw69663505.json",
       "note": ""
     },
@@ -47618,7 +47618,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:32:45.289Z",
+      "last_scraped_at": "2026-12-11T16:30:08.502Z",
       "source_file": "tw69804633.json",
       "note": ""
     },
@@ -47672,7 +47672,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:16:31.013Z",
+      "last_scraped_at": "2026-12-11T15:11:56.814Z",
       "source_file": "tw69848864.json",
       "note": ""
     },
@@ -47771,7 +47771,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:26:17.929Z",
+      "last_scraped_at": "2026-12-11T19:26:58.114Z",
       "source_file": "tw70003288.json",
       "note": ""
     },
@@ -47798,7 +47798,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:36:22.790Z",
+      "last_scraped_at": "2026-12-11T18:33:50.839Z",
       "source_file": "tw70028105.json",
       "note": ""
     },
@@ -47942,7 +47942,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:59:53.534Z",
+      "last_scraped_at": "2026-12-11T16:57:43.513Z",
       "source_file": "tw70273656.json",
       "note": ""
     },
@@ -47978,7 +47978,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:09:51.345Z",
+      "last_scraped_at": "2026-12-11T17:07:33.851Z",
       "source_file": "tw70378594.json",
       "note": ""
     },
@@ -48014,7 +48014,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:25:10.329Z",
+      "last_scraped_at": "2026-12-11T17:23:00.369Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -48257,7 +48257,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:59:16.135Z",
+      "last_scraped_at": "2026-12-11T18:58:21.360Z",
       "source_file": "tw70891974.json",
       "note": ""
     },
@@ -48266,7 +48266,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:38:56.084Z",
+      "last_scraped_at": "2026-12-11T18:37:00.061Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -48320,7 +48320,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:29:25.134Z",
+      "last_scraped_at": "2026-12-11T16:26:53.174Z",
       "source_file": "tw70942920.json",
       "note": ""
     },
@@ -48356,7 +48356,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:35:23.537Z",
+      "last_scraped_at": "2026-12-11T18:32:49.681Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -48410,7 +48410,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:38:31.693Z",
+      "last_scraped_at": "2026-12-11T17:36:26.959Z",
       "source_file": "tw71060818.json",
       "note": ""
     },
@@ -48797,7 +48797,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:19:01.117Z",
+      "last_scraped_at": "2026-12-11T19:19:19.505Z",
       "source_file": "tw71737394.json",
       "note": ""
     },
@@ -49103,7 +49103,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:12:10.636Z",
+      "last_scraped_at": "2026-12-11T16:09:21.655Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -49166,7 +49166,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:50:40.778Z",
+      "last_scraped_at": "2026-12-11T18:49:06.638Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -49310,7 +49310,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:26:07.407Z",
+      "last_scraped_at": "2026-12-11T15:21:59.150Z",
       "source_file": "tw72630270.json",
       "note": ""
     },
@@ -49337,7 +49337,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:07:05.471Z",
+      "last_scraped_at": "2026-12-11T17:05:08.347Z",
       "source_file": "tw72699030.json",
       "note": ""
     },
@@ -49436,7 +49436,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:50:39.478Z",
+      "last_scraped_at": "2026-12-11T16:48:21.923Z",
       "source_file": "tw72829984.json",
       "note": ""
     },
@@ -49499,7 +49499,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:26:47.578Z",
+      "last_scraped_at": "2026-12-11T17:24:43.458Z",
       "source_file": "tw72908156.json",
       "note": ""
     },
@@ -49616,7 +49616,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:12:50.641Z",
+      "last_scraped_at": "2026-12-11T15:08:19.047Z",
       "source_file": "tw73048413.json",
       "note": ""
     },
@@ -49643,7 +49643,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:48:45.996Z",
+      "last_scraped_at": "2026-12-11T14:44:00.789Z",
       "source_file": "tw73106123.json",
       "note": ""
     },
@@ -49661,7 +49661,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:28:52.669Z",
+      "last_scraped_at": "2026-12-11T18:26:05.786Z",
       "source_file": "tw73187416.json",
       "note": ""
     },
@@ -49769,7 +49769,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:14:43.663Z",
+      "last_scraped_at": "2026-12-11T15:10:05.901Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -49841,7 +49841,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:53:01.129Z",
+      "last_scraped_at": "2026-12-11T18:51:44.365Z",
       "source_file": "tw73498341.json",
       "note": ""
     },
@@ -50039,7 +50039,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:43:50.704Z",
+      "last_scraped_at": "2026-12-11T16:41:28.506Z",
       "source_file": "tw73911906.json",
       "note": ""
     },
@@ -50048,7 +50048,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:46:44.344Z",
+      "last_scraped_at": "2026-12-11T16:44:23.260Z",
       "source_file": "tw73917548.json",
       "note": ""
     },
@@ -50075,7 +50075,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:28:06.175Z",
+      "last_scraped_at": "2026-12-11T18:25:18.074Z",
       "source_file": "tw73975912.json",
       "note": ""
     },
@@ -50228,7 +50228,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:04:38.753Z",
+      "last_scraped_at": "2026-12-11T19:04:02.315Z",
       "source_file": "tw74196817.json",
       "note": ""
     },
@@ -50282,7 +50282,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:23:07.135Z",
+      "last_scraped_at": "2026-12-11T19:23:40.538Z",
       "source_file": "tw74343825.json",
       "note": ""
     },
@@ -50417,7 +50417,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:00:52.667Z",
+      "last_scraped_at": "2026-12-11T15:57:52.484Z",
       "source_file": "tw74542521.json",
       "note": ""
     },
@@ -50453,7 +50453,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:58:38.767Z",
+      "last_scraped_at": "2026-12-11T17:55:51.662Z",
       "source_file": "tw74568091.json",
       "note": ""
     },
@@ -50759,7 +50759,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:42:02.010Z",
+      "last_scraped_at": "2026-12-11T17:39:34.011Z",
       "source_file": "tw74945392.json",
       "note": ""
     },
@@ -50849,7 +50849,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:09:12.397Z",
+      "last_scraped_at": "2026-12-11T17:06:55.267Z",
       "source_file": "tw75037148.json",
       "note": ""
     },
@@ -50921,7 +50921,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:17:54.158Z",
+      "last_scraped_at": "2026-12-11T18:15:08.560Z",
       "source_file": "tw75091640.json",
       "note": ""
     },
@@ -51074,7 +51074,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:34:43.177Z",
+      "last_scraped_at": "2026-12-11T16:32:02.107Z",
       "source_file": "tw75352342.json",
       "note": ""
     },
@@ -51083,7 +51083,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:00:56.179Z",
+      "last_scraped_at": "2026-12-11T15:57:56.146Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -51155,7 +51155,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:14:41.168Z",
+      "last_scraped_at": "2026-12-11T14:09:43.616Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -51326,7 +51326,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:42:57.066Z",
+      "last_scraped_at": "2026-12-11T14:38:21.245Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -51389,7 +51389,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:42:30.113Z",
+      "last_scraped_at": "2026-12-11T17:40:00.454Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -51434,7 +51434,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:12:38.769Z",
+      "last_scraped_at": "2026-12-11T17:10:20.691Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -51470,7 +51470,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:13:46.615Z",
+      "last_scraped_at": "2026-12-11T16:11:00.602Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -51596,7 +51596,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:55:58.946Z",
+      "last_scraped_at": "2026-12-11T14:51:01.347Z",
       "source_file": "tw76086171.json",
       "note": ""
     },
@@ -51632,7 +51632,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:17:19.176Z",
+      "last_scraped_at": "2026-12-11T17:14:39.210Z",
       "source_file": "tw76132946.json",
       "note": ""
     },
@@ -51740,7 +51740,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:20:48.458Z",
+      "last_scraped_at": "2026-12-11T15:16:23.948Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -51776,7 +51776,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:19:59.919Z",
+      "last_scraped_at": "2026-12-11T17:17:24.146Z",
       "source_file": "tw76309421.json",
       "note": ""
     },
@@ -51848,7 +51848,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:08:31.938Z",
+      "last_scraped_at": "2026-12-11T19:08:09.363Z",
       "source_file": "tw76371566.json",
       "note": ""
     },
@@ -51929,7 +51929,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:20:56.318Z",
+      "last_scraped_at": "2026-12-11T16:18:17.668Z",
       "source_file": "tw76470686.json",
       "note": ""
     },
@@ -52280,7 +52280,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:35:22.331Z",
+      "last_scraped_at": "2026-12-11T18:32:48.641Z",
       "source_file": "tw77123317.json",
       "note": ""
     },
@@ -52325,7 +52325,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:34:17.146Z",
+      "last_scraped_at": "2026-12-11T17:32:16.552Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -52451,7 +52451,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:49:38.459Z",
+      "last_scraped_at": "2026-12-11T15:46:12.385Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -52469,7 +52469,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:13:36.991Z",
+      "last_scraped_at": "2026-12-11T19:13:40.160Z",
       "source_file": "tw77436563.json",
       "note": ""
     },
@@ -52541,7 +52541,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:10:11.742Z",
+      "last_scraped_at": "2026-12-11T18:07:22.537Z",
       "source_file": "tw77550830.json",
       "note": ""
     },
@@ -52667,7 +52667,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:44:30.535Z",
+      "last_scraped_at": "2026-12-11T16:42:09.677Z",
       "source_file": "tw77679011.json",
       "note": ""
     },
@@ -52703,7 +52703,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:42:55.885Z",
+      "last_scraped_at": "2026-12-11T14:38:20.183Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -52847,7 +52847,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:04:48.739Z",
+      "last_scraped_at": "2026-12-11T17:02:33.060Z",
       "source_file": "tw77877383.json",
       "note": ""
     },
@@ -52964,7 +52964,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:21:40.069Z",
+      "last_scraped_at": "2026-12-11T19:22:04.745Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -53090,7 +53090,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:38:54.955Z",
+      "last_scraped_at": "2026-12-11T18:36:58.626Z",
       "source_file": "tw78285825.json",
       "note": ""
     },
@@ -53144,7 +53144,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:57:10.573Z",
+      "last_scraped_at": "2026-12-11T16:54:59.902Z",
       "source_file": "tw78403870.json",
       "note": ""
     },
@@ -53225,7 +53225,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:00:05.665Z",
+      "last_scraped_at": "2026-12-11T18:59:11.184Z",
       "source_file": "tw78539182.json",
       "note": ""
     },
@@ -53252,7 +53252,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:02:39.442Z",
+      "last_scraped_at": "2026-12-11T19:01:56.806Z",
       "source_file": "tw78568296.json",
       "note": ""
     },
@@ -53306,7 +53306,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:44:03.836Z",
+      "last_scraped_at": "2026-12-11T14:39:34.968Z",
       "source_file": "tw78657682.json",
       "note": ""
     },
@@ -53441,7 +53441,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:34:08.205Z",
+      "last_scraped_at": "2026-12-11T18:31:29.538Z",
       "source_file": "tw78866457.json",
       "note": ""
     },
@@ -53648,7 +53648,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:15:52.448Z",
+      "last_scraped_at": "2026-12-11T16:13:06.164Z",
       "source_file": "tw79180495.json",
       "note": ""
     },
@@ -53657,7 +53657,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:41:39.391Z",
+      "last_scraped_at": "2026-12-11T14:37:11.571Z",
       "source_file": "tw79188375.json",
       "note": ""
     },
@@ -53720,7 +53720,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:39:15.932Z",
+      "last_scraped_at": "2026-12-11T17:37:05.359Z",
       "source_file": "tw79270381.json",
       "note": ""
     },
@@ -53729,7 +53729,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:30:47.225Z",
+      "last_scraped_at": "2026-12-11T15:26:35.519Z",
       "source_file": "tw79280986.json",
       "note": ""
     },
@@ -53828,7 +53828,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:36:01.821Z",
+      "last_scraped_at": "2026-12-11T16:33:17.566Z",
       "source_file": "tw79411276.json",
       "note": ""
     },
@@ -53873,7 +53873,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:43:01.609Z",
+      "last_scraped_at": "2026-12-11T16:40:47.392Z",
       "source_file": "tw79476009.json",
       "note": ""
     },
@@ -53909,7 +53909,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:36:59.521Z",
+      "last_scraped_at": "2026-12-11T18:34:28.792Z",
       "source_file": "tw79504132.json",
       "note": ""
     },
@@ -54080,7 +54080,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:10:14.568Z",
+      "last_scraped_at": "2026-12-11T16:07:23.359Z",
       "source_file": "tw79723871.json",
       "note": ""
     },
@@ -54494,7 +54494,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:12:09.393Z",
+      "last_scraped_at": "2026-12-11T16:09:20.602Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -54953,7 +54953,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:45:36.156Z",
+      "last_scraped_at": "2026-12-11T15:42:04.500Z",
       "source_file": "tw81121676.json",
       "note": ""
     },
@@ -55223,7 +55223,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:12:16.546Z",
+      "last_scraped_at": "2026-12-11T19:12:10.125Z",
       "source_file": "tw81562455.json",
       "note": ""
     },
@@ -55250,7 +55250,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:00:55.013Z",
+      "last_scraped_at": "2026-12-11T15:57:54.752Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -55430,7 +55430,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:26:47.165Z",
+      "last_scraped_at": "2026-12-11T16:24:14.994Z",
       "source_file": "tw81886933.json",
       "note": ""
     },
@@ -55574,7 +55574,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:52:01.746Z",
+      "last_scraped_at": "2026-12-11T15:48:38.106Z",
       "source_file": "tw82119121.json",
       "note": ""
     },
@@ -55790,7 +55790,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:27:35.417Z",
+      "last_scraped_at": "2026-12-11T17:25:30.626Z",
       "source_file": "tw82370377.json",
       "note": ""
     },
@@ -56213,7 +56213,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:16:05.134Z",
+      "last_scraped_at": "2026-12-11T14:11:09.448Z",
       "source_file": "tw82981600.json",
       "note": ""
     },
@@ -56249,7 +56249,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:27:19.822Z",
+      "last_scraped_at": "2026-12-11T18:24:29.615Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56258,7 +56258,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:43:30.871Z",
+      "last_scraped_at": "2026-12-11T17:41:01.960Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56600,7 +56600,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:19:57.120Z",
+      "last_scraped_at": "2026-12-11T16:17:19.588Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56951,7 +56951,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:17:37.166Z",
+      "last_scraped_at": "2026-12-11T18:14:51.965Z",
       "source_file": "tw84382822.json",
       "note": ""
     },
@@ -57185,7 +57185,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:50:42.175Z",
+      "last_scraped_at": "2026-12-11T16:48:23.961Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -57293,7 +57293,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:12:13.266Z",
+      "last_scraped_at": "2026-12-11T15:07:32.417Z",
       "source_file": "tw84991038.json",
       "note": ""
     },
@@ -57320,7 +57320,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:17:32.641Z",
+      "last_scraped_at": "2026-12-11T14:12:41.239Z",
       "source_file": "tw85026999.json",
       "note": ""
     },
@@ -57419,7 +57419,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T00:24:37.170Z",
+      "last_scraped_at": "2026-12-11T14:19:55.584Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -57860,7 +57860,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:10:37.754Z",
+      "last_scraped_at": "2026-12-11T17:08:21.978Z",
       "source_file": "tw85823053.json",
       "note": ""
     },
@@ -58247,7 +58247,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:25:26.371Z",
+      "last_scraped_at": "2026-12-11T18:22:38.458Z",
       "source_file": "tw86437657.json",
       "note": ""
     },
@@ -58454,7 +58454,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:46:10.966Z",
+      "last_scraped_at": "2026-12-11T18:44:14.103Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -58697,7 +58697,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:42:16.867Z",
+      "last_scraped_at": "2026-12-11T18:40:19.625Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -58740,11 +58740,11 @@
     {
       "ptcg_id": "tw87263527",
       "level": "master",
-      "status": "ok",
-      "has_history": true,
-      "last_scraped_at": "2026-12-04T03:16:14.218Z",
-      "source_file": "tw87263527.json",
-      "note": ""
+      "status": "profile_closed",
+      "has_history": false,
+      "last_scraped_at": "2026-12-11T17:13:36.292Z",
+      "source_file": "",
+      "note": "profile closed (404); archived previous data: players/archived/tw87263527_20261204_031614.json"
     },
     {
       "ptcg_id": "tw87270242",
@@ -58796,7 +58796,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:20:40.401Z",
+      "last_scraped_at": "2026-12-11T15:16:17.143Z",
       "source_file": "tw87316906.json",
       "note": ""
     },
@@ -58931,7 +58931,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:43:44.604Z",
+      "last_scraped_at": "2026-12-11T18:41:51.620Z",
       "source_file": "tw87500073.json",
       "note": ""
     },
@@ -59111,7 +59111,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:43:33.752Z",
+      "last_scraped_at": "2026-12-11T17:41:04.340Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -59282,7 +59282,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:48:40.657Z",
+      "last_scraped_at": "2026-12-11T17:45:51.745Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -59453,7 +59453,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:17:43.325Z",
+      "last_scraped_at": "2026-12-11T16:14:58.963Z",
       "source_file": "tw88209015.json",
       "note": ""
     },
@@ -59642,7 +59642,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:49:34.537Z",
+      "last_scraped_at": "2026-12-11T14:44:47.307Z",
       "source_file": "tw88506619.json",
       "note": ""
     },
@@ -59678,7 +59678,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:52:50.113Z",
+      "last_scraped_at": "2026-12-11T16:50:31.934Z",
       "source_file": "tw88525560.json",
       "note": ""
     },
@@ -59705,7 +59705,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:51:25.830Z",
+      "last_scraped_at": "2026-12-11T18:49:57.837Z",
       "source_file": "tw88559975.json",
       "note": ""
     },
@@ -59831,7 +59831,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:22:31.241Z",
+      "last_scraped_at": "2026-12-11T18:19:44.805Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -59894,7 +59894,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:24:06.939Z",
+      "last_scraped_at": "2026-12-11T19:24:44.845Z",
       "source_file": "tw88860465.json",
       "note": ""
     },
@@ -60029,7 +60029,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:18:57.620Z",
+      "last_scraped_at": "2026-12-11T15:14:33.742Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -60155,7 +60155,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:31:10.746Z",
+      "last_scraped_at": "2026-12-11T15:26:59.378Z",
       "source_file": "tw89297350.json",
       "note": ""
     },
@@ -60200,7 +60200,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:23:59.739Z",
+      "last_scraped_at": "2026-12-11T16:21:25.767Z",
       "source_file": "tw89343025.json",
       "note": ""
     },
@@ -60254,7 +60254,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:50:31.143Z",
+      "last_scraped_at": "2026-12-11T18:48:55.679Z",
       "source_file": "tw89407764.json",
       "note": ""
     },
@@ -60299,7 +60299,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:34:45.337Z",
+      "last_scraped_at": "2026-12-11T16:32:04.422Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -60326,7 +60326,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:46:09.839Z",
+      "last_scraped_at": "2026-12-11T18:44:12.863Z",
       "source_file": "tw89548879.json",
       "note": ""
     },
@@ -60362,7 +60362,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:49:36.973Z",
+      "last_scraped_at": "2026-12-11T15:46:11.269Z",
       "source_file": "tw89609352.json",
       "note": ""
     },
@@ -60407,7 +60407,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:59:56.504Z",
+      "last_scraped_at": "2026-12-11T18:59:01.880Z",
       "source_file": "tw89643656.json",
       "note": ""
     },
@@ -60416,7 +60416,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:31:33.106Z",
+      "last_scraped_at": "2026-12-11T17:29:30.298Z",
       "source_file": "tw89644458.json",
       "note": ""
     },
@@ -60515,7 +60515,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:25:09.150Z",
+      "last_scraped_at": "2026-12-11T17:22:59.187Z",
       "source_file": "tw89811739.json",
       "note": ""
     },
@@ -60614,7 +60614,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:00:45.710Z",
+      "last_scraped_at": "2026-12-11T18:59:54.029Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -61046,7 +61046,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:06:12.267Z",
+      "last_scraped_at": "2026-12-11T18:03:14.340Z",
       "source_file": "tw90564971.json",
       "note": ""
     },
@@ -61064,7 +61064,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:16:38.647Z",
+      "last_scraped_at": "2026-12-11T17:13:59.981Z",
       "source_file": "tw90601321.json",
       "note": ""
     },
@@ -61370,7 +61370,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:28:40.251Z",
+      "last_scraped_at": "2026-12-11T15:24:28.306Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -61838,7 +61838,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:54:45.423Z",
+      "last_scraped_at": "2026-12-11T17:51:55.491Z",
       "source_file": "tw91594481.json",
       "note": ""
     },
@@ -61865,7 +61865,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:51:50.680Z",
+      "last_scraped_at": "2026-12-11T18:50:24.915Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -61982,7 +61982,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:36:53.872Z",
+      "last_scraped_at": "2026-12-11T15:32:49.093Z",
       "source_file": "tw91797530.json",
       "note": ""
     },
@@ -62000,7 +62000,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:47:16.169Z",
+      "last_scraped_at": "2026-12-11T16:45:03.465Z",
       "source_file": "tw91823318.json",
       "note": ""
     },
@@ -62135,7 +62135,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:23:58.408Z",
+      "last_scraped_at": "2026-12-11T18:21:09.817Z",
       "source_file": "tw91997638.json",
       "note": ""
     },
@@ -62432,7 +62432,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:57:21.468Z",
+      "last_scraped_at": "2026-12-11T15:54:20.803Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -62486,7 +62486,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:44:52.240Z",
+      "last_scraped_at": "2026-12-11T18:43:01.015Z",
       "source_file": "tw92544749.json",
       "note": ""
     },
@@ -62738,7 +62738,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:20:49.572Z",
+      "last_scraped_at": "2026-12-11T17:18:14.297Z",
       "source_file": "tw93020902.json",
       "note": ""
     },
@@ -62810,7 +62810,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:26:11.596Z",
+      "last_scraped_at": "2026-12-11T17:24:01.482Z",
       "source_file": "tw93062100.json",
       "note": ""
     },
@@ -62828,7 +62828,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:39:49.903Z",
+      "last_scraped_at": "2026-12-11T14:35:26.595Z",
       "source_file": "tw93076075.json",
       "note": ""
     },
@@ -63008,7 +63008,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:45:55.845Z",
+      "last_scraped_at": "2026-12-11T17:43:34.160Z",
       "source_file": "tw93405316.json",
       "note": ""
     },
@@ -63062,7 +63062,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:42:29.060Z",
+      "last_scraped_at": "2026-12-11T17:39:59.462Z",
       "source_file": "tw93433450.json",
       "note": ""
     },
@@ -63134,7 +63134,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:53:33.950Z",
+      "last_scraped_at": "2026-12-11T17:50:46.253Z",
       "source_file": "tw93517915.json",
       "note": ""
     },
@@ -63170,7 +63170,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:47:17.748Z",
+      "last_scraped_at": "2026-12-11T18:45:22.268Z",
       "source_file": "tw93551526.json",
       "note": ""
     },
@@ -63206,7 +63206,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:43:38.950Z",
+      "last_scraped_at": "2026-12-11T15:40:00.547Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -63287,7 +63287,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:52:51.315Z",
+      "last_scraped_at": "2026-12-11T16:50:33.033Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -63332,7 +63332,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:22:58.567Z",
+      "last_scraped_at": "2026-12-11T19:23:29.324Z",
       "source_file": "tw93786012.json",
       "note": ""
     },
@@ -63341,7 +63341,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:44:13.296Z",
+      "last_scraped_at": "2026-12-11T17:41:43.776Z",
       "source_file": "tw93786634.json",
       "note": ""
     },
@@ -63404,7 +63404,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:32:30.136Z",
+      "last_scraped_at": "2026-12-11T17:30:30.428Z",
       "source_file": "tw93858918.json",
       "note": ""
     },
@@ -63503,7 +63503,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:28:42.963Z",
+      "last_scraped_at": "2026-12-11T17:26:38.156Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -63665,7 +63665,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:24:31.992Z",
+      "last_scraped_at": "2026-12-11T15:20:22.712Z",
       "source_file": "tw94173678.json",
       "note": ""
     },
@@ -63827,7 +63827,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:51:49.520Z",
+      "last_scraped_at": "2026-12-11T18:50:23.510Z",
       "source_file": "tw94451081.json",
       "note": ""
     },
@@ -63863,7 +63863,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:43:09.689Z",
+      "last_scraped_at": "2026-12-11T17:40:41.185Z",
       "source_file": "tw94482727.json",
       "note": ""
     },
@@ -63890,7 +63890,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:22:20.561Z",
+      "last_scraped_at": "2026-12-11T18:19:34.754Z",
       "source_file": "tw94518932.json",
       "note": ""
     },
@@ -64241,7 +64241,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:00:58.385Z",
+      "last_scraped_at": "2026-12-11T15:57:58.333Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -64286,7 +64286,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:14:38.613Z",
+      "last_scraped_at": "2026-12-11T17:12:19.789Z",
       "source_file": "tw95198982.json",
       "note": ""
     },
@@ -64403,7 +64403,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:44:10.148Z",
+      "last_scraped_at": "2026-12-11T18:42:16.513Z",
       "source_file": "tw95299182.json",
       "note": ""
     },
@@ -64592,7 +64592,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:58:51.975Z",
+      "last_scraped_at": "2026-12-11T16:56:42.665Z",
       "source_file": "tw95547681.json",
       "note": ""
     },
@@ -64637,7 +64637,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:26:06.257Z",
+      "last_scraped_at": "2026-12-11T18:23:18.367Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -64700,7 +64700,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:04:34.224Z",
+      "last_scraped_at": "2026-12-11T18:01:51.969Z",
       "source_file": "tw95656910.json",
       "note": ""
     },
@@ -64718,7 +64718,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:14:59.590Z",
+      "last_scraped_at": "2026-12-11T19:15:04.332Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -64925,7 +64925,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:19:00.601Z",
+      "last_scraped_at": "2026-12-11T18:16:14.817Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -64988,7 +64988,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:43:12.180Z",
+      "last_scraped_at": "2026-12-11T17:40:43.415Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65006,7 +65006,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:02:41.693Z",
+      "last_scraped_at": "2026-12-11T19:01:58.965Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65024,7 +65024,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:40:46.101Z",
+      "last_scraped_at": "2026-12-11T16:38:00.067Z",
       "source_file": "tw96137948.json",
       "note": ""
     },
@@ -65114,7 +65114,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:49:36.216Z",
+      "last_scraped_at": "2026-12-11T18:47:58.634Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65321,7 +65321,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:43:10.883Z",
+      "last_scraped_at": "2026-12-11T17:40:42.293Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65474,7 +65474,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:12:56.973Z",
+      "last_scraped_at": "2026-12-11T16:10:10.156Z",
       "source_file": "tw96887599.json",
       "note": ""
     },
@@ -65510,7 +65510,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:30:17.330Z",
+      "last_scraped_at": "2026-12-11T18:27:31.284Z",
       "source_file": "tw96922965.json",
       "note": ""
     },
@@ -65537,7 +65537,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:34:45.221Z",
+      "last_scraped_at": "2026-12-11T18:32:09.318Z",
       "source_file": "tw96937074.json",
       "note": ""
     },
@@ -65555,7 +65555,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:57:37.322Z",
+      "last_scraped_at": "2026-12-11T14:52:38.230Z",
       "source_file": "tw96947201.json",
       "note": ""
     },
@@ -65663,7 +65663,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:43:29.406Z",
+      "last_scraped_at": "2026-12-11T17:41:00.894Z",
       "source_file": "tw97072641.json",
       "note": ""
     },
@@ -65690,7 +65690,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:54:27.538Z",
+      "last_scraped_at": "2026-12-11T17:51:38.452Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65717,7 +65717,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:47:52.421Z",
+      "last_scraped_at": "2026-12-11T17:45:27.703Z",
       "source_file": "tw97138451.json",
       "note": ""
     },
@@ -65753,7 +65753,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:24:35.698Z",
+      "last_scraped_at": "2026-12-11T14:19:54.245Z",
       "source_file": "tw97165922.json",
       "note": ""
     },
@@ -65861,7 +65861,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:26:39.052Z",
+      "last_scraped_at": "2026-12-11T17:24:26.970Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -66095,7 +66095,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:56:26.790Z",
+      "last_scraped_at": "2026-12-11T15:53:28.055Z",
       "source_file": "tw97666473.json",
       "note": ""
     },
@@ -66221,7 +66221,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T04:29:32.487Z",
+      "last_scraped_at": "2026-12-11T18:26:46.932Z",
       "source_file": "tw97857197.json",
       "note": ""
     },
@@ -66257,7 +66257,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:28:02.512Z",
+      "last_scraped_at": "2026-12-11T14:23:30.174Z",
       "source_file": "tw97885633.json",
       "note": ""
     },
@@ -66275,7 +66275,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T01:20:46.112Z",
+      "last_scraped_at": "2026-12-11T15:16:21.775Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -66392,7 +66392,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T00:40:14.174Z",
+      "last_scraped_at": "2026-12-11T14:35:50.785Z",
       "source_file": "tw98129328.json",
       "note": ""
     },
@@ -66806,7 +66806,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:38:00.550Z",
+      "last_scraped_at": "2026-12-11T16:35:07.046Z",
       "source_file": "tw98688020.json",
       "note": ""
     },
@@ -66950,7 +66950,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:05:06.352Z",
+      "last_scraped_at": "2026-12-11T19:04:32.224Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -66995,7 +66995,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T05:23:10.829Z",
+      "last_scraped_at": "2026-12-11T19:23:43.939Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -67031,7 +67031,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:25:53.516Z",
+      "last_scraped_at": "2026-12-11T16:23:21.724Z",
       "source_file": "tw99086788.json",
       "note": ""
     },
@@ -67094,7 +67094,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T05:05:05.202Z",
+      "last_scraped_at": "2026-12-11T19:04:31.050Z",
       "source_file": "tw99140905.json",
       "note": ""
     },
@@ -67130,7 +67130,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T03:36:30.034Z",
+      "last_scraped_at": "2026-12-11T17:34:31.084Z",
       "source_file": "tw99213849.json",
       "note": ""
     },
@@ -67148,7 +67148,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T02:31:49.417Z",
+      "last_scraped_at": "2026-12-11T16:29:15.421Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -67157,7 +67157,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T04:34:46.352Z",
+      "last_scraped_at": "2026-12-11T18:32:10.739Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -67274,7 +67274,7 @@
       "level": "master",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-04T03:49:09.796Z",
+      "last_scraped_at": "2026-12-11T17:46:19.710Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -67706,7 +67706,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T01:14:42.319Z",
+      "last_scraped_at": "2026-12-11T15:10:04.751Z",
       "source_file": "tw99926791.json",
       "note": ""
     },
@@ -67715,7 +67715,7 @@
       "level": "master",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-04T02:27:33.745Z",
+      "last_scraped_at": "2026-12-11T16:25:02.173Z",
       "source_file": "tw99958274.json",
       "note": ""
     },

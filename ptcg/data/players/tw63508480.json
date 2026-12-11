@@ -1,8 +1,8 @@
 {
   "id": "tw63508480",
   "url": "https://asia.pokemon-card.com/tw/users/tw63508480/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-04T01:57:20.186Z",
-  "totalEvents": 135,
+  "fetchedAt": "2026-12-11T15:54:19.509Z",
+  "totalEvents": 136,
   "participatedTournaments": [
     {
       "pageNo": 7,
@@ -46,6 +46,17 @@
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
       "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 7,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-05-2026 13:30",
+      "eventDateTime": "2026-12-05 13:30",
+      "location": "漢謚玩具社",
+      "address": "高雄市苓雅區中華四路244號2樓",
+      "rank": "65",
       "lp": "-"
     },
     {
@@ -351,7 +362,7 @@
       "activityName": "2025-26 Taiwan Great Ball League Season 3",
       "eventTime": "04-12-2026 08:30",
       "eventDateTime": "2026-04-12 08:30",
-      "location": "桌覓桌遊休閒空間",
+      "location": "桌覓桌遊",
       "address": "高雄市苓雅區林泉街38巷9弄7號1樓",
       "rank": "-",
       "lp": "-"
@@ -1033,7 +1044,7 @@
       "activityName": "2025-26 Taiwan Great Ball League Season 1",
       "eventTime": "09-07-2025 08:30",
       "eventDateTime": "2025-09-07 08:30",
-      "location": "桌覓桌遊休閒空間",
+      "location": "桌覓桌遊",
       "address": "高雄市苓雅區林泉街38巷9弄7號1樓",
       "rank": "37",
       "lp": "-"
@@ -1275,7 +1286,7 @@
       "activityName": "Great Ball League 2024-25 Season 2 Taiwan",
       "eventTime": "01-26-2025 09:00",
       "eventDateTime": "2025-01-26 09:00",
-      "location": "桌覓桌遊休閒空間",
+      "location": "桌覓桌遊",
       "address": "高雄市苓雅區林泉街38巷9弄7號1樓",
       "rank": "3",
       "lp": "12"
