@@ -1,9 +1,20 @@
 {
   "id": "tw58028303",
   "url": "https://asia.pokemon-card.com/tw/users/tw58028303/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T11:04:14.687Z",
-  "totalEvents": 88,
+  "fetchedAt": "2026-12-12T19:03:34.146Z",
+  "totalEvents": 89,
   "participatedTournaments": [
+    {
+      "pageNo": 5,
+      "rowIndex": 9,
+      "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-3 (大師組)",
+      "eventTime": "02-20-2027 08:30",
+      "eventDateTime": "2027-02-20 08:30",
+      "location": "Saka Saka Limited Taiwan Branch",
+      "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
     {
       "pageNo": 5,
       "rowIndex": 8,
@@ -23,8 +34,8 @@
       "eventDateTime": "2026-12-06 11:00",
       "location": "Ririco - 集換式卡牌專賣",
       "address": "406台中市北屯區北屯路288號B1",
-      "rank": "-",
-      "lp": "-"
+      "rank": "10",
+      "lp": "6"
     },
     {
       "pageNo": 5,
@@ -34,7 +45,7 @@
       "eventDateTime": "2026-12-05 11:00",
       "location": "兩個世界TwoWorld桌遊館",
       "address": "台中市沙鹿區晉文路39巷36號",
-      "rank": "-",
+      "rank": "12",
       "lp": "-"
     },
     {
@@ -242,7 +253,7 @@
       "eventTime": "02-21-2026 13:30",
       "eventDateTime": "2026-02-21 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "34",
       "lp": "-"
     },
@@ -275,7 +286,7 @@
       "eventTime": "01-03-2026 13:30",
       "eventDateTime": "2026-01-03 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "-",
       "lp": "-"
     },
@@ -396,7 +407,7 @@
       "eventTime": "11-01-2025 13:30",
       "eventDateTime": "2025-11-01 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "-",
       "lp": "-"
     },
@@ -583,7 +594,7 @@
       "eventTime": "04-19-2025 13:30",
       "eventDateTime": "2025-04-19 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "29",
       "lp": "-"
     },
@@ -627,7 +638,7 @@
       "eventTime": "03-02-2025 13:30",
       "eventDateTime": "2025-03-02 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "-",
       "lp": "-"
     },
@@ -682,7 +693,7 @@
       "eventTime": "02-09-2025 13:30",
       "eventDateTime": "2025-02-09 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "26",
       "lp": "-"
     },
@@ -759,7 +770,7 @@
       "eventTime": "01-05-2025 13:30",
       "eventDateTime": "2025-01-05 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "24",
       "lp": "-"
     },

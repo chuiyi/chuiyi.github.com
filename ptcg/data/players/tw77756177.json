@@ -1,9 +1,20 @@
 {
   "id": "tw77756177",
   "url": "https://asia.pokemon-card.com/tw/users/tw77756177/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T10:39:48.698Z",
-  "totalEvents": 15,
+  "fetchedAt": "2026-12-12T18:37:39.992Z",
+  "totalEvents": 16,
   "participatedTournaments": [
+    {
+      "pageNo": 1,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 14:00",
+      "eventDateTime": "2026-12-25 14:00",
+      "location": "SAGA TCG店",
+      "address": "宜蘭縣宜蘭市復興路一段8號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
     {
       "pageNo": 1,
       "rowIndex": 15,
@@ -12,7 +23,7 @@
       "eventDateTime": "2026-12-05 14:00",
       "location": "SAGA TCG店",
       "address": "宜蘭縣宜蘭市復興路一段8號1樓",
-      "rank": "-",
+      "rank": "23",
       "lp": "-"
     },
     {
@@ -76,7 +87,7 @@
       "activityName": "Great Ball League 2024-25 Season 1 Taiwan",
       "eventTime": "12-08-2024 13:00",
       "eventDateTime": "2024-12-08 13:00",
-      "location": "宜蘭模羊玩具",
+      "location": "模羊玩具店",
       "address": "宜蘭市 民族路159號",
       "rank": "-",
       "lp": "-"

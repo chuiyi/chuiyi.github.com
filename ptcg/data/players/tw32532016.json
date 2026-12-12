@@ -1,8 +1,8 @@
 {
   "id": "tw32532016",
   "url": "https://asia.pokemon-card.com/tw/users/tw32532016/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T07:37:15.520Z",
-  "totalEvents": 15,
+  "fetchedAt": "2026-12-12T15:19:36.443Z",
+  "totalEvents": 17,
   "participatedTournaments": [
     {
       "pageNo": 1,
@@ -23,6 +23,17 @@
       "eventDateTime": "2027-02-20 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 17,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-17-2027 14:00",
+      "eventDateTime": "2027-01-17 14:00",
+      "location": "Play Lab Game 休閒館 台南",
+      "address": "台南市中西區民族路二段62號2樓",
       "rank": "-",
       "lp": "-"
     },
@@ -50,6 +61,17 @@
     },
     {
       "pageNo": 1,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 13:30",
+      "eventDateTime": "2026-12-27 13:30",
+      "location": "一起玩玩具屋",
+      "address": "台南市東區裕文路39號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
       "rowIndex": 7,
       "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-1 (大師組)",
       "eventTime": "12-19-2026 08:30",
@@ -67,7 +89,7 @@
       "eventDateTime": "2026-12-06 14:00",
       "location": "Play Lab Game 休閒館 台南",
       "address": "台南市中西區民族路二段62號2樓",
-      "rank": "-",
+      "rank": "15",
       "lp": "-"
     },
     {

@@ -1,9 +1,20 @@
 {
   "id": "tw92897694",
   "url": "https://asia.pokemon-card.com/tw/users/tw92897694/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T07:15:31.570Z",
-  "totalEvents": 11,
+  "fetchedAt": "2026-12-12T14:56:46.418Z",
+  "totalEvents": 12,
   "participatedTournaments": [
+    {
+      "pageNo": 1,
+      "rowIndex": 12,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 13:30",
+      "eventDateTime": "2027-01-03 13:30",
+      "location": "藍色的貓",
+      "address": "高雄市岡山區大義二路20號",
+      "rank": "-",
+      "lp": "-"
+    },
     {
       "pageNo": 1,
       "rowIndex": 11,
@@ -12,7 +23,7 @@
       "eventDateTime": "2026-12-06 13:30",
       "location": "藍色的貓",
       "address": "高雄市岡山區大義二路20號",
-      "rank": "-",
+      "rank": "27",
       "lp": "-"
     },
     {

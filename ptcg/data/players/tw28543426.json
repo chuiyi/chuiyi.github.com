@@ -1,9 +1,20 @@
 {
   "id": "tw28543426",
   "url": "https://asia.pokemon-card.com/tw/users/tw28543426/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T08:55:22.224Z",
-  "totalEvents": 82,
+  "fetchedAt": "2026-12-12T16:45:25.826Z",
+  "totalEvents": 83,
   "participatedTournaments": [
+    {
+      "pageNo": 5,
+      "rowIndex": 3,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-05-2026 13:30",
+      "eventDateTime": "2026-12-05 13:30",
+      "location": "塔普卡桌遊卡牌",
+      "address": "新竹縣竹北市仁義路182號2樓",
+      "rank": "-",
+      "lp": "-"
+    },
     {
       "pageNo": 5,
       "rowIndex": 2,
@@ -418,7 +429,7 @@
       "eventTime": "01-05-2025 13:30",
       "eventDateTime": "2025-01-05 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "23",
       "lp": "-"
     },

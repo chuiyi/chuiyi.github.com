@@ -1,8 +1,8 @@
 {
   "id": "tw18945085",
   "url": "https://asia.pokemon-card.com/tw/users/tw18945085/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T08:53:00.082Z",
-  "totalEvents": 30,
+  "fetchedAt": "2026-12-12T16:42:51.652Z",
+  "totalEvents": 31,
   "participatedTournaments": [
     {
       "pageNo": 2,
@@ -23,6 +23,17 @@
       "eventDateTime": "2027-01-16 10:00",
       "location": "無敵卡牌店",
       "address": "高雄市苓雅區漢昌街23巷30號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
+      "rowIndex": 11,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-25-2026 11:00",
+      "eventDateTime": "2026-12-25 11:00",
+      "location": "米朧家",
+      "address": "高雄市仁武區八德西路1421號",
       "rank": "-",
       "lp": "-"
     },

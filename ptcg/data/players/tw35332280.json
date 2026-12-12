@@ -1,8 +1,8 @@
 {
   "id": "tw35332280",
   "url": "https://asia.pokemon-card.com/tw/users/tw35332280/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T08:11:39.140Z",
-  "totalEvents": 68,
+  "fetchedAt": "2026-12-12T15:57:02.759Z",
+  "totalEvents": 69,
   "participatedTournaments": [
     {
       "pageNo": 4,
@@ -23,6 +23,17 @@
       "eventDateTime": "2027-01-09 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 4,
+      "rowIndex": 9,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-27-2026 10:30",
+      "eventDateTime": "2026-12-27 10:30",
+      "location": "Magic Star卡牌店",
+      "address": "台北市大安區和平東路二段231號2樓",
       "rank": "-",
       "lp": "-"
     },

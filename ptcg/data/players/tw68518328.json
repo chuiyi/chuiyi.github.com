@@ -1,12 +1,12 @@
 {
   "id": "tw68518328",
   "url": "https://asia.pokemon-card.com/tw/users/tw68518328/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T07:45:25.984Z",
-  "totalEvents": 61,
+  "fetchedAt": "2026-12-12T15:28:07.057Z",
+  "totalEvents": 60,
   "participatedTournaments": [
     {
-      "pageNo": 4,
-      "rowIndex": 1,
+      "pageNo": 3,
+      "rowIndex": 20,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-03-2027 14:00",
       "eventDateTime": "2027-01-03 14:00",
@@ -17,7 +17,7 @@
     },
     {
       "pageNo": 3,
-      "rowIndex": 20,
+      "rowIndex": 19,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-03-2027 11:00",
       "eventDateTime": "2027-01-03 11:00",
@@ -28,23 +28,12 @@
     },
     {
       "pageNo": 3,
-      "rowIndex": 19,
+      "rowIndex": 18,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-27-2026 10:30",
       "eventDateTime": "2026-12-27 10:30",
       "location": "Magic Star卡牌店",
       "address": "台北市大安區和平東路二段231號2樓",
-      "rank": "-",
-      "lp": "-"
-    },
-    {
-      "pageNo": 3,
-      "rowIndex": 18,
-      "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "12-20-2026 11:00",
-      "eventDateTime": "2026-12-20 11:00",
-      "location": "ALG-Academy Legacy Games",
-      "address": "台北市中山區長春路368號5樓",
       "rank": "-",
       "lp": "-"
     },
@@ -56,7 +45,7 @@
       "eventDateTime": "2026-12-06 14:00",
       "location": "貓腳印松江店",
       "address": "台北市中山區南京東路二段95號B1",
-      "rank": "-",
+      "rank": "82",
       "lp": "-"
     },
     {
@@ -297,7 +286,7 @@
       "eventTime": "09-28-2025 10:00",
       "eventDateTime": "2025-09-28 10:00",
       "location": "巨魔派對",
-      "address": "新北市中和區興南路一段175號1樓",
+      "address": "新北市永和區福和路123號B1",
       "rank": "-",
       "lp": "-"
     },

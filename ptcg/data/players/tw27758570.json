@@ -1,8 +1,8 @@
 {
   "id": "tw27758570",
   "url": "https://asia.pokemon-card.com/tw/users/tw27758570/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-05T10:12:11.356Z",
-  "totalEvents": 121,
+  "fetchedAt": "2026-12-12T18:07:43.531Z",
+  "totalEvents": 122,
   "participatedTournaments": [
     {
       "pageNo": 6,
@@ -35,6 +35,17 @@
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
       "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 7,
+      "rowIndex": 2,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-05-2026 14:00",
+      "eventDateTime": "2026-12-05 14:00",
+      "location": "貓腳印士林店",
+      "address": "台北市士林區大西路66號B1",
+      "rank": "33",
       "lp": "-"
     },
     {
@@ -329,7 +340,7 @@
       "activityName": "2025-26 Taiwan Great Ball League Season 2",
       "eventTime": "01-24-2026 13:00",
       "eventDateTime": "2026-01-24 13:00",
-      "location": "宜蘭模羊玩具",
+      "location": "模羊玩具店",
       "address": "宜蘭市 民族路159號",
       "rank": "38",
       "lp": "-"
@@ -660,7 +671,7 @@
       "eventTime": "11-01-2025 13:30",
       "eventDateTime": "2025-11-01 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "-",
       "lp": "-"
     },
@@ -912,7 +923,7 @@
       "activityName": "2025-26 Taiwan Great Ball League Season 1",
       "eventTime": "09-27-2025 13:30",
       "eventDateTime": "2025-09-27 13:30",
-      "location": "宜蘭模羊玩具",
+      "location": "模羊玩具店",
       "address": "宜蘭市 民族路159號",
       "rank": "-",
       "lp": "-"
