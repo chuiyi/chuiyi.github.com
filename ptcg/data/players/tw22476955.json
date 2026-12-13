@@ -1,9 +1,20 @@
 {
   "id": "tw22476955",
   "url": "https://asia.pokemon-card.com/tw/users/tw22476955/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-06T09:16:45.163Z",
-  "totalEvents": 5,
+  "fetchedAt": "2026-12-13T16:56:21.281Z",
+  "totalEvents": 6,
   "participatedTournaments": [
+    {
+      "pageNo": 1,
+      "rowIndex": 6,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-17-2027 14:00",
+      "eventDateTime": "2027-01-17 14:00",
+      "location": "Play Lab Game 休閒館 台南",
+      "address": "台南市中西區民族路二段62號2樓",
+      "rank": "-",
+      "lp": "-"
+    },
     {
       "pageNo": 1,
       "rowIndex": 5,
@@ -12,7 +23,7 @@
       "eventDateTime": "2026-12-06 14:00",
       "location": "Play Lab Game 休閒館 台南",
       "address": "台南市中西區民族路二段62號2樓",
-      "rank": "-",
+      "rank": "20",
       "lp": "-"
     },
     {

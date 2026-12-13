@@ -1,8 +1,8 @@
 {
   "id": "tw33344901",
   "url": "https://asia.pokemon-card.com/tw/users/tw33344901/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-06T08:20:22.592Z",
-  "totalEvents": 41,
+  "fetchedAt": "2026-12-13T15:36:24.450Z",
+  "totalEvents": 42,
   "participatedTournaments": [
     {
       "pageNo": 2,
@@ -30,6 +30,17 @@
       "pageNo": 2,
       "rowIndex": 20,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-12-2026 14:00",
+      "eventDateTime": "2026-12-12 14:00",
+      "location": "鬥陣",
+      "address": "彰化縣彰化市永樂街12號",
+      "rank": "53",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
+      "rowIndex": 19,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "11-22-2026 13:00",
       "eventDateTime": "2026-11-22 13:00",
       "location": "5樓-豐原店",
@@ -38,8 +49,8 @@
       "lp": "-"
     },
     {
-      "pageNo": 2,
-      "rowIndex": 19,
+      "pageNo": 3,
+      "rowIndex": 2,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "11-22-2026 10:00",
       "eventDateTime": "2026-11-22 10:00",
@@ -209,7 +220,7 @@
       "eventTime": "02-21-2026 13:30",
       "eventDateTime": "2026-02-21 13:30",
       "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59之3號",
+      "address": "台中市西區朝陽街59號",
       "rank": "45",
       "lp": "-"
     },
