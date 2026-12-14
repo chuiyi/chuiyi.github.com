@@ -1,8 +1,8 @@
 {
   "id": "tw63964791",
   "url": "https://asia.pokemon-card.com/tw/users/tw63964791/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-06T10:04:04.737Z",
-  "totalEvents": 30,
+  "fetchedAt": "2026-12-14T13:15:49.657Z",
+  "totalEvents": 31,
   "participatedTournaments": [
     {
       "pageNo": 2,
@@ -61,13 +61,24 @@
     },
     {
       "pageNo": 2,
+      "rowIndex": 11,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-12-2026 14:00",
+      "eventDateTime": "2026-12-12 14:00",
+      "location": "鬥陣",
+      "address": "彰化縣彰化市永樂街12號",
+      "rank": "39",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
       "rowIndex": 10,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-06-2026 11:00",
       "eventDateTime": "2026-12-06 11:00",
       "location": "Ririco - 集換式卡牌專賣",
       "address": "406台中市北屯區北屯路288號B1",
-      "rank": "-",
+      "rank": "20",
       "lp": "-"
     },
     {
@@ -79,7 +90,7 @@
       "location": "貓腳印-彰化店",
       "address": "彰化縣員林市莒光路398號2樓",
       "rank": "15",
-      "lp": "-"
+      "lp": "6"
     },
     {
       "pageNo": 1,

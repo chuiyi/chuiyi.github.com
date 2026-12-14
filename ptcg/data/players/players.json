@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:28:54.156Z",
+  "generated_at": "2026-12-14T13:57:45.371Z",
   "generated_by": "scrape_players.js",
   "total_players": 7529,
   "players": [
@@ -107,7 +107,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:48:35.075Z",
+      "last_scraped_at": "2026-12-14T12:59:37.173Z",
       "source_file": "tw00121568.json",
       "note": ""
     },
@@ -170,7 +170,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:19:24.903Z",
+      "last_scraped_at": "2026-12-14T13:30:57.899Z",
       "source_file": "tw00244458.json",
       "note": ""
     },
@@ -321,10 +321,10 @@
     {
       "ptcg_id": "tw00444865",
       "level": "senior",
-      "status": "failed",
-      "has_history": false,
+      "status": "ok",
+      "has_history": true,
       "last_scraped_at": "2026-12-13T17:16:55.432Z",
-      "source_file": "",
+      "source_file": "tw00444865.json",
       "note": "exit code 1"
     },
     {
@@ -764,7 +764,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:04:07.340Z",
+      "last_scraped_at": "2026-12-14T13:15:52.018Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -1214,7 +1214,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:49:17.455Z",
+      "last_scraped_at": "2026-12-14T13:00:21.681Z",
       "source_file": "tw01901139.json",
       "note": ""
     },
@@ -1592,7 +1592,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:45:01.240Z",
+      "last_scraped_at": "2026-12-14T13:57:43.766Z",
       "source_file": "tw02520056.json",
       "note": ""
     },
@@ -1709,7 +1709,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:17:39.400Z",
+      "last_scraped_at": "2026-12-14T13:29:09.751Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -1817,7 +1817,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:12:10.896Z",
+      "last_scraped_at": "2026-12-14T13:23:51.597Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -2204,7 +2204,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:17:12.165Z",
+      "last_scraped_at": "2026-12-14T13:28:41.684Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -2285,7 +2285,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:37:27.836Z",
+      "last_scraped_at": "2026-12-14T12:48:19.249Z",
       "source_file": "tw03452266.json",
       "note": ""
     },
@@ -2366,7 +2366,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:13:03.237Z",
+      "last_scraped_at": "2026-12-14T13:24:47.200Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -2456,7 +2456,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:32.295Z",
+      "last_scraped_at": "2026-12-14T13:19:16.845Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -2879,7 +2879,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:45:45.733Z",
+      "last_scraped_at": "2026-12-14T12:56:43.752Z",
       "source_file": "tw04224093.json",
       "note": ""
     },
@@ -2942,7 +2942,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:05:20.014Z",
+      "last_scraped_at": "2026-12-14T13:17:05.261Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -2987,7 +2987,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:10:36.237Z",
+      "last_scraped_at": "2026-12-14T13:22:13.033Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -3194,7 +3194,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:34:37.929Z",
+      "last_scraped_at": "2026-12-14T13:46:30.964Z",
       "source_file": "tw04651511.json",
       "note": ""
     },
@@ -3752,7 +3752,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:38:35.910Z",
+      "last_scraped_at": "2026-12-14T12:49:30.461Z",
       "source_file": "tw05499634.json",
       "note": ""
     },
@@ -3878,7 +3878,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:39:00.077Z",
+      "last_scraped_at": "2026-12-14T12:49:54.489Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -4085,7 +4085,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:49:59.623Z",
+      "last_scraped_at": "2026-12-14T13:01:06.613Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -4301,7 +4301,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:43:29.719Z",
+      "last_scraped_at": "2026-12-14T13:56:10.770Z",
       "source_file": "tw06353284.json",
       "note": ""
     },
@@ -4373,7 +4373,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:14:43.185Z",
+      "last_scraped_at": "2026-12-14T13:26:34.092Z",
       "source_file": "tw06409512.json",
       "note": ""
     },
@@ -4544,7 +4544,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:39:13.262Z",
+      "last_scraped_at": "2026-12-14T13:51:33.985Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -4670,7 +4670,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:46:41.885Z",
+      "last_scraped_at": "2026-12-14T12:57:42.296Z",
       "source_file": "tw06774867.json",
       "note": ""
     },
@@ -4985,7 +4985,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:13:01.703Z",
+      "last_scraped_at": "2026-12-14T13:24:45.523Z",
       "source_file": "tw07200032.json",
       "note": ""
     },
@@ -5210,7 +5210,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:48:12.723Z",
+      "last_scraped_at": "2026-12-14T12:59:15.610Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -5264,7 +5264,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:44:28.327Z",
+      "last_scraped_at": "2026-12-14T12:55:22.972Z",
       "source_file": "tw07579845.json",
       "note": ""
     },
@@ -5426,7 +5426,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:10:33.694Z",
+      "last_scraped_at": "2026-12-14T13:22:10.685Z",
       "source_file": "tw07841936.json",
       "note": ""
     },
@@ -5516,7 +5516,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:37:36.046Z",
+      "last_scraped_at": "2026-12-14T13:49:31.345Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -5678,7 +5678,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:46:59.062Z",
+      "last_scraped_at": "2026-12-14T12:57:59.756Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -5975,7 +5975,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:43:01.594Z",
+      "last_scraped_at": "2026-12-14T13:55:43.267Z",
       "source_file": "tw08835795.json",
       "note": ""
     },
@@ -6191,7 +6191,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:23:28.429Z",
+      "last_scraped_at": "2026-12-14T13:35:07.762Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -6308,7 +6308,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:29:44.349Z",
+      "last_scraped_at": "2026-12-14T13:41:22.428Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -6452,7 +6452,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:10:14.253Z",
+      "last_scraped_at": "2026-12-14T13:21:52.180Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -6650,7 +6650,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:34.799Z",
+      "last_scraped_at": "2026-12-14T13:19:19.247Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -6929,7 +6929,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:16:25.232Z",
+      "last_scraped_at": "2026-12-14T13:27:53.452Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -6974,7 +6974,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:10:13.188Z",
+      "last_scraped_at": "2026-12-14T13:21:51.031Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7451,7 +7451,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:13:22.710Z",
+      "last_scraped_at": "2026-12-14T13:25:06.963Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7469,7 +7469,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:30:19.897Z",
+      "last_scraped_at": "2026-12-14T13:41:57.318Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7523,7 +7523,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:41:48.971Z",
+      "last_scraped_at": "2026-12-14T13:54:15.352Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -7766,7 +7766,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:20:41.326Z",
+      "last_scraped_at": "2026-12-14T13:32:16.879Z",
       "source_file": "tw11239933.json",
       "note": ""
     },
@@ -7811,7 +7811,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:13:20.418Z",
+      "last_scraped_at": "2026-12-14T13:25:04.643Z",
       "source_file": "tw11297944.json",
       "note": ""
     },
@@ -7946,7 +7946,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:41:47.761Z",
+      "last_scraped_at": "2026-12-14T13:54:14.212Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -8153,7 +8153,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:27:37.130Z",
+      "last_scraped_at": "2026-12-14T13:39:18.180Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -8297,7 +8297,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:26:25.753Z",
+      "last_scraped_at": "2026-12-14T13:38:06.763Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -8324,7 +8324,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:36:22.702Z",
+      "last_scraped_at": "2026-12-14T13:48:18.256Z",
       "source_file": "tw12120895.json",
       "note": ""
     },
@@ -8468,7 +8468,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:18:19.556Z",
+      "last_scraped_at": "2026-12-14T13:29:52.321Z",
       "source_file": "tw12320398.json",
       "note": ""
     },
@@ -8900,7 +8900,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:34:17.787Z",
+      "last_scraped_at": "2026-12-14T13:46:11.159Z",
       "source_file": "tw12873602.json",
       "note": ""
     },
@@ -8990,7 +8990,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:10:47.092Z",
+      "last_scraped_at": "2026-12-14T13:22:24.449Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -9017,7 +9017,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:55.737Z",
+      "last_scraped_at": "2026-12-14T13:19:39.845Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -9026,7 +9026,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:10:12.149Z",
+      "last_scraped_at": "2026-12-14T13:21:49.915Z",
       "source_file": "tw13046045.json",
       "note": ""
     },
@@ -9440,7 +9440,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:20:49.857Z",
+      "last_scraped_at": "2026-12-14T13:32:25.885Z",
       "source_file": "tw13538799.json",
       "note": ""
     },
@@ -9665,7 +9665,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:57:59.315Z",
+      "last_scraped_at": "2026-12-14T13:09:35.988Z",
       "source_file": "tw13886746.json",
       "note": ""
     },
@@ -9764,7 +9764,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:58:00.540Z",
+      "last_scraped_at": "2026-12-14T13:09:37.119Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -9917,7 +9917,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:38:39.726Z",
+      "last_scraped_at": "2026-12-14T12:49:33.904Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -10079,7 +10079,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:38:49.270Z",
+      "last_scraped_at": "2026-12-14T12:49:43.645Z",
       "source_file": "tw14447540.json",
       "note": ""
     },
@@ -10088,7 +10088,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:23:16.600Z",
+      "last_scraped_at": "2026-12-14T13:34:56.727Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -10358,7 +10358,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:48:24.750Z",
+      "last_scraped_at": "2026-12-14T12:59:27.613Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -10709,7 +10709,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:44:17.255Z",
+      "last_scraped_at": "2026-12-14T12:55:11.684Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -10790,7 +10790,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:11:43.668Z",
+      "last_scraped_at": "2026-12-14T13:23:23.615Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -10826,7 +10826,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:16:45.939Z",
+      "last_scraped_at": "2026-12-14T13:28:15.587Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -10943,7 +10943,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:41:00.605Z",
+      "last_scraped_at": "2026-12-14T12:51:49.944Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -11024,7 +11024,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:26:22.996Z",
+      "last_scraped_at": "2026-12-14T13:38:04.063Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -11276,7 +11276,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:23:30.578Z",
+      "last_scraped_at": "2026-12-14T13:35:10.174Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -11357,7 +11357,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:27:35.607Z",
+      "last_scraped_at": "2026-12-14T13:39:16.810Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -11897,7 +11897,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:38:27.009Z",
+      "last_scraped_at": "2026-12-14T12:49:21.614Z",
       "source_file": "tw17005050.json",
       "note": ""
     },
@@ -12329,7 +12329,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:44:18.421Z",
+      "last_scraped_at": "2026-12-14T13:56:59.627Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -12500,7 +12500,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:10:57.449Z",
+      "last_scraped_at": "2026-12-14T13:22:34.324Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -12725,7 +12725,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:39:38.386Z",
+      "last_scraped_at": "2026-12-14T13:52:00.286Z",
       "source_file": "tw18211204.json",
       "note": ""
     },
@@ -12977,7 +12977,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:10:35.201Z",
+      "last_scraped_at": "2026-12-14T13:22:11.896Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -13148,7 +13148,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:44:07.276Z",
+      "last_scraped_at": "2026-12-14T13:56:47.941Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -13256,7 +13256,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:19:43.200Z",
+      "last_scraped_at": "2026-12-14T13:31:16.060Z",
       "source_file": "tw18941589.json",
       "note": ""
     },
@@ -13841,7 +13841,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:45:02.439Z",
+      "last_scraped_at": "2026-12-14T13:57:45.063Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -13877,7 +13877,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:07:43.226Z",
+      "last_scraped_at": "2026-12-14T13:19:27.709Z",
       "source_file": "tw19963605.json",
       "note": ""
     },
@@ -14183,7 +14183,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:11:13.819Z",
+      "last_scraped_at": "2026-12-14T13:22:51.022Z",
       "source_file": "tw20527919.json",
       "note": ""
     },
@@ -14201,7 +14201,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:30:29.714Z",
+      "last_scraped_at": "2026-12-14T13:42:07.433Z",
       "source_file": "tw20612155.json",
       "note": ""
     },
@@ -14390,7 +14390,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:56:23.060Z",
+      "last_scraped_at": "2026-12-14T13:07:51.015Z",
       "source_file": "tw20997286.json",
       "note": ""
     },
@@ -14489,7 +14489,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:17:49.350Z",
+      "last_scraped_at": "2026-12-14T13:29:19.777Z",
       "source_file": "tw21109358.json",
       "note": ""
     },
@@ -14534,7 +14534,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:05:32.736Z",
+      "last_scraped_at": "2026-12-14T13:17:17.219Z",
       "source_file": "tw21171738.json",
       "note": ""
     },
@@ -14606,7 +14606,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:43:20.213Z",
+      "last_scraped_at": "2026-12-14T13:56:01.862Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -14642,7 +14642,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:13:30.944Z",
+      "last_scraped_at": "2026-12-14T13:25:18.368Z",
       "source_file": "tw21302583.json",
       "note": ""
     },
@@ -14651,7 +14651,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:17:50.585Z",
+      "last_scraped_at": "2026-12-14T13:29:21.255Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -14660,7 +14660,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:41:02.647Z",
+      "last_scraped_at": "2026-12-14T13:53:27.551Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -14804,7 +14804,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:39:12.173Z",
+      "last_scraped_at": "2026-12-14T13:51:32.842Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -15011,7 +15011,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:38:30.447Z",
+      "last_scraped_at": "2026-12-14T13:50:24.752Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -15200,7 +15200,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:43:18.992Z",
+      "last_scraped_at": "2026-12-14T13:56:00.692Z",
       "source_file": "tw22018735.json",
       "note": ""
     },
@@ -15236,7 +15236,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:36:14.074Z",
+      "last_scraped_at": "2026-12-14T13:48:08.795Z",
       "source_file": "tw22074330.json",
       "note": ""
     },
@@ -15272,7 +15272,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:44:52.591Z",
+      "last_scraped_at": "2026-12-14T13:57:34.638Z",
       "source_file": "tw22170618.json",
       "note": ""
     },
@@ -15560,7 +15560,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:22:13.245Z",
+      "last_scraped_at": "2026-12-14T13:33:51.738Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -15713,7 +15713,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:55:59.009Z",
+      "last_scraped_at": "2026-12-14T13:07:25.718Z",
       "source_file": "tw22756831.json",
       "note": ""
     },
@@ -15812,7 +15812,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:03:48.468Z",
+      "last_scraped_at": "2026-12-14T13:15:32.037Z",
       "source_file": "tw22911522.json",
       "note": ""
     },
@@ -16073,7 +16073,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:43:54.597Z",
+      "last_scraped_at": "2026-12-14T12:54:46.927Z",
       "source_file": "tw23419853.json",
       "note": ""
     },
@@ -16289,7 +16289,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:49:43.786Z",
+      "last_scraped_at": "2026-12-14T13:00:50.575Z",
       "source_file": "tw23827315.json",
       "note": ""
     },
@@ -16811,7 +16811,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:42:39.241Z",
+      "last_scraped_at": "2026-12-14T12:53:31.409Z",
       "source_file": "tw24617527.json",
       "note": ""
     },
@@ -16937,7 +16937,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:24:24.122Z",
+      "last_scraped_at": "2026-12-14T13:36:02.516Z",
       "source_file": "tw24864402.json",
       "note": ""
     },
@@ -17090,7 +17090,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:04:11.101Z",
+      "last_scraped_at": "2026-12-14T13:15:55.489Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -17261,7 +17261,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:44:05.763Z",
+      "last_scraped_at": "2026-12-14T13:56:46.808Z",
       "source_file": "tw25346067.json",
       "note": ""
     },
@@ -17270,7 +17270,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:30:20.981Z",
+      "last_scraped_at": "2026-12-14T13:41:58.602Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -17666,7 +17666,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:13:40.607Z",
+      "last_scraped_at": "2026-12-14T13:25:28.365Z",
       "source_file": "tw25771643.json",
       "note": ""
     },
@@ -18026,7 +18026,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:36:31.405Z",
+      "last_scraped_at": "2026-12-14T13:48:27.207Z",
       "source_file": "tw26372353.json",
       "note": ""
     },
@@ -18161,7 +18161,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:04:14.691Z",
+      "last_scraped_at": "2026-12-14T13:15:58.846Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -18215,7 +18215,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:48:23.670Z",
+      "last_scraped_at": "2026-12-14T12:59:26.450Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -18395,7 +18395,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:47:53.062Z",
+      "last_scraped_at": "2026-12-14T12:58:55.167Z",
       "source_file": "tw26859059.json",
       "note": ""
     },
@@ -18584,7 +18584,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:40:59.558Z",
+      "last_scraped_at": "2026-12-14T12:51:48.357Z",
       "source_file": "tw27063796.json",
       "note": ""
     },
@@ -18755,7 +18755,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:35:46.744Z",
+      "last_scraped_at": "2026-12-14T13:47:40.049Z",
       "source_file": "tw27378650.json",
       "note": ""
     },
@@ -18827,7 +18827,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:10:55.925Z",
+      "last_scraped_at": "2026-12-14T13:22:33.198Z",
       "source_file": "tw27475085.json",
       "note": ""
     },
@@ -19034,7 +19034,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:35:20.478Z",
+      "last_scraped_at": "2026-12-14T13:47:15.550Z",
       "source_file": "tw27724175.json",
       "note": ""
     },
@@ -19151,7 +19151,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:25:30.947Z",
+      "last_scraped_at": "2026-12-14T13:37:09.435Z",
       "source_file": "tw27858515.json",
       "note": ""
     },
@@ -19178,7 +19178,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:28:02.341Z",
+      "last_scraped_at": "2026-12-14T13:39:45.173Z",
       "source_file": "tw27928464.json",
       "note": ""
     },
@@ -19475,7 +19475,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:27:53.853Z",
+      "last_scraped_at": "2026-12-14T13:39:36.465Z",
       "source_file": "tw28372159.json",
       "note": ""
     },
@@ -19628,7 +19628,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:22:46.985Z",
+      "last_scraped_at": "2026-12-14T13:34:25.792Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -19637,7 +19637,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:28:20.578Z",
+      "last_scraped_at": "2026-12-14T13:40:04.105Z",
       "source_file": "tw28593390.json",
       "note": ""
     },
@@ -19682,7 +19682,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:09:27.965Z",
+      "last_scraped_at": "2026-12-14T13:21:03.947Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -19781,7 +19781,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:35:55.202Z",
+      "last_scraped_at": "2026-12-14T13:47:49.152Z",
       "source_file": "tw28790676.json",
       "note": ""
     },
@@ -19898,7 +19898,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:42:53.106Z",
+      "last_scraped_at": "2026-12-14T13:55:34.804Z",
       "source_file": "tw29045262.json",
       "note": ""
     },
@@ -20303,7 +20303,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:37:18.763Z",
+      "last_scraped_at": "2026-12-14T13:49:13.959Z",
       "source_file": "tw29759395.json",
       "note": ""
     },
@@ -20393,7 +20393,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:41:19.893Z",
+      "last_scraped_at": "2026-12-14T13:53:44.761Z",
       "source_file": "tw29895534.json",
       "note": ""
     },
@@ -20546,7 +20546,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:39:20.233Z",
+      "last_scraped_at": "2026-12-14T12:50:14.857Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -20564,7 +20564,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:44:19.358Z",
+      "last_scraped_at": "2026-12-14T12:55:13.946Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -20825,7 +20825,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:11:57.207Z",
+      "last_scraped_at": "2026-12-14T13:23:37.735Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -20897,7 +20897,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:44:06.358Z",
+      "last_scraped_at": "2026-12-14T12:54:59.662Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -20933,7 +20933,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:13:50.863Z",
+      "last_scraped_at": "2026-12-14T13:25:38.737Z",
       "source_file": "tw30774683.json",
       "note": ""
     },
@@ -21032,7 +21032,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:19:33.650Z",
+      "last_scraped_at": "2026-12-14T13:31:06.405Z",
       "source_file": "tw30943815.json",
       "note": ""
     },
@@ -21068,7 +21068,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:39:17.959Z",
+      "last_scraped_at": "2026-12-14T12:50:12.467Z",
       "source_file": "tw30975565.json",
       "note": ""
     },
@@ -21383,7 +21383,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:43:10.481Z",
+      "last_scraped_at": "2026-12-14T13:55:51.871Z",
       "source_file": "tw31544988.json",
       "note": ""
     },
@@ -21500,7 +21500,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:22:48.489Z",
+      "last_scraped_at": "2026-12-14T13:34:27.360Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -21968,7 +21968,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:41:36.928Z",
+      "last_scraped_at": "2026-12-14T12:52:26.775Z",
       "source_file": "tw32283182.json",
       "note": ""
     },
@@ -22157,7 +22157,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:43:57.347Z",
+      "last_scraped_at": "2026-12-14T13:56:37.876Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -22175,7 +22175,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:16:35.082Z",
+      "last_scraped_at": "2026-12-14T13:28:03.732Z",
       "source_file": "tw32547721.json",
       "note": ""
     },
@@ -22274,7 +22274,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:49:53.697Z",
+      "last_scraped_at": "2026-12-14T13:01:00.459Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -22562,7 +22562,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:05:18.529Z",
+      "last_scraped_at": "2026-12-14T13:17:03.634Z",
       "source_file": "tw33000082.json",
       "note": ""
     },
@@ -22733,7 +22733,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:31:32.748Z",
+      "last_scraped_at": "2026-12-14T13:43:17.751Z",
       "source_file": "tw33213405.json",
       "note": ""
     },
@@ -23192,7 +23192,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:48:26.253Z",
+      "last_scraped_at": "2026-12-14T12:59:28.709Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -23201,7 +23201,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:44:43.857Z",
+      "last_scraped_at": "2026-12-14T13:57:25.639Z",
       "source_file": "tw34051393.json",
       "note": ""
     },
@@ -23381,7 +23381,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:39:14.592Z",
+      "last_scraped_at": "2026-12-14T13:51:35.538Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -23435,7 +23435,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:38:09.540Z",
+      "last_scraped_at": "2026-12-14T12:49:03.371Z",
       "source_file": "tw34463295.json",
       "note": ""
     },
@@ -23849,7 +23849,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:41:18.983Z",
+      "last_scraped_at": "2026-12-14T12:52:08.858Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -24029,7 +24029,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:33:59.693Z",
+      "last_scraped_at": "2026-12-14T13:45:52.433Z",
       "source_file": "tw35405367.json",
       "note": ""
     },
@@ -24281,7 +24281,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:38:58.874Z",
+      "last_scraped_at": "2026-12-14T12:49:53.388Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -24902,7 +24902,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:37:44.413Z",
+      "last_scraped_at": "2026-12-14T12:48:36.190Z",
       "source_file": "tw36592045.json",
       "note": ""
     },
@@ -24974,7 +24974,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:25:21.336Z",
+      "last_scraped_at": "2026-12-14T13:37:00.722Z",
       "source_file": "tw36652243.json",
       "note": ""
     },
@@ -25208,7 +25208,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:36:03.991Z",
+      "last_scraped_at": "2026-12-14T13:47:58.572Z",
       "source_file": "tw36899348.json",
       "note": ""
     },
@@ -25442,7 +25442,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:51:52.304Z",
+      "last_scraped_at": "2026-12-14T13:03:04.564Z",
       "source_file": "tw37208259.json",
       "note": ""
     },
@@ -25613,7 +25613,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:45:12.397Z",
+      "last_scraped_at": "2026-12-14T12:56:09.444Z",
       "source_file": "tw37435098.json",
       "note": ""
     },
@@ -25739,7 +25739,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:20:30.856Z",
+      "last_scraped_at": "2026-12-14T13:32:06.952Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -25757,7 +25757,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:38:40.764Z",
+      "last_scraped_at": "2026-12-14T12:49:35.183Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -25784,7 +25784,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:37:34.526Z",
+      "last_scraped_at": "2026-12-14T13:49:30.216Z",
       "source_file": "tw37740270.json",
       "note": ""
     },
@@ -25811,7 +25811,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:34:08.130Z",
+      "last_scraped_at": "2026-12-14T13:46:01.467Z",
       "source_file": "tw37783848.json",
       "note": ""
     },
@@ -26162,7 +26162,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:57.247Z",
+      "last_scraped_at": "2026-12-14T13:19:41.065Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26207,7 +26207,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:19:08.384Z",
+      "last_scraped_at": "2026-12-14T13:30:40.632Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26432,7 +26432,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:31:23.305Z",
+      "last_scraped_at": "2026-12-14T13:43:07.471Z",
       "source_file": "tw38788190.json",
       "note": ""
     },
@@ -26477,7 +26477,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:10:37.318Z",
+      "last_scraped_at": "2026-12-14T13:22:14.578Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26495,7 +26495,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:22:57.224Z",
+      "last_scraped_at": "2026-12-14T13:34:36.194Z",
       "source_file": "tw38918874.json",
       "note": ""
     },
@@ -26576,7 +26576,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:26:24.211Z",
+      "last_scraped_at": "2026-12-14T13:38:05.157Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26792,7 +26792,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:56:24.091Z",
+      "last_scraped_at": "2026-12-14T13:07:52.146Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -26981,7 +26981,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:05:34.216Z",
+      "last_scraped_at": "2026-12-14T13:17:18.290Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -27053,7 +27053,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:27:45.387Z",
+      "last_scraped_at": "2026-12-14T13:39:27.546Z",
       "source_file": "tw39811943.json",
       "note": ""
     },
@@ -27296,7 +27296,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:11:54.650Z",
+      "last_scraped_at": "2026-12-14T13:23:34.944Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -27377,7 +27377,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:30:16.632Z",
+      "last_scraped_at": "2026-12-14T13:41:54.177Z",
       "source_file": "tw40302639.json",
       "note": ""
     },
@@ -27584,7 +27584,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:43:38.620Z",
+      "last_scraped_at": "2026-12-14T13:56:19.252Z",
       "source_file": "tw40510008.json",
       "note": ""
     },
@@ -27818,7 +27818,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:11:58.705Z",
+      "last_scraped_at": "2026-12-14T13:23:38.834Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -28088,7 +28088,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:49:08.583Z",
+      "last_scraped_at": "2026-12-14T13:00:12.811Z",
       "source_file": "tw41116602.json",
       "note": ""
     },
@@ -28817,7 +28817,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:13:59.659Z",
+      "last_scraped_at": "2026-12-14T13:25:48.163Z",
       "source_file": "tw41998451.json",
       "note": ""
     },
@@ -28970,7 +28970,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:22:02.763Z",
+      "last_scraped_at": "2026-12-14T13:33:41.368Z",
       "source_file": "tw42256001.json",
       "note": ""
     },
@@ -29042,7 +29042,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:08:47.072Z",
+      "last_scraped_at": "2026-12-14T13:20:23.874Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29105,7 +29105,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:16:44.723Z",
+      "last_scraped_at": "2026-12-14T13:28:13.975Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29123,7 +29123,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:12:26.407Z",
+      "last_scraped_at": "2026-12-14T13:24:07.837Z",
       "source_file": "tw42516222.json",
       "note": ""
     },
@@ -29339,7 +29339,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:48:22.195Z",
+      "last_scraped_at": "2026-12-14T12:59:25.318Z",
       "source_file": "tw42817668.json",
       "note": ""
     },
@@ -29609,7 +29609,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:31.212Z",
+      "last_scraped_at": "2026-12-14T13:19:15.714Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29726,7 +29726,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:27:15.272Z",
+      "last_scraped_at": "2026-12-14T13:38:56.910Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29807,7 +29807,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:17:20.616Z",
+      "last_scraped_at": "2026-12-14T13:28:50.407Z",
       "source_file": "tw43594615.json",
       "note": ""
     },
@@ -29852,7 +29852,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:41:37.852Z",
+      "last_scraped_at": "2026-12-14T13:54:04.181Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29879,7 +29879,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:12:09.817Z",
+      "last_scraped_at": "2026-12-14T13:23:50.424Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -29897,7 +29897,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:14:34.422Z",
+      "last_scraped_at": "2026-12-14T13:26:25.052Z",
       "source_file": "tw43724313.json",
       "note": ""
     },
@@ -29906,7 +29906,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:16:23.752Z",
+      "last_scraped_at": "2026-12-14T13:27:51.840Z",
       "source_file": "tw43735908.json",
       "note": ""
     },
@@ -30023,7 +30023,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:45:02.961Z",
+      "last_scraped_at": "2026-12-14T12:55:58.912Z",
       "source_file": "tw43947780.json",
       "note": ""
     },
@@ -30347,7 +30347,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:05:02.096Z",
+      "last_scraped_at": "2026-12-14T13:16:46.801Z",
       "source_file": "tw44472901.json",
       "note": ""
     },
@@ -30410,7 +30410,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:23:26.842Z",
+      "last_scraped_at": "2026-12-14T13:35:06.612Z",
       "source_file": "tw44561682.json",
       "note": ""
     },
@@ -30509,7 +30509,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:45:04.066Z",
+      "last_scraped_at": "2026-12-14T12:56:00.028Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -30545,7 +30545,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:47:33.604Z",
+      "last_scraped_at": "2026-12-14T12:58:35.250Z",
       "source_file": "tw44758624.json",
       "note": ""
     },
@@ -30689,7 +30689,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:22:11.701Z",
+      "last_scraped_at": "2026-12-14T13:33:50.172Z",
       "source_file": "tw44954875.json",
       "note": ""
     },
@@ -30941,7 +30941,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:01:53.368Z",
+      "last_scraped_at": "2026-12-14T13:13:34.750Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -31184,7 +31184,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:45:21.050Z",
+      "last_scraped_at": "2026-12-14T12:56:18.404Z",
       "source_file": "tw45628710.json",
       "note": ""
     },
@@ -31364,7 +31364,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:45:54.641Z",
+      "last_scraped_at": "2026-12-14T12:56:52.669Z",
       "source_file": "tw45977116.json",
       "note": ""
     },
@@ -31607,7 +31607,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:30:18.102Z",
+      "last_scraped_at": "2026-12-14T13:41:55.451Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -32156,7 +32156,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:04:09.873Z",
+      "last_scraped_at": "2026-12-14T13:15:54.265Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -32669,7 +32669,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:04:08.411Z",
+      "last_scraped_at": "2026-12-14T13:15:53.157Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -32930,7 +32930,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:49:34.508Z",
+      "last_scraped_at": "2026-12-14T13:00:41.714Z",
       "source_file": "tw48232885.json",
       "note": ""
     },
@@ -33002,7 +33002,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:44:45.886Z",
+      "last_scraped_at": "2026-12-14T12:55:41.522Z",
       "source_file": "tw48329396.json",
       "note": ""
     },
@@ -33029,7 +33029,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:02:19.113Z",
+      "last_scraped_at": "2026-12-14T13:14:00.079Z",
       "source_file": "tw48375877.json",
       "note": ""
     },
@@ -33047,7 +33047,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:41:36.625Z",
+      "last_scraped_at": "2026-12-14T13:54:02.843Z",
       "source_file": "tw48389923.json",
       "note": ""
     },
@@ -33119,7 +33119,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:31:07.006Z",
+      "last_scraped_at": "2026-12-14T13:42:49.962Z",
       "source_file": "tw48444075.json",
       "note": ""
     },
@@ -33227,7 +33227,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:01:52.039Z",
+      "last_scraped_at": "2026-12-14T13:13:33.045Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -33866,7 +33866,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:51:53.365Z",
+      "last_scraped_at": "2026-12-14T13:03:06.141Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34406,7 +34406,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:20:31.904Z",
+      "last_scraped_at": "2026-12-14T13:32:08.151Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34433,7 +34433,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:04:06.272Z",
+      "last_scraped_at": "2026-12-14T13:15:50.871Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -34640,7 +34640,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:38:57.828Z",
+      "last_scraped_at": "2026-12-14T12:49:52.063Z",
       "source_file": "tw50758962.json",
       "note": ""
     },
@@ -35360,7 +35360,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:11:41.067Z",
+      "last_scraped_at": "2026-12-14T13:23:20.489Z",
       "source_file": "tw51725453.json",
       "note": ""
     },
@@ -35693,7 +35693,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:04:12.136Z",
+      "last_scraped_at": "2026-12-14T13:15:56.610Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -35882,7 +35882,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:08:45.822Z",
+      "last_scraped_at": "2026-12-14T13:20:22.249Z",
       "source_file": "tw52539551.json",
       "note": ""
     },
@@ -36035,7 +36035,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:47:24.785Z",
+      "last_scraped_at": "2026-12-14T12:58:26.781Z",
       "source_file": "tw52693065.json",
       "note": ""
     },
@@ -36089,7 +36089,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:44:35.018Z",
+      "last_scraped_at": "2026-12-14T13:57:17.083Z",
       "source_file": "tw52732750.json",
       "note": ""
     },
@@ -36233,7 +36233,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:39:10.806Z",
+      "last_scraped_at": "2026-12-14T13:51:31.685Z",
       "source_file": "tw52890746.json",
       "note": ""
     },
@@ -36449,7 +36449,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:09:46.936Z",
+      "last_scraped_at": "2026-12-14T13:21:23.871Z",
       "source_file": "tw53283975.json",
       "note": ""
     },
@@ -37331,7 +37331,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:48:11.500Z",
+      "last_scraped_at": "2026-12-14T12:59:14.456Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -37484,7 +37484,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:23:39.749Z",
+      "last_scraped_at": "2026-12-14T13:35:18.771Z",
       "source_file": "tw54780572.json",
       "note": ""
     },
@@ -37952,7 +37952,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:26:13.195Z",
+      "last_scraped_at": "2026-12-14T13:37:53.272Z",
       "source_file": "tw55474671.json",
       "note": ""
     },
@@ -38204,7 +38204,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:28:42.081Z",
+      "last_scraped_at": "2026-12-14T13:40:25.322Z",
       "source_file": "tw55813053.json",
       "note": ""
     },
@@ -38402,7 +38402,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:41:58.397Z",
+      "last_scraped_at": "2026-12-14T13:54:33.753Z",
       "source_file": "tw56162172.json",
       "note": ""
     },
@@ -38447,7 +38447,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:38:36.974Z",
+      "last_scraped_at": "2026-12-14T12:49:31.603Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -38492,7 +38492,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:23:48.747Z",
+      "last_scraped_at": "2026-12-14T13:35:28.171Z",
       "source_file": "tw56265959.json",
       "note": ""
     },
@@ -38780,7 +38780,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:40:52.522Z",
+      "last_scraped_at": "2026-12-14T13:53:17.103Z",
       "source_file": "tw56703325.json",
       "note": ""
     },
@@ -39365,7 +39365,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:48:59.813Z",
+      "last_scraped_at": "2026-12-14T13:00:04.136Z",
       "source_file": "tw57745808.json",
       "note": ""
     },
@@ -39644,7 +39644,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:24:25.238Z",
+      "last_scraped_at": "2026-12-14T13:36:03.614Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -39941,7 +39941,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:47:15.874Z",
+      "last_scraped_at": "2026-12-14T12:58:16.424Z",
       "source_file": "tw58532507.json",
       "note": ""
     },
@@ -40445,7 +40445,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:34:56.941Z",
+      "last_scraped_at": "2026-12-14T13:46:49.866Z",
       "source_file": "tw59300102.json",
       "note": ""
     },
@@ -40481,7 +40481,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:28:25.640Z",
+      "last_scraped_at": "2026-12-14T13:40:09.113Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -40499,7 +40499,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:14:00.886Z",
+      "last_scraped_at": "2026-12-14T13:25:49.248Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -40625,7 +40625,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:19:44.295Z",
+      "last_scraped_at": "2026-12-14T13:31:17.625Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -40814,7 +40814,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:17:59.134Z",
+      "last_scraped_at": "2026-12-14T13:29:30.077Z",
       "source_file": "tw59827090.json",
       "note": ""
     },
@@ -40841,7 +40841,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:42:49.250Z",
+      "last_scraped_at": "2026-12-14T12:53:41.322Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -41282,7 +41282,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:42:44.274Z",
+      "last_scraped_at": "2026-12-14T13:55:26.308Z",
       "source_file": "tw60634955.json",
       "note": ""
     },
@@ -41525,7 +41525,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:18:01.279Z",
+      "last_scraped_at": "2026-12-14T13:29:32.314Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -41894,7 +41894,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:13:21.487Z",
+      "last_scraped_at": "2026-12-14T13:25:05.860Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -42227,7 +42227,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:01:54.407Z",
+      "last_scraped_at": "2026-12-14T13:13:36.136Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -42587,7 +42587,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:27:25.579Z",
+      "last_scraped_at": "2026-12-14T13:39:06.687Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -42605,7 +42605,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:11:23.979Z",
+      "last_scraped_at": "2026-12-14T13:23:01.232Z",
       "source_file": "tw62455737.json",
       "note": ""
     },
@@ -42614,7 +42614,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:59.546Z",
+      "last_scraped_at": "2026-12-14T13:19:43.358Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -42767,7 +42767,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:42:48.164Z",
+      "last_scraped_at": "2026-12-14T12:53:40.200Z",
       "source_file": "tw62692966.json",
       "note": ""
     },
@@ -42974,7 +42974,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:13:42.100Z",
+      "last_scraped_at": "2026-12-14T13:25:30.037Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -43019,7 +43019,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:51:06.552Z",
+      "last_scraped_at": "2026-12-14T13:02:15.716Z",
       "source_file": "tw63041398.json",
       "note": ""
     },
@@ -43082,7 +43082,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:29:43.007Z",
+      "last_scraped_at": "2026-12-14T13:41:21.093Z",
       "source_file": "tw63137219.json",
       "note": ""
     },
@@ -43172,7 +43172,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:38:47.606Z",
+      "last_scraped_at": "2026-12-14T13:50:42.188Z",
       "source_file": "tw63265400.json",
       "note": ""
     },
@@ -43541,7 +43541,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:41:28.243Z",
+      "last_scraped_at": "2026-12-14T13:53:54.006Z",
       "source_file": "tw63677106.json",
       "note": ""
     },
@@ -43640,7 +43640,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:39:19.015Z",
+      "last_scraped_at": "2026-12-14T12:50:13.607Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -43685,7 +43685,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:04:04.742Z",
+      "last_scraped_at": "2026-12-14T13:15:49.663Z",
       "source_file": "tw63964791.json",
       "note": ""
     },
@@ -43730,7 +43730,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:21:26.961Z",
+      "last_scraped_at": "2026-12-14T13:33:04.904Z",
       "source_file": "tw64018787.json",
       "note": ""
     },
@@ -43820,7 +43820,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:22:29.322Z",
+      "last_scraped_at": "2026-12-14T13:34:08.397Z",
       "source_file": "tw64123148.json",
       "note": ""
     },
@@ -43973,7 +43973,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:17:29.053Z",
+      "last_scraped_at": "2026-12-14T13:28:59.138Z",
       "source_file": "tw64392578.json",
       "note": ""
     },
@@ -44045,7 +44045,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:03:31.169Z",
+      "last_scraped_at": "2026-12-14T13:15:14.320Z",
       "source_file": "tw64474352.json",
       "note": ""
     },
@@ -44207,7 +44207,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:10:24.481Z",
+      "last_scraped_at": "2026-12-14T13:22:01.973Z",
       "source_file": "tw64736102.json",
       "note": ""
     },
@@ -44342,7 +44342,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:30:46.120Z",
+      "last_scraped_at": "2026-12-14T13:42:24.745Z",
       "source_file": "tw64961329.json",
       "note": ""
     },
@@ -44450,7 +44450,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:18:00.216Z",
+      "last_scraped_at": "2026-12-14T13:29:31.165Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -44702,7 +44702,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:13:32.152Z",
+      "last_scraped_at": "2026-12-14T13:25:19.488Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -44792,7 +44792,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:16:43.683Z",
+      "last_scraped_at": "2026-12-14T13:28:12.717Z",
       "source_file": "tw65758539.json",
       "note": ""
     },
@@ -44963,7 +44963,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:05:21.474Z",
+      "last_scraped_at": "2026-12-14T13:17:06.444Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -45332,7 +45332,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:41:50.063Z",
+      "last_scraped_at": "2026-12-14T13:54:16.591Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -45404,7 +45404,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:31:50.312Z",
+      "last_scraped_at": "2026-12-14T13:43:35.105Z",
       "source_file": "tw66543347.json",
       "note": ""
     },
@@ -45764,7 +45764,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:05:24.016Z",
+      "last_scraped_at": "2026-12-14T13:17:09.000Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -45845,7 +45845,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:22:58.736Z",
+      "last_scraped_at": "2026-12-14T13:34:37.328Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -45926,7 +45926,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:21:38.784Z",
+      "last_scraped_at": "2026-12-14T13:33:16.925Z",
       "source_file": "tw67241213.json",
       "note": ""
     },
@@ -46034,7 +46034,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:16:26.727Z",
+      "last_scraped_at": "2026-12-14T13:27:55.009Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -46061,7 +46061,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:44:05.274Z",
+      "last_scraped_at": "2026-12-14T12:54:58.472Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -46097,7 +46097,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:58.342Z",
+      "last_scraped_at": "2026-12-14T13:19:42.215Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -46286,7 +46286,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:20:29.780Z",
+      "last_scraped_at": "2026-12-14T13:32:05.379Z",
       "source_file": "tw67765608.json",
       "note": ""
     },
@@ -46529,7 +46529,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:48:51.332Z",
+      "last_scraped_at": "2026-12-14T12:59:55.283Z",
       "source_file": "tw68138026.json",
       "note": ""
     },
@@ -46592,7 +46592,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:21:16.463Z",
+      "last_scraped_at": "2026-12-14T13:32:53.927Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -46655,7 +46655,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:24:07.404Z",
+      "last_scraped_at": "2026-12-14T13:35:45.894Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -46682,7 +46682,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:57:11.341Z",
+      "last_scraped_at": "2026-12-14T13:08:45.595Z",
       "source_file": "tw68355833.json",
       "note": ""
     },
@@ -46880,7 +46880,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:44:08.499Z",
+      "last_scraped_at": "2026-12-14T13:56:49.486Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -47114,7 +47114,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:51:08.027Z",
+      "last_scraped_at": "2026-12-14T13:02:16.799Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -47150,7 +47150,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:01:50.539Z",
+      "last_scraped_at": "2026-12-14T13:13:31.414Z",
       "source_file": "tw69197193.json",
       "note": ""
     },
@@ -48392,7 +48392,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:24:34.450Z",
+      "last_scraped_at": "2026-12-14T13:36:12.320Z",
       "source_file": "tw71033067.json",
       "note": ""
     },
@@ -48491,7 +48491,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:01:55.462Z",
+      "last_scraped_at": "2026-12-14T13:13:37.267Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -48563,7 +48563,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:14:09.144Z",
+      "last_scraped_at": "2026-12-14T13:25:59.241Z",
       "source_file": "tw71355273.json",
       "note": ""
     },
@@ -48581,7 +48581,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:28:23.492Z",
+      "last_scraped_at": "2026-12-14T13:40:06.406Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -48770,7 +48770,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:05:22.518Z",
+      "last_scraped_at": "2026-12-14T13:17:07.567Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -48921,10 +48921,10 @@
     {
       "ptcg_id": "tw71982966",
       "level": "senior",
-      "status": "failed",
-      "has_history": false,
+      "status": "ok",
+      "has_history": true,
       "last_scraped_at": "2026-12-13T17:23:31.026Z",
-      "source_file": "",
+      "source_file": "tw71982966.json",
       "note": "exit code 1"
     },
     {
@@ -49121,7 +49121,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:15:30.864Z",
+      "last_scraped_at": "2026-12-14T13:26:58.286Z",
       "source_file": "tw72278781.json",
       "note": ""
     },
@@ -49202,7 +49202,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:38:29.384Z",
+      "last_scraped_at": "2026-12-14T13:50:23.579Z",
       "source_file": "tw72375538.json",
       "note": ""
     },
@@ -49364,7 +49364,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:38:18.605Z",
+      "last_scraped_at": "2026-12-14T12:49:12.299Z",
       "source_file": "tw72722713.json",
       "note": ""
     },
@@ -49382,7 +49382,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:17:11.119Z",
+      "last_scraped_at": "2026-12-14T13:28:40.571Z",
       "source_file": "tw72740783.json",
       "note": ""
     },
@@ -49706,7 +49706,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:38:38.216Z",
+      "last_scraped_at": "2026-12-14T12:49:32.741Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -49985,7 +49985,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:41:46.720Z",
+      "last_scraped_at": "2026-12-14T13:54:13.084Z",
       "source_file": "tw73804535.json",
       "note": ""
     },
@@ -50066,7 +50066,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:22:45.488Z",
+      "last_scraped_at": "2026-12-14T13:34:24.611Z",
       "source_file": "tw73935880.json",
       "note": ""
     },
@@ -50174,7 +50174,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:48:10.254Z",
+      "last_scraped_at": "2026-12-14T12:59:13.067Z",
       "source_file": "tw74135667.json",
       "note": ""
     },
@@ -50336,7 +50336,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:59:09.549Z",
+      "last_scraped_at": "2026-12-14T13:10:48.429Z",
       "source_file": "tw74390718.json",
       "note": ""
     },
@@ -50435,7 +50435,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:21:28.472Z",
+      "last_scraped_at": "2026-12-14T13:33:06.033Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -50795,7 +50795,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:07:53.154Z",
+      "last_scraped_at": "2026-12-14T13:19:37.489Z",
       "source_file": "tw74972714.json",
       "note": ""
     },
@@ -51137,7 +51137,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:41:28.226Z",
+      "last_scraped_at": "2026-12-14T12:52:17.747Z",
       "source_file": "tw75508081.json",
       "note": ""
     },
@@ -51317,7 +51317,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:34:19.263Z",
+      "last_scraped_at": "2026-12-14T13:46:12.315Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -51371,7 +51371,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:26:04.117Z",
+      "last_scraped_at": "2026-12-14T13:37:44.039Z",
       "source_file": "tw75805836.json",
       "note": ""
     },
@@ -51515,7 +51515,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:31:58.775Z",
+      "last_scraped_at": "2026-12-14T13:43:46.138Z",
       "source_file": "tw75988874.json",
       "note": ""
     },
@@ -51920,7 +51920,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:00:17.721Z",
+      "last_scraped_at": "2026-12-14T13:11:59.824Z",
       "source_file": "tw76445156.json",
       "note": ""
     },
@@ -52253,7 +52253,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:33.329Z",
+      "last_scraped_at": "2026-12-14T13:19:18.109Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -52514,7 +52514,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:21:29.956Z",
+      "last_scraped_at": "2026-12-14T13:33:07.509Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -52676,7 +52676,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:12:08.326Z",
+      "last_scraped_at": "2026-12-14T13:23:49.295Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -52829,7 +52829,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:39:01.164Z",
+      "last_scraped_at": "2026-12-14T12:49:55.629Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -52856,7 +52856,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:28:03.385Z",
+      "last_scraped_at": "2026-12-14T13:39:46.765Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -52928,7 +52928,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:15:59.197Z",
+      "last_scraped_at": "2026-12-14T13:27:26.871Z",
       "source_file": "tw78007123.json",
       "note": ""
     },
@@ -53045,7 +53045,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:18:02.320Z",
+      "last_scraped_at": "2026-12-14T13:29:33.398Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -53081,7 +53081,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:34:09.195Z",
+      "last_scraped_at": "2026-12-14T13:46:02.591Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -53153,7 +53153,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:23:29.493Z",
+      "last_scraped_at": "2026-12-14T13:35:09.020Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -53234,7 +53234,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:19:06.876Z",
+      "last_scraped_at": "2026-12-14T13:30:39.006Z",
       "source_file": "tw78560483.json",
       "note": ""
     },
@@ -53360,7 +53360,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:50:44.437Z",
+      "last_scraped_at": "2026-12-14T13:01:52.568Z",
       "source_file": "tw78758706.json",
       "note": ""
     },
@@ -53522,7 +53522,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:15:47.978Z",
+      "last_scraped_at": "2026-12-14T13:27:15.419Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -53783,7 +53783,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:44.331Z",
+      "last_scraped_at": "2026-12-14T13:19:28.930Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -54215,7 +54215,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:09:36.570Z",
+      "last_scraped_at": "2026-12-14T13:21:13.542Z",
       "source_file": "tw79938754.json",
       "note": ""
     },
@@ -54260,7 +54260,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:15:50.244Z",
+      "last_scraped_at": "2026-12-14T13:27:17.667Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -54341,7 +54341,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:44:16.213Z",
+      "last_scraped_at": "2026-12-14T12:55:10.555Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -54521,7 +54521,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:48:13.803Z",
+      "last_scraped_at": "2026-12-14T12:59:16.772Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -55466,7 +55466,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:27:24.074Z",
+      "last_scraped_at": "2026-12-14T13:39:05.570Z",
       "source_file": "tw81941730.json",
       "note": ""
     },
@@ -55781,7 +55781,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:30:47.650Z",
+      "last_scraped_at": "2026-12-14T13:42:25.921Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -55826,7 +55826,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:12:53.029Z",
+      "last_scraped_at": "2026-12-14T13:24:36.966Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56015,7 +56015,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:04:13.606Z",
+      "last_scraped_at": "2026-12-14T13:15:57.667Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56033,7 +56033,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:25:55.170Z",
+      "last_scraped_at": "2026-12-14T13:37:34.036Z",
       "source_file": "tw82777276.json",
       "note": ""
     },
@@ -56069,7 +56069,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:21:17.975Z",
+      "last_scraped_at": "2026-12-14T13:32:55.230Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56177,7 +56177,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:09:48.130Z",
+      "last_scraped_at": "2026-12-14T13:21:24.973Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56186,7 +56186,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:44:14.712Z",
+      "last_scraped_at": "2026-12-14T12:55:08.978Z",
       "source_file": "tw82943130.json",
       "note": ""
     },
@@ -56492,7 +56492,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:12:51.940Z",
+      "last_scraped_at": "2026-12-14T13:24:35.432Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56582,7 +56582,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:10:15.730Z",
+      "last_scraped_at": "2026-12-14T13:21:53.266Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56618,7 +56618,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:39:28.674Z",
+      "last_scraped_at": "2026-12-14T12:50:23.958Z",
       "source_file": "tw83823209.json",
       "note": ""
     },
@@ -56627,7 +56627,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:49:54.681Z",
+      "last_scraped_at": "2026-12-14T13:01:01.484Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -56870,7 +56870,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:49:25.890Z",
+      "last_scraped_at": "2026-12-14T13:00:31.861Z",
       "source_file": "tw84306333.json",
       "note": ""
     },
@@ -56879,7 +56879,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:44:04.198Z",
+      "last_scraped_at": "2026-12-14T12:54:57.236Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -57140,7 +57140,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:49:55.988Z",
+      "last_scraped_at": "2026-12-14T13:01:03.318Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -57392,7 +57392,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:16:54.780Z",
+      "last_scraped_at": "2026-12-14T13:28:24.150Z",
       "source_file": "tw85135259.json",
       "note": ""
     },
@@ -58031,7 +58031,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:10:45.834Z",
+      "last_scraped_at": "2026-12-14T13:22:23.157Z",
       "source_file": "tw86130021.json",
       "note": ""
     },
@@ -58229,7 +58229,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:25:39.732Z",
+      "last_scraped_at": "2026-12-14T13:37:18.372Z",
       "source_file": "tw86398471.json",
       "note": ""
     },
@@ -58328,7 +58328,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:07:54.657Z",
+      "last_scraped_at": "2026-12-14T13:19:38.709Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -58364,7 +58364,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:49:58.111Z",
+      "last_scraped_at": "2026-12-14T13:01:05.494Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -58526,7 +58526,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:07:29.671Z",
+      "last_scraped_at": "2026-12-14T13:19:14.524Z",
       "source_file": "tw86826208.json",
       "note": ""
     },
@@ -58823,7 +58823,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:44:54.179Z",
+      "last_scraped_at": "2026-12-14T12:55:50.449Z",
       "source_file": "tw87396025.json",
       "note": ""
     },
@@ -58895,7 +58895,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:19:34.843Z",
+      "last_scraped_at": "2026-12-14T13:31:07.653Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -59381,7 +59381,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:51:54.598Z",
+      "last_scraped_at": "2026-12-14T13:03:07.701Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -59732,7 +59732,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:23:15.555Z",
+      "last_scraped_at": "2026-12-14T13:34:55.224Z",
       "source_file": "tw88584663.json",
       "note": ""
     },
@@ -60074,7 +60074,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:22:59.793Z",
+      "last_scraped_at": "2026-12-14T13:34:38.451Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -60137,7 +60137,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:41:01.131Z",
+      "last_scraped_at": "2026-12-14T13:53:26.222Z",
       "source_file": "tw89242970.json",
       "note": ""
     },
@@ -60425,7 +60425,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:12:50.873Z",
+      "last_scraped_at": "2026-12-14T13:24:34.027Z",
       "source_file": "tw89645111.json",
       "note": ""
     },
@@ -60542,7 +60542,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:49:57.037Z",
+      "last_scraped_at": "2026-12-14T13:01:04.419Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -60551,7 +60551,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:38:48.665Z",
+      "last_scraped_at": "2026-12-14T13:50:43.778Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -60713,7 +60713,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:34:47.756Z",
+      "last_scraped_at": "2026-12-14T13:46:41.312Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -60740,7 +60740,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:29:33.094Z",
+      "last_scraped_at": "2026-12-14T13:41:12.276Z",
       "source_file": "tw90174716.json",
       "note": ""
     },
@@ -60776,7 +60776,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:13:11.714Z",
+      "last_scraped_at": "2026-12-14T13:24:55.680Z",
       "source_file": "tw90232347.json",
       "note": ""
     },
@@ -60929,7 +60929,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:28:12.220Z",
+      "last_scraped_at": "2026-12-14T13:39:55.460Z",
       "source_file": "tw90431417.json",
       "note": ""
     },
@@ -61109,7 +61109,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:43:47.715Z",
+      "last_scraped_at": "2026-12-14T13:56:27.781Z",
       "source_file": "tw90687371.json",
       "note": ""
     },
@@ -61154,7 +61154,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:17:40.908Z",
+      "last_scraped_at": "2026-12-14T13:29:10.885Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -61172,7 +61172,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:11:52.495Z",
+      "last_scraped_at": "2026-12-14T13:23:32.225Z",
       "source_file": "tw90774713.json",
       "note": ""
     },
@@ -61181,7 +61181,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:11:15.379Z",
+      "last_scraped_at": "2026-12-14T13:22:52.625Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -61244,7 +61244,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:30:07.812Z",
+      "last_scraped_at": "2026-12-14T13:41:45.837Z",
       "source_file": "tw90858467.json",
       "note": ""
     },
@@ -61478,7 +61478,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:15:46.931Z",
+      "last_scraped_at": "2026-12-14T13:27:14.273Z",
       "source_file": "tw91114690.json",
       "note": ""
     },
@@ -61523,7 +61523,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:34:20.332Z",
+      "last_scraped_at": "2026-12-14T13:46:13.415Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -61586,7 +61586,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:38:01.178Z",
+      "last_scraped_at": "2026-12-14T12:48:54.302Z",
       "source_file": "tw91316813.json",
       "note": ""
     },
@@ -61640,7 +61640,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:15:49.201Z",
+      "last_scraped_at": "2026-12-14T13:27:16.520Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -62099,7 +62099,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:47:42.099Z",
+      "last_scraped_at": "2026-12-14T12:58:43.975Z",
       "source_file": "tw91915863.json",
       "note": ""
     },
@@ -62216,7 +62216,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:09:26.878Z",
+      "last_scraped_at": "2026-12-14T13:21:02.755Z",
       "source_file": "tw92114726.json",
       "note": ""
     },
@@ -62594,7 +62594,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:44:18.300Z",
+      "last_scraped_at": "2026-12-14T12:55:12.811Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -62972,7 +62972,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:44:03.135Z",
+      "last_scraped_at": "2026-12-14T12:54:56.064Z",
       "source_file": "tw93270866.json",
       "note": ""
     },
@@ -63096,10 +63096,10 @@
     {
       "ptcg_id": "tw93468309",
       "level": "master",
-      "status": "failed",
-      "has_history": false,
+      "status": "ok",
+      "has_history": true,
       "last_scraped_at": "2026-12-13T14:13:19.821Z",
-      "source_file": "",
+      "source_file": "tw93468309.json",
       "note": "exit code 1"
     },
     {
@@ -63557,7 +63557,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:46:57.568Z",
+      "last_scraped_at": "2026-12-14T12:57:58.566Z",
       "source_file": "tw94073321.json",
       "note": ""
     },
@@ -63710,7 +63710,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:27:34.520Z",
+      "last_scraped_at": "2026-12-14T13:39:15.651Z",
       "source_file": "tw94215877.json",
       "note": ""
     },
@@ -63854,7 +63854,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:17:37.786Z",
+      "last_scraped_at": "2026-12-14T13:29:08.146Z",
       "source_file": "tw94470037.json",
       "note": ""
     },
@@ -63989,7 +63989,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:21:06.786Z",
+      "last_scraped_at": "2026-12-14T13:32:43.727Z",
       "source_file": "tw94708511.json",
       "note": ""
     },
@@ -64070,7 +64070,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:26:21.474Z",
+      "last_scraped_at": "2026-12-14T13:38:02.551Z",
       "source_file": "tw94777946.json",
       "note": ""
     },
@@ -64079,7 +64079,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:11:53.570Z",
+      "last_scraped_at": "2026-12-14T13:23:33.345Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -64214,7 +64214,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:23:18.075Z",
+      "last_scraped_at": "2026-12-14T13:34:57.861Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -64358,7 +64358,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:33:50.699Z",
+      "last_scraped_at": "2026-12-14T13:45:43.402Z",
       "source_file": "tw95273659.json",
       "note": ""
     },
@@ -64646,7 +64646,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:41:17.929Z",
+      "last_scraped_at": "2026-12-14T12:52:07.333Z",
       "source_file": "tw95577857.json",
       "note": ""
     },
@@ -64799,7 +64799,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:44:29.658Z",
+      "last_scraped_at": "2026-12-14T12:55:24.801Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -64826,7 +64826,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:40:49.519Z",
+      "last_scraped_at": "2026-12-14T12:51:39.455Z",
       "source_file": "tw95761035.json",
       "note": ""
     },
@@ -64916,7 +64916,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:44:16.908Z",
+      "last_scraped_at": "2026-12-14T13:56:58.460Z",
       "source_file": "tw95926172.json",
       "note": ""
     },
@@ -64997,7 +64997,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:09:38.065Z",
+      "last_scraped_at": "2026-12-14T13:21:15.127Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65033,7 +65033,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:18:03.682Z",
+      "last_scraped_at": "2026-12-14T13:29:34.843Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65357,7 +65357,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:11:55.730Z",
+      "last_scraped_at": "2026-12-14T13:23:36.089Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65582,7 +65582,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:47:43.049Z",
+      "last_scraped_at": "2026-12-14T12:58:45.018Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65726,7 +65726,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:45:29.655Z",
+      "last_scraped_at": "2026-12-14T12:56:27.225Z",
       "source_file": "tw97139567.json",
       "note": ""
     },
@@ -65735,7 +65735,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:28:21.995Z",
+      "last_scraped_at": "2026-12-14T13:40:05.173Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -65852,7 +65852,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:34:46.691Z",
+      "last_scraped_at": "2026-12-14T13:46:40.118Z",
       "source_file": "tw97339795.json",
       "note": ""
     },
@@ -66014,7 +66014,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:43:56.249Z",
+      "last_scraped_at": "2026-12-14T13:56:36.326Z",
       "source_file": "tw97537976.json",
       "note": ""
     },
@@ -66131,7 +66131,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:21:15.396Z",
+      "last_scraped_at": "2026-12-14T13:32:52.814Z",
       "source_file": "tw97727764.json",
       "note": ""
     },
@@ -66239,7 +66239,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:31:41.296Z",
+      "last_scraped_at": "2026-12-14T13:43:26.677Z",
       "source_file": "tw97869090.json",
       "note": ""
     },
@@ -66284,7 +66284,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:49:52.207Z",
+      "last_scraped_at": "2026-12-14T13:00:59.211Z",
       "source_file": "tw97938485.json",
       "note": ""
     },
@@ -66410,7 +66410,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:28:24.567Z",
+      "last_scraped_at": "2026-12-14T13:40:07.957Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -66626,7 +66626,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:27:13.790Z",
+      "last_scraped_at": "2026-12-14T13:38:55.783Z",
       "source_file": "tw98478191.json",
       "note": ""
     },
@@ -66662,7 +66662,7 @@
       "level": "senior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T09:48:01.849Z",
+      "last_scraped_at": "2026-12-14T12:59:04.568Z",
       "source_file": "tw98510615.json",
       "note": ""
     },
@@ -66842,7 +66842,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:12:07.277Z",
+      "last_scraped_at": "2026-12-14T13:23:48.142Z",
       "source_file": "tw98734472.json",
       "note": ""
     },
@@ -66851,7 +66851,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:11:42.131Z",
+      "last_scraped_at": "2026-12-14T13:23:22.054Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -67301,7 +67301,7 @@
       "level": "junior",
       "status": "ok",
       "has_history": true,
-      "last_scraped_at": "2026-12-06T10:24:05.912Z",
+      "last_scraped_at": "2026-12-14T13:35:44.768Z",
       "source_file": "tw99406126.json",
       "note": ""
     },
@@ -67589,7 +67589,7 @@
       "level": "junior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T10:31:24.363Z",
+      "last_scraped_at": "2026-12-14T13:43:08.751Z",
       "source_file": "",
       "note": "404 not found"
     },
@@ -67742,7 +67742,7 @@
       "level": "senior",
       "status": "not_found",
       "has_history": false,
-      "last_scraped_at": "2026-12-06T09:47:44.561Z",
+      "last_scraped_at": "2026-12-14T12:58:46.189Z",
       "source_file": "",
       "note": "404 not found"
     },
