@@ -1,8 +1,8 @@
 {
   "id": "tw68954029",
   "url": "https://asia.pokemon-card.com/tw/users/tw68954029/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-11T18:10:45.097Z",
-  "totalEvents": 105,
+  "fetchedAt": "2026-12-19T08:21:33.359Z",
+  "totalEvents": 104,
   "participatedTournaments": [
     {
       "pageNo": 5,
@@ -17,7 +17,7 @@
     },
     {
       "pageNo": 5,
-      "rowIndex": 13,
+      "rowIndex": 12,
       "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-3 (大師組)",
       "eventTime": "02-20-2027 08:30",
       "eventDateTime": "2027-02-20 08:30",
@@ -28,7 +28,7 @@
     },
     {
       "pageNo": 6,
-      "rowIndex": 5,
+      "rowIndex": 4,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-17-2027 13:30",
       "eventDateTime": "2027-01-17 13:30",
@@ -39,7 +39,7 @@
     },
     {
       "pageNo": 5,
-      "rowIndex": 12,
+      "rowIndex": 11,
       "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-2 (大師組)",
       "eventTime": "01-09-2027 08:30",
       "eventDateTime": "2027-01-09 08:30",
@@ -50,7 +50,7 @@
     },
     {
       "pageNo": 6,
-      "rowIndex": 4,
+      "rowIndex": 3,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-25-2026 13:30",
       "eventDateTime": "2026-12-25 13:30",
@@ -67,17 +67,6 @@
       "eventDateTime": "2026-12-20 11:00",
       "location": "ALG-Academy Legacy Games",
       "address": "台北市中山區長春路368號5樓",
-      "rank": "-",
-      "lp": "-"
-    },
-    {
-      "pageNo": 5,
-      "rowIndex": 11,
-      "activityName": "2026-27 臺灣高級球聯盟賽 賽季 2-1 (大師組)",
-      "eventTime": "12-19-2026 08:30",
-      "eventDateTime": "2026-12-19 08:30",
-      "location": "Saka Saka Limited Taiwan Branch",
-      "address": "台北市中山區長春路176號10樓",
       "rank": "-",
       "lp": "-"
     },
@@ -105,23 +94,23 @@
     },
     {
       "pageNo": 5,
+      "rowIndex": 15,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-12-2026 13:00",
+      "eventDateTime": "2026-12-12 13:00",
+      "location": "PANZO玩具店",
+      "address": "台北市士林區德行東路261號一樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 5,
       "rowIndex": 16,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-12-2026 13:00",
       "eventDateTime": "2026-12-12 13:00",
       "location": "The ONE集換式卡牌會所",
       "address": "臺北市大安區復興南路一段103號9樓之2",
-      "rank": "-",
-      "lp": "-"
-    },
-    {
-      "pageNo": 6,
-      "rowIndex": 2,
-      "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "12-12-2026 13:00",
-      "eventDateTime": "2026-12-12 13:00",
-      "location": "PANZO玩具店",
-      "address": "台北市士林區德行東路261號一樓",
       "rank": "-",
       "lp": "-"
     },
@@ -138,7 +127,7 @@
     },
     {
       "pageNo": 5,
-      "rowIndex": 14,
+      "rowIndex": 13,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-05-2026 14:00",
       "eventDateTime": "2026-12-05 14:00",
@@ -149,7 +138,7 @@
     },
     {
       "pageNo": 5,
-      "rowIndex": 15,
+      "rowIndex": 14,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-05-2026 13:30",
       "eventDateTime": "2026-12-05 13:30",
@@ -193,7 +182,7 @@
     },
     {
       "pageNo": 6,
-      "rowIndex": 3,
+      "rowIndex": 2,
       "activityName": "Day2 Check-in: 2026-27 Taiwan Premier Ball League TCG Category Masters Division",
       "eventTime": "11-08-2026 09:00",
       "eventDateTime": "2026-11-08 09:00",

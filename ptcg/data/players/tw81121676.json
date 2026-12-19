@@ -1,8 +1,8 @@
 {
   "id": "tw81121676",
   "url": "https://asia.pokemon-card.com/tw/users/tw81121676/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-11T15:42:04.494Z",
-  "totalEvents": 112,
+  "fetchedAt": "2026-12-19T05:53:10.488Z",
+  "totalEvents": 113,
   "participatedTournaments": [
     {
       "pageNo": 6,
@@ -105,14 +105,25 @@
     },
     {
       "pageNo": 6,
+      "rowIndex": 13,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-13-2026 14:30",
+      "eventDateTime": "2026-12-13 14:30",
+      "location": "卡市牌場",
+      "address": "臺中市北屯區北屯路312號",
+      "rank": "6",
+      "lp": "8"
+    },
+    {
+      "pageNo": 6,
       "rowIndex": 12,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-12-2026 10:30",
       "eventDateTime": "2026-12-12 10:30",
       "location": "松鼠窩桌遊館",
       "address": "新北市三重區重新路一段78號2樓",
-      "rank": "-",
-      "lp": "-"
+      "rank": "22",
+      "lp": "4"
     },
     {
       "pageNo": 6,
