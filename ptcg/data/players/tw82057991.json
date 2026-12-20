@@ -1,8 +1,8 @@
 {
   "id": "tw82057991",
   "url": "https://asia.pokemon-card.com/tw/users/tw82057991/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-12T14:37:38.424Z",
-  "totalEvents": 13,
+  "fetchedAt": "2026-12-20T04:32:30.695Z",
+  "totalEvents": 14,
   "participatedTournaments": [
     {
       "pageNo": 1,
@@ -34,7 +34,18 @@
       "eventDateTime": "2026-12-13 08:30",
       "location": "桌覓桌遊",
       "address": "高雄市苓雅區林泉街38巷9弄7號1樓",
-      "rank": "-",
+      "rank": "10",
+      "lp": "6"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 14,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-12-2026 13:00",
+      "eventDateTime": "2026-12-12 13:00",
+      "location": "Bruce桌遊空間-三多店",
+      "address": "高雄市前鎮區三多三路213號8樓",
+      "rank": "41",
       "lp": "-"
     },
     {

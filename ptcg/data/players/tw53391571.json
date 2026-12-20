@@ -1,7 +1,7 @@
 {
   "id": "tw53391571",
   "url": "https://asia.pokemon-card.com/tw/users/tw53391571/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-12T13:59:05.964Z",
+  "fetchedAt": "2026-12-20T03:55:28.682Z",
   "totalEvents": 79,
   "participatedTournaments": [
     {
@@ -325,7 +325,7 @@
     },
     {
       "pageNo": 3,
-      "rowIndex": 6,
+      "rowIndex": 7,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-20-2026 11:00",
       "eventDateTime": "2026-12-20 11:00",
@@ -336,7 +336,18 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 10,
+      "rowIndex": 20,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "12-13-2026 14:30",
+      "eventDateTime": "2026-12-13 14:30",
+      "location": "貓腳印-苗栗店",
+      "address": "苗栗縣苗栗市建功里府前路92號4樓",
+      "rank": "20",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 4,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-13-2026 14:00",
       "eventDateTime": "2026-12-13 14:00",
@@ -347,7 +358,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 11,
+      "rowIndex": 10,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-13-2026 10:00",
       "eventDateTime": "2026-12-13 10:00",
@@ -357,30 +368,19 @@
       "lp": "-"
     },
     {
-      "pageNo": 3,
-      "rowIndex": 7,
-      "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "12-13-2026 09:00",
-      "eventDateTime": "2026-12-13 09:00",
-      "location": "踢桌子",
-      "address": "新竹縣竹北市博愛街358號2F",
-      "rank": "-",
-      "lp": "-"
-    },
-    {
       "pageNo": 2,
-      "rowIndex": 12,
+      "rowIndex": 11,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-12-2026 14:30",
       "eventDateTime": "2026-12-12 14:30",
       "location": "桌遊記桌遊店",
       "address": "台東縣台東市漢口街81號",
       "rank": "1",
-      "lp": "-"
+      "lp": "20"
     },
     {
       "pageNo": 3,
-      "rowIndex": 5,
+      "rowIndex": 6,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-12-2026 13:00",
       "eventDateTime": "2026-12-12 13:00",
@@ -391,7 +391,7 @@
     },
     {
       "pageNo": 3,
-      "rowIndex": 4,
+      "rowIndex": 5,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-12-2026 10:30",
       "eventDateTime": "2026-12-12 10:30",
@@ -413,7 +413,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 14,
+      "rowIndex": 13,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-06-2026 14:00",
       "eventDateTime": "2026-12-06 14:00",
@@ -446,7 +446,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 13,
+      "rowIndex": 12,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-05-2026 14:00",
       "eventDateTime": "2026-12-05 14:00",
@@ -457,7 +457,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 16,
+      "rowIndex": 15,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-05-2026 14:00",
       "eventDateTime": "2026-12-05 14:00",
@@ -490,7 +490,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 15,
+      "rowIndex": 14,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "11-29-2026 12:00",
       "eventDateTime": "2026-11-29 12:00",
@@ -534,7 +534,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 20,
+      "rowIndex": 19,
       "activityName": "2026-27 臺灣高級球聯盟賽 賽季 1-4 (大師組)",
       "eventTime": "11-21-2026 08:30",
       "eventDateTime": "2026-11-21 08:30",
@@ -545,7 +545,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 18,
+      "rowIndex": 17,
       "activityName": "2026-27 Taiwan Great Ball League Season 1",
       "eventTime": "11-15-2026 14:30",
       "eventDateTime": "2026-11-15 14:30",
@@ -556,7 +556,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 17,
+      "rowIndex": 16,
       "activityName": "2026-27 Taiwan Great Ball League Season 1",
       "eventTime": "11-14-2026 13:30",
       "eventDateTime": "2026-11-14 13:30",
@@ -578,7 +578,7 @@
     },
     {
       "pageNo": 2,
-      "rowIndex": 19,
+      "rowIndex": 18,
       "activityName": "2026-27 Taiwan Premier Ball League TCG Category Masters Division",
       "eventTime": "11-07-2026 09:00",
       "eventDateTime": "2026-11-07 09:00",
