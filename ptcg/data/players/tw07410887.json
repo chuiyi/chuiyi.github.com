@@ -1,8 +1,8 @@
 {
   "id": "tw07410887",
   "url": "https://asia.pokemon-card.com/tw/users/tw07410887/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-19T05:08:59.339Z",
-  "totalEvents": 171,
+  "fetchedAt": "2026-12-26T05:56:54.746Z",
+  "totalEvents": 170,
   "participatedTournaments": [
     {
       "pageNo": 7,
@@ -39,7 +39,7 @@
     },
     {
       "pageNo": 9,
-      "rowIndex": 11,
+      "rowIndex": 10,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-17-2027 13:30",
       "eventDateTime": "2027-01-17 13:30",
@@ -72,7 +72,7 @@
     },
     {
       "pageNo": 9,
-      "rowIndex": 10,
+      "rowIndex": 9,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-16-2027 11:00",
       "eventDateTime": "2027-01-16 11:00",
@@ -94,7 +94,7 @@
     },
     {
       "pageNo": 9,
-      "rowIndex": 9,
+      "rowIndex": 8,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-10-2027 10:00",
       "eventDateTime": "2027-01-10 10:00",
@@ -115,6 +115,17 @@
       "lp": "-"
     },
     {
+      "pageNo": 8,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-03-2027 14:00",
+      "eventDateTime": "2027-01-03 14:00",
+      "location": "貓腳印松江店",
+      "address": "台北市中山區南京東路二段95號B1",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
       "pageNo": 9,
       "rowIndex": 7,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
@@ -126,19 +137,8 @@
       "lp": "-"
     },
     {
-      "pageNo": 9,
-      "rowIndex": 8,
-      "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "01-03-2027 14:00",
-      "eventDateTime": "2027-01-03 14:00",
-      "location": "貓腳印松江店",
-      "address": "台北市中山區南京東路二段95號B1",
-      "rank": "-",
-      "lp": "-"
-    },
-    {
       "pageNo": 8,
-      "rowIndex": 16,
+      "rowIndex": 15,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "01-03-2027 11:00",
       "eventDateTime": "2027-01-03 11:00",
@@ -193,7 +193,7 @@
     },
     {
       "pageNo": 8,
-      "rowIndex": 15,
+      "rowIndex": 14,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-27-2026 10:30",
       "eventDateTime": "2026-12-27 10:30",
@@ -215,7 +215,7 @@
     },
     {
       "pageNo": 8,
-      "rowIndex": 14,
+      "rowIndex": 13,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-26-2026 10:00",
       "eventDateTime": "2026-12-26 10:00",
@@ -226,7 +226,7 @@
     },
     {
       "pageNo": 8,
-      "rowIndex": 13,
+      "rowIndex": 12,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
       "eventTime": "12-25-2026 13:30",
       "eventDateTime": "2026-12-25 13:30",
@@ -243,17 +243,6 @@
       "eventDateTime": "2026-12-25 10:30",
       "location": "森桌遊",
       "address": "新北市蘆洲區中山一路120巷3號",
-      "rank": "-",
-      "lp": "-"
-    },
-    {
-      "pageNo": 8,
-      "rowIndex": 12,
-      "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "12-20-2026 11:00",
-      "eventDateTime": "2026-12-20 11:00",
-      "location": "ALG-Academy Legacy Games",
-      "address": "台北市中山區長春路368號5樓",
       "rank": "-",
       "lp": "-"
     },

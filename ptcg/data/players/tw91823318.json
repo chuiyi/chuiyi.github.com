@@ -1,8 +1,8 @@
 {
   "id": "tw91823318",
   "url": "https://asia.pokemon-card.com/tw/users/tw91823318/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-19T06:55:14.977Z",
-  "totalEvents": 54,
+  "fetchedAt": "2026-12-26T07:52:40.115Z",
+  "totalEvents": 59,
   "participatedTournaments": [
     {
       "pageNo": 3,
@@ -23,6 +23,61 @@
       "eventDateTime": "2027-02-20 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 19,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "02-13-2027 14:00",
+      "eventDateTime": "2027-02-13 14:00",
+      "location": "貓腳印士林店",
+      "address": "台北市士林區大西路66號B1",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 18,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-30-2027 13:30",
+      "eventDateTime": "2027-01-30 13:30",
+      "location": "ALG-Academy Legacy Games",
+      "address": "台北市中山區長春路368號5樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 17,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-24-2027 17:00",
+      "eventDateTime": "2027-01-24 17:00",
+      "location": "奧特狐桌遊店",
+      "address": "台北市萬華區內江街38號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-24-2027 10:30",
+      "eventDateTime": "2027-01-24 10:30",
+      "location": "森桌遊",
+      "address": "新北市蘆洲區中山一路120巷3號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 15,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-23-2027 09:00",
+      "eventDateTime": "2027-01-23 09:00",
+      "location": "Card Master",
+      "address": "100台北市中正區南昌路二段47號1樓",
       "rank": "-",
       "lp": "-"
     },
