@@ -1,8 +1,8 @@
 {
   "id": "tw57038772",
   "url": "https://asia.pokemon-card.com/tw/users/tw57038772/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-20T05:54:04.419Z",
-  "totalEvents": 29,
+  "fetchedAt": "2026-12-27T07:07:43.063Z",
+  "totalEvents": 32,
   "participatedTournaments": [
     {
       "pageNo": 2,
@@ -12,6 +12,39 @@
       "eventDateTime": "2027-02-20 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
+      "rowIndex": 12,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-30-2027 13:30",
+      "eventDateTime": "2027-01-30 13:30",
+      "location": "ALG-Academy Legacy Games",
+      "address": "台北市中山區長春路368號5樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
+      "rowIndex": 11,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-30-2027 13:00",
+      "eventDateTime": "2027-01-30 13:00",
+      "location": "The ONE集換式卡牌會所",
+      "address": "臺北市大安區復興南路一段103號9樓之2",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
+      "rowIndex": 10,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-23-2027 09:00",
+      "eventDateTime": "2027-01-23 09:00",
+      "location": "Card Master",
+      "address": "100台北市中正區南昌路二段47號1樓",
       "rank": "-",
       "lp": "-"
     },

@@ -1,8 +1,8 @@
 {
   "id": "tw64598660",
   "url": "https://asia.pokemon-card.com/tw/users/tw64598660/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-20T05:49:34.304Z",
-  "totalEvents": 41,
+  "fetchedAt": "2026-12-27T07:02:59.538Z",
+  "totalEvents": 44,
   "participatedTournaments": [
     {
       "pageNo": 2,
@@ -12,6 +12,39 @@
       "eventDateTime": "2027-03-13 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 4,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "02-14-2027 14:00",
+      "eventDateTime": "2027-02-14 14:00",
+      "location": "Play Lab Game 休閒館 高雄",
+      "address": "高雄市三民區建國二路166號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 3,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "02-10-2027 13:00",
+      "eventDateTime": "2027-02-10 13:00",
+      "location": "熊安心玩具坊",
+      "address": "高雄市左營區重上街252號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 2,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-31-2027 13:00",
+      "eventDateTime": "2027-01-31 13:00",
+      "location": "Bruce桌遊空間 福華飯店",
+      "address": "高雄市新興區七賢一路311號B1（福華飯店B1）",
       "rank": "-",
       "lp": "-"
     },

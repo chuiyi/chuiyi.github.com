@@ -1,8 +1,8 @@
 {
   "id": "tw59765357",
   "url": "https://asia.pokemon-card.com/tw/users/tw59765357/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-20T07:12:40.284Z",
-  "totalEvents": 12,
+  "fetchedAt": "2026-12-27T08:30:57.497Z",
+  "totalEvents": 18,
   "participatedTournaments": [
     {
       "pageNo": 1,
@@ -23,6 +23,72 @@
       "eventDateTime": "2027-02-20 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 17,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-31-2027 14:00",
+      "eventDateTime": "2027-01-31 14:00",
+      "location": "瘋桌遊益智遊戲專賣店 大安店",
+      "address": "台北市大安區通化街28巷2號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 18,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-31-2027 14:00",
+      "eventDateTime": "2027-01-31 14:00",
+      "location": "兔妞桌遊",
+      "address": "桃園市蘆竹區光明路一段60巷22號3樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 16,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-31-2027 11:00",
+      "eventDateTime": "2027-01-31 11:00",
+      "location": "元氣滿屋",
+      "address": "新北市板橋區漢生西路145號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 15,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-30-2027 13:00",
+      "eventDateTime": "2027-01-30 13:00",
+      "location": "The ONE集換式卡牌會所",
+      "address": "臺北市大安區復興南路一段103號9樓之2",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 14,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-24-2027 17:00",
+      "eventDateTime": "2027-01-24 17:00",
+      "location": "奧特狐桌遊店",
+      "address": "台北市萬華區內江街38號1樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 1,
+      "rowIndex": 13,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-23-2027 09:00",
+      "eventDateTime": "2027-01-23 09:00",
+      "location": "Card Master",
+      "address": "100台北市中正區南昌路二段47號1樓",
       "rank": "-",
       "lp": "-"
     },

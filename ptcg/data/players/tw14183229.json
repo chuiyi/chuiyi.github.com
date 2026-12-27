@@ -1,8 +1,8 @@
 {
   "id": "tw14183229",
   "url": "https://asia.pokemon-card.com/tw/users/tw14183229/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-20T06:35:04.814Z",
-  "totalEvents": 58,
+  "fetchedAt": "2026-12-27T07:51:23.004Z",
+  "totalEvents": 62,
   "participatedTournaments": [
     {
       "pageNo": 3,
@@ -27,13 +27,57 @@
       "lp": "-"
     },
     {
+      "pageNo": 4,
+      "rowIndex": 2,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "02-14-2027 14:00",
+      "eventDateTime": "2027-02-14 14:00",
+      "location": "卡市牌場",
+      "address": "臺中市北屯區北屯路312號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 20,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "02-13-2027 11:00",
+      "eventDateTime": "2027-02-13 11:00",
+      "location": "咪狗卡舖",
+      "address": "台中市北區育才街3巷3號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 3,
+      "rowIndex": 19,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-31-2027 14:00",
+      "eventDateTime": "2027-01-31 14:00",
+      "location": "卡舖啦啦",
+      "address": "台中市南區復興路二段30-26號2樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
       "pageNo": 3,
       "rowIndex": 18,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "01-16-2027 11:00",
-      "eventDateTime": "2027-01-16 11:00",
-      "location": "鬥樂一中店",
-      "address": "台中市北區尊賢街9號4樓",
+      "eventTime": "01-30-2027 13:00",
+      "eventDateTime": "2027-01-30 13:00",
+      "location": "小蝦米玩具",
+      "address": "台中市西區朝陽街59號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 4,
+      "rowIndex": 1,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-30-2027 12:00",
+      "eventDateTime": "2027-01-30 12:00",
+      "location": "台中明志玩具",
+      "address": "407台中市西屯區中平路1227號",
       "rank": "-",
       "lp": "-"
     },
@@ -41,10 +85,10 @@
       "pageNo": 3,
       "rowIndex": 17,
       "activityName": "2026-27 Taiwan Great Ball League Season 2",
-      "eventTime": "01-02-2027 13:00",
-      "eventDateTime": "2027-01-02 13:00",
-      "location": "小蝦米玩具",
-      "address": "台中市西區朝陽街59號",
+      "eventTime": "01-16-2027 11:00",
+      "eventDateTime": "2027-01-16 11:00",
+      "location": "鬥樂一中店",
+      "address": "台中市北區尊賢街9號4樓",
       "rank": "-",
       "lp": "-"
     },

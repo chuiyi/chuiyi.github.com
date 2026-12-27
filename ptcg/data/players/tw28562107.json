@@ -1,8 +1,8 @@
 {
   "id": "tw28562107",
   "url": "https://asia.pokemon-card.com/tw/users/tw28562107/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-19T09:24:09.978Z",
-  "totalEvents": 32,
+  "fetchedAt": "2026-12-27T04:48:13.509Z",
+  "totalEvents": 34,
   "participatedTournaments": [
     {
       "pageNo": 2,
@@ -12,6 +12,28 @@
       "eventDateTime": "2027-02-20 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
+      "rowIndex": 14,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-31-2027 14:00",
+      "eventDateTime": "2027-01-31 14:00",
+      "location": "瘋桌遊益智遊戲專賣店 大安店",
+      "address": "台北市大安區通化街28巷2號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 2,
+      "rowIndex": 13,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-31-2027 13:30",
+      "eventDateTime": "2027-01-31 13:30",
+      "location": "幽靈屋",
+      "address": "台北市南港區忠孝東路七段625巷33號",
       "rank": "-",
       "lp": "-"
     },
@@ -67,8 +89,8 @@
       "eventDateTime": "2026-12-20 11:00",
       "location": "ALG-Academy Legacy Games",
       "address": "台北市中山區長春路368號5樓",
-      "rank": "-",
-      "lp": "-"
+      "rank": "44",
+      "lp": "3"
     },
     {
       "pageNo": 2,

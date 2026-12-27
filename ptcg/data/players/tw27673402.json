@@ -1,8 +1,8 @@
 {
   "id": "tw27673402",
   "url": "https://asia.pokemon-card.com/tw/users/tw27673402/?eventFilter=4&eventGivingCSPPointsFlg=1",
-  "fetchedAt": "2026-12-20T08:08:33.874Z",
-  "totalEvents": 121,
+  "fetchedAt": "2026-12-27T09:29:45.600Z",
+  "totalEvents": 125,
   "participatedTournaments": [
     {
       "pageNo": 6,
@@ -12,6 +12,50 @@
       "eventDateTime": "2027-02-20 08:30",
       "location": "Saka Saka Limited Taiwan Branch",
       "address": "台北市中山區長春路176號10樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 7,
+      "rowIndex": 2,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "02-13-2027 13:30",
+      "eventDateTime": "2027-02-13 13:30",
+      "location": "尋夢桌遊",
+      "address": "桃園市中壢區長樂街84巷18號",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 7,
+      "rowIndex": 3,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "02-09-2027 10:00",
+      "eventDateTime": "2027-02-09 10:00",
+      "location": "一刻館卡片遊戲專賣店",
+      "address": "桃園市桃園區中華路43號2樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 7,
+      "rowIndex": 4,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-31-2027 14:00",
+      "eventDateTime": "2027-01-31 14:00",
+      "location": "兔妞桌遊",
+      "address": "桃園市蘆竹區光明路一段60巷22號3樓",
+      "rank": "-",
+      "lp": "-"
+    },
+    {
+      "pageNo": 7,
+      "rowIndex": 5,
+      "activityName": "2026-27 Taiwan Great Ball League Season 2",
+      "eventTime": "01-24-2027 10:00",
+      "eventDateTime": "2027-01-24 10:00",
+      "location": "享玩桌遊",
+      "address": "桃園市中壢區大仁街31號1樓",
       "rank": "-",
       "lp": "-"
     },
